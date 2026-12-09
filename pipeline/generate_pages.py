@@ -133,6 +133,7 @@ NAV = """\
     <a href="/tender-search.html">Tender Search</a>
     <a href="/blog.html">Blog</a>
     <a href="/about.html">About Us</a>
+    <a href="/reviews.html">Reviews</a>
     <a href="/tender-search.html" class="nav-cta"><span class="live-dot"></span>Live Tenders</a>
   </div>
   <button class="hamburger" id="ham" aria-label="Menu">
@@ -146,6 +147,7 @@ NAV = """\
   <a href="/tender-search.html">Tenders</a>
   <a href="/blog.html">Blog</a>
   <a href="/about.html">About Us</a>
+  <a href="/reviews.html">Reviews</a>
   <a href="/tender-search.html" class="mob-cta"><span class="live-dot"></span>Live Tenders</a>
 </div>"""
 
@@ -172,6 +174,7 @@ FOOTER = """\
     <div class="footer-col">
       <h4>Company</h4>
       <a href="/about.html">About Us</a>
+      <a href="/reviews.html">Reviews</a>
       <a href="/sectors.html">Sectors</a>
       <a href="/tender-search.html">Tender Search</a>
       <a href="/blog.html">Blog</a>
