@@ -73,6 +73,22 @@ function isValidEmail(email) {
   return typeof email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 }
 
+// The quiz deliberately never asks for a company name (extra fields hurt
+// completion rate), but `contacts.company` is NOT NULL -- so derive a
+// best-guess placeholder from the email domain instead of adding a field.
+const PERSONAL_EMAIL_DOMAINS = new Set([
+  "gmail.com", "yahoo.com", "yahoo.co.uk", "hotmail.com", "hotmail.co.uk",
+  "outlook.com", "live.com", "icloud.com", "aol.com", "btinternet.com",
+  "msn.com", "me.com",
+]);
+
+function guessCompanyFromEmail(email) {
+  const domain = (email.split("@")[1] || "").toLowerCase();
+  if (!domain || PERSONAL_EMAIL_DOMAINS.has(domain)) return "Unknown";
+  const name = domain.split(".")[0];
+  return name.charAt(0).toUpperCase() + name.slice(1);
+}
+
 function buildNote(body) {
   const lines = [];
   lines.push(`Bid Readiness Quiz -- ${body.tenderTitle || "a tender"}`);
@@ -153,6 +169,7 @@ exports.handler = async (event) => {
         body: JSON.stringify([
           {
             email,
+            company: guessCompanyFromEmail(email),
             source: "Bid Readiness Quiz",
             stage: "New Lead",
             assigned_to: "You",
