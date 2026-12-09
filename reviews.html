@@ -103,6 +103,13 @@ section{padding:70px 5%}
 .win-card.placeholder{border-style:dashed;background:var(--off-white)}
 .win-card.placeholder .win-framework,.win-card.placeholder .win-desc{color:var(--text-muted);font-style:italic}
 
+/* FRAMEWORK EXPERTISE */
+.fw-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 40px}
+.fw-group h4{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--teal-mid);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.fw-chips{display:flex;flex-wrap:wrap;gap:8px}
+.fw-chip{font-size:12.5px;font-weight:600;color:var(--steel);background:var(--off-white);border:1px solid var(--border);border-radius:16px;padding:6px 14px;line-height:1.4}
+.fw-chip .ref{color:var(--text-muted);font-weight:500}
+
 /* LEAVE A REVIEW CTA */
 .review-cta{background:var(--off-white);border:1px solid var(--border);border-radius:16px;padding:40px 36px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
 .review-cta h3{font-family:var(--font-display);font-size:22px;color:var(--steel);margin-bottom:6px}
@@ -132,6 +139,7 @@ footer{background:var(--steel);color:rgba(255,255,255,0.6);padding:44px 5% 28px}
   .hero::before{width:280px;height:280px;top:-10%;right:-12%;opacity:.07}
   .testimonial-grid{grid-template-columns:1fr}
   .wins-grid{grid-template-columns:1fr}
+  .fw-groups{grid-template-columns:1fr}
   .rating-strip{gap:16px}
   .review-cta{flex-direction:column;align-items:flex-start}
   .footer-grid{grid-template-columns:1fr}
@@ -232,11 +240,11 @@ footer{background:var(--steel);color:rgba(255,255,255,0.6);padding:44px 5% 28px}
     -->
     <div class="win-card">
       <div class="win-top">
-        <div class="win-framework">G-Cloud 3</div>
-        <div class="win-year">2013</div>
+        <div class="win-framework">G-Cloud 14</div>
+        <div class="win-year">2024&ndash;26</div>
       </div>
       <div class="win-sector">IT Consultancy</div>
-      <div class="win-desc">Secured our first G-Cloud framework win, marking our expansion into IT consultancy tenders alongside our recruitment work.</div>
+      <div class="win-desc">Secured a place on the current G-Cloud framework (RM1557.14) — a continuous presence on G-Cloud stretching back to our first win on G-Cloud 3 in 2013.</div>
     </div>
     <div class="win-card">
       <div class="win-top">
@@ -269,6 +277,59 @@ footer{background:var(--steel);color:rgba(255,255,255,0.6);padding:44px 5% 28px}
       </div>
       <div class="win-sector">[Sector]</div>
       <div class="win-desc">[Send over more confirmed wins — G-Cloud, CCS RM frameworks etc. — and they'll go here.]</div>
+    </div>
+  </div>
+</section>
+
+<!-- FRAMEWORK EXPERTISE -->
+<section style="background:var(--off-white)">
+  <div class="section-header" style="text-align:center;max-width:680px;margin:0 auto 44px">
+    <h2 class="section-title">Framework Expertise</h2>
+    <p class="section-desc" style="margin:0 auto">Beyond individual wins, we track and bid into many of the UK's major public sector recruitment frameworks. This is the landscape we work in day to day — not a list of every framework we've personally secured a place on.</p>
+  </div>
+  <div class="fw-groups">
+    <div class="fw-group">
+      <h4>Crown Commercial Service (CCS)</h4>
+      <div class="fw-chips">
+        <span class="fw-chip">Permanent Recruitment Solutions 2 <span class="ref">RM6229</span></span>
+        <span class="fw-chip">Supply Teachers &amp; Temp Staff in Education <span class="ref">RM6238</span></span>
+        <span class="fw-chip">Non-Clinical Temp &amp; Fixed Term Staff <span class="ref">RM6277</span></span>
+        <span class="fw-chip">Executive Recruitment <span class="ref">RM6290</span></span>
+        <span class="fw-chip">Workforce Solutions <span class="ref">RM6288</span></span>
+        <span class="fw-chip">G-Cloud 14 <span class="ref">RM1557.14</span></span>
+      </div>
+    </div>
+    <div class="fw-group">
+      <h4>Workforce Alliance &amp; HealthTrust Europe</h4>
+      <div class="fw-chips">
+        <span class="fw-chip">Clinical &amp; Healthcare Staffing <span class="ref">RM6281</span></span>
+        <span class="fw-chip">International Healthcare Professional Recruitment <span class="ref">RM6333</span></span>
+        <span class="fw-chip">Managed Staff Banks <span class="ref">RM6278</span></span>
+        <span class="fw-chip">Total Workforce Solutions III &mdash; Temporary Staffing</span>
+      </div>
+    </div>
+    <div class="fw-group">
+      <h4>Regional &amp; Sector Consortia</h4>
+      <div class="fw-chips">
+        <span class="fw-chip">Executive Recruitment <span class="ref">NEPO525</span></span>
+        <span class="fw-chip">Strategic HR Services <span class="ref">ESPO 3S_22</span></span>
+        <span class="fw-chip">MSTAR4 Managed Service for Temp Agency Resource <span class="ref">ESPO</span></span>
+        <span class="fw-chip">Managing Temp &amp; Perm Recruitment <span class="ref">YPO 1140</span></span>
+        <span class="fw-chip">Local Government Resourcing Partnership <span class="ref">YPO 1030</span></span>
+        <span class="fw-chip">Temporary &amp; Permanent Staffing <span class="ref">CPC</span></span>
+        <span class="fw-chip">Recruitment Services Framework <span class="ref">PfH</span></span>
+        <span class="fw-chip">The Agency Framework <span class="ref">Cirrus</span></span>
+        <span class="fw-chip">Executive &amp; Senior Strategic Search <span class="ref">APUC/SUPC</span></span>
+      </div>
+    </div>
+    <div class="fw-group">
+      <h4>Devolved Nations &amp; NHS Bodies</h4>
+      <div class="fw-chips">
+        <span class="fw-chip">Temporary &amp; Interim Staff Services <span class="ref">Scottish Government</span></span>
+        <span class="fw-chip">Temporary Agency Nursing &amp; AHP Staffing <span class="ref">NHS National Services Scotland</span></span>
+        <span class="fw-chip">Agency Nurses, Midwives &amp; ODPs <span class="ref">NHS Wales Shared Services</span></span>
+        <span class="fw-chip">International &amp; Agency Worker Recruitment <span class="ref">HSC NI</span></span>
+      </div>
     </div>
   </div>
 </section>
