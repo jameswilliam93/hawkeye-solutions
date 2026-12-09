@@ -7,11 +7,21 @@
 // one -- that lookup is why this has to be a function and can't be done
 // straight from the browser with the public anon key.
 //
+// Also sends a best-effort email alert (via Resend) so a quiz completion
+// gets noticed in real time instead of waiting for someone to check the
+// CRM. The CRM write above is still the source of record; this is purely
+// a notification on top -- its failure never fails the request.
+//
 // Required Netlify environment variables (Site settings -> Environment
 // variables in the Netlify dashboard -- never commit these):
 //   SUPABASE_URL              e.g. https://xxxxx.supabase.co
 //   SUPABASE_SERVICE_ROLE_KEY the *service_role* key from Supabase's API
 //                              settings, NOT the anon/public key.
+//
+// Optional (alert email; skipped silently if either is unset):
+//   RESEND_API_KEY            from resend.com (free tier)
+//   ALERT_EMAIL_TO            where the alert should land, e.g. your inbox
+//   RESEND_FROM               optional, defaults to Resend's sandbox sender
 
 const QUESTIONS = {
   1: { text: "Delivered a similar contract before?", options: { 3: "Yes, multiple times", 2: "Once or twice", 0: "Not yet" } },
@@ -19,6 +29,45 @@ const QUESTIONS = {
   3: { text: "Written a public-sector bid before?", options: { 3: "Yes, and won", 2: "Yes, not won yet", 0: "Never" } },
   4: { text: "Time to dedicate before the deadline?", options: { 3: "Plenty", 2: "Some, but tight", 0: "Very little" } },
 };
+
+async function sendLeadAlert(body) {
+  const RESEND_API_KEY = process.env.RESEND_API_KEY;
+  const ALERT_EMAIL_TO = process.env.ALERT_EMAIL_TO;
+  if (!RESEND_API_KEY || !ALERT_EMAIL_TO) {
+    console.warn("quiz-lead: skipping alert email -- RESEND_API_KEY or ALERT_EMAIL_TO not set");
+    return;
+  }
+
+  const from = process.env.RESEND_FROM || "Hawkeye Alerts <onboarding@resend.dev>";
+  const subject = `Quiz lead (${body.scoreTier || "?"}): ${body.tenderTitle || "a tender"}`;
+  const text = [
+    `${body.email} just completed the Bid Readiness Quiz.`,
+    "",
+    `Score: ${body.score ?? "?"}/12 (${body.scoreTier || "unknown"})`,
+    `Recommended: ${body.recommendedService || "unknown"}`,
+    body.sector ? `Sector: ${body.sector}` : null,
+    body.value ? `Value: ${body.value}` : null,
+    body.tenderUrl ? `Page: ${body.tenderUrl}` : null,
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${RESEND_API_KEY}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ from, to: ALERT_EMAIL_TO, subject, text }),
+    });
+    if (!res.ok) {
+      console.error("quiz-lead: alert email failed", res.status, await res.text());
+    }
+  } catch (err) {
+    console.error("quiz-lead: alert email error", err);
+  }
+}
 
 function isValidEmail(email) {
   return typeof email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
@@ -135,6 +184,10 @@ exports.handler = async (event) => {
       ]),
     });
     if (!activityRes.ok) throw new Error(`activity insert failed: ${activityRes.status}`);
+
+    // Best-effort only -- the lead is already safely in the CRM above,
+    // so an email hiccup here must never turn into a failed response.
+    await sendLeadAlert(body);
 
     return { statusCode: 200, body: JSON.stringify({ ok: true }) };
   } catch (err) {
