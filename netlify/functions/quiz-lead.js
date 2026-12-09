@@ -89,6 +89,18 @@ function guessCompanyFromEmail(email) {
   return name.charAt(0).toUpperCase() + name.slice(1);
 }
 
+// Same situation as company: no name field on the quiz, but
+// contacts.contact_name is NOT NULL -- guess a readable name from the
+// email's local part rather than storing a bare "Unknown".
+function guessNameFromEmail(email) {
+  const local = (email.split("@")[0] || "").replace(/[._-]+/g, " ").trim();
+  if (!local) return "Unknown";
+  return local
+    .split(/\s+/)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
 function buildNote(body) {
   const lines = [];
   lines.push(`Bid Readiness Quiz -- ${body.tenderTitle || "a tender"}`);
@@ -169,6 +181,7 @@ exports.handler = async (event) => {
         body: JSON.stringify([
           {
             email,
+            contact_name: guessNameFromEmail(email),
             company: guessCompanyFromEmail(email),
             source: "Bid Readiness Quiz",
             stage: "New Lead",
