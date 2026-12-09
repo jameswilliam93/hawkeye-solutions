@@ -139,7 +139,7 @@ exports.handler = async (event) => {
       `${SUPABASE_URL}/rest/v1/contacts?email=eq.${encodeURIComponent(email)}&select=id&limit=1`,
       { headers: sbHeaders }
     );
-    if (!lookupRes.ok) throw new Error(`contact lookup failed: ${lookupRes.status}`);
+    if (!lookupRes.ok) throw new Error(`contact lookup failed: ${lookupRes.status} ${await lookupRes.text()}`);
     const existing = await lookupRes.json();
 
     let contactId;
@@ -163,7 +163,7 @@ exports.handler = async (event) => {
           },
         ]),
       });
-      if (!insertRes.ok) throw new Error(`contact insert failed: ${insertRes.status}`);
+      if (!insertRes.ok) throw new Error(`contact insert failed: ${insertRes.status} ${await insertRes.text()}`);
       const inserted = await insertRes.json();
       contactId = inserted[0].id;
     }
@@ -183,7 +183,7 @@ exports.handler = async (event) => {
         },
       ]),
     });
-    if (!activityRes.ok) throw new Error(`activity insert failed: ${activityRes.status}`);
+    if (!activityRes.ok) throw new Error(`activity insert failed: ${activityRes.status} ${await activityRes.text()}`);
 
     // Best-effort only -- the lead is already safely in the CRM above,
     // so an email hiccup here must never turn into a failed response.
