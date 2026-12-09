@@ -299,8 +299,8 @@ function renderPage(filteredList, page){
   grid.innerHTML=pageItems.map(function(t){
     var days=daysUntil(t.deadline);
     var daysLabel=days<=0?'Deadline passed':days===1?'1 day remaining':days+' days remaining';
-    var slug=encodeURIComponent(t.slug||t.title);
-    return '<div class="tender-card'+cardUrgency(days)+'" data-url="/tenders/'+slug+'.html" onclick="window.location=this.dataset.url">'+
+    var url=t.href||('/tenders/'+encodeURIComponent(t.slug||t.title)+'.html');
+    return '<div class="tender-card'+cardUrgency(days)+'" data-url="'+url+'" onclick="window.location=this.dataset.url">'+
       '<span class="sector-tag '+sectorTagClass(t.sector)+'">'+sectorLabel(t.sector)+'</span>'+
       '<h3>'+(t.title||'')+'</h3>'+
       '<div class="tender-authority">'+(t.contracting_authority||'')+(t.location?' &nbsp;&middot;&nbsp; '+t.location:'')+'</div>'+

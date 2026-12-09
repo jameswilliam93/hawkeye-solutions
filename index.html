@@ -927,8 +927,7 @@ async function loadTendersStrip(){
       var days=daysUntil(t.deadline);
       var dl=days<=0?'Deadline passed':days===1?'1 day left':days<=90?days+' days left':'Open long-term';
       var dc=days<=0?'urgent':days<=25?'soon':'ok';
-      var slug=encodeURIComponent(t.slug||t.title);
-      var url='/tenders/'+slug+'.html';
+      var url=t.href||('/tenders/'+encodeURIComponent(t.slug||t.title)+'.html');
       var html='<div class="strip-card '+dc+'" onclick="window.location=this.dataset.url" data-url="'+url+'">';
       html+='<span class="strip-sector '+sTag(t.sector)+'">'+sLabel(t.sector)+'</span>';
       html+='<h4>'+t.title+'</h4>';

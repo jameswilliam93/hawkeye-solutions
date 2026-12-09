@@ -2048,6 +2048,7 @@ def main():
     priority_tier1: list = []  # (t, slug) — Recruitment & IT, >= MIN_PRIORITY_VALUE
     priority_tier2: list = []  # (t, slug) — other marketed sectors
     priority_tier3: list = []  # (t, slug) — everything else
+    homepage_feed: list[dict] = []  # live tenders, for the homepage strip / tenders.html listing
 
     for i, (t, slug, is_closed) in enumerate(entries):
         buyer  = t.get("buyer", "")
@@ -2073,6 +2074,21 @@ def main():
         if published in (today_utc, yesterday_utc):
             indexnow_urls.append(f"{BASE_URL}/tenders/{slug}/")
         generated += 1
+
+        if not is_closed:
+            homepage_feed.append({
+                "slug": slug,
+                "href": f"/tenders/{slug}/",
+                "title": t.get("title", ""),
+                "reference": t.get("id", ""),
+                "status": "live",
+                "date": published,
+                "deadline": (t.get("deadline") or "")[:10],
+                "value": fmt_value(t.get("value"), t.get("currency", "GBP")),
+                "sector": sector,
+                "location": t.get("region", ""),
+                "contracting_authority": buyer,
+            })
 
         if not is_closed and (t.get("value") or 0) >= MIN_PRIORITY_VALUE:
             marketed_key = to_marketed_sector(sector)
@@ -2115,6 +2131,14 @@ def main():
     # Write sitemap
     sitemap_path = out / "sitemap.xml"
     sitemap_path.write_text(build_sitemap(sitemap_entries), encoding="utf-8")
+
+    # Write homepage/tenders.html feed — the committed source of truth for
+    # live tenders. build-tenders.js (run at Netlify build time) merges its
+    # own _tenders/ entries into this file rather than overwriting it, so
+    # this real feed survives a deploy.
+    homepage_feed.sort(key=lambda r: r["deadline"] or "9999-99-99")
+    tenders_data_path = out / "tenders-data.json"
+    tenders_data_path.write_text(json.dumps(homepage_feed, indent=2), encoding="utf-8")
 
     # Manifest of URLs to push to IndexNow this run (new/changed tenders + all
     # hubs, since hub *content* changes daily even though their URL doesn't).

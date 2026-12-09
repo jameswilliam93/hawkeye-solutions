@@ -503,9 +503,22 @@ for (const file of files) {
   console.log(`  Generated: tenders/${slug}.html`);
 }
 
-// ── Sort newest first and write JSON ─────────────────────────────────────
-tenders.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
-fs.writeFileSync(outputJson, JSON.stringify(tenders, null, 2));
+// ── Merge with the real tender feed and write JSON ────────────────────────
+// outputJson is also written daily by pipeline/generate_pages.py from the
+// live 2,900+ tender board (committed to git). Netlify reruns this script on
+// every deploy, so we must merge into that real feed, not overwrite it.
+let realTenders = [];
+if (fs.existsSync(outputJson)) {
+  try {
+    realTenders = JSON.parse(fs.readFileSync(outputJson, 'utf8'))
+      .filter(t => !tenders.some(demo => demo.slug === t.slug));
+  } catch (e) {
+    console.warn('Could not parse existing tenders-data.json, continuing with demo tenders only:', e.message);
+  }
+}
+const merged = tenders.concat(realTenders);
+merged.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+fs.writeFileSync(outputJson, JSON.stringify(merged, null, 2));
 
 // ── Write tender sitemap ──────────────────────────────────────────────────
 const liveTenders = tenders.filter(t => t.status === 'live');
