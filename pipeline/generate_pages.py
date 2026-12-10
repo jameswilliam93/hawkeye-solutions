@@ -1049,6 +1049,8 @@ def build_quiz_widget(t: dict, slug: str, value_str: str, sector: str) -> str:
         "value": value_str or "",
         "rawValue": t.get("value"),  # raw number, not the "£100m"-style string -- CRM pipeline math needs a real number
         "sector": sector or "",
+        "buyer": t.get("buyer", ""),
+        "deadline": fmt_date(t.get("deadline", "")),  # e.g. "16 Dec 2026" -- for the post-quiz email's facts card
         "daysLeft": days_left,
         "scoreSplit": score_split,
     }
@@ -1252,6 +1254,10 @@ def build_quiz_widget(t: dict, slug: str, value_str: str, sector: str) -> str:
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

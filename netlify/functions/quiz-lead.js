@@ -18,10 +18,23 @@
 //   SUPABASE_SERVICE_ROLE_KEY the *service_role* key from Supabase's API
 //                              settings, NOT the anon/public key.
 //
-// Optional (alert email; skipped silently if either is unset):
+// Also sends the lead themselves a personalised written breakdown (not
+// just the on-page teaser) -- same RESEND_API_KEY, so nothing extra to
+// configure for that half. Best-effort like the alert: a failure here
+// never fails the request, since the CRM write already succeeded.
+//
+// Optional (both emails; skipped silently if RESEND_API_KEY is unset):
 //   RESEND_API_KEY            from resend.com (free tier)
-//   ALERT_EMAIL_TO            where the alert should land, e.g. your inbox
-//   RESEND_FROM               optional, defaults to Resend's sandbox sender
+//   ALERT_EMAIL_TO            where YOUR alert should land, e.g. your inbox
+//   RESEND_FROM               sender for the internal alert; defaults to
+//                              Resend's sandbox address until a domain is
+//                              verified in Resend
+//   REPORT_FROM               sender for the lead's own report email,
+//                              defaults to "Philip Pitt <onboarding@resend.dev>"
+//                              -- update once a real domain is verified
+//   REPLY_TO_EMAIL            where a lead's reply should land; defaults
+//                              to ALERT_EMAIL_TO so replies reach a real
+//                              inbox even before REPORT_FROM is a real domain
 
 const QUESTIONS = {
   1: { text: "Delivered a similar contract before?", options: { 3: "Yes, multiple times", 2: "Once or twice", 0: "Not yet" } },
@@ -66,6 +79,194 @@ async function sendLeadAlert(body) {
     }
   } catch (err) {
     console.error("quiz-lead: alert email error", err);
+  }
+}
+
+// Mirrors the SERVICES map in pipeline/generate_pages.py's quiz widget --
+// kept in sync by hand, same as QUESTIONS above, since this is a handful
+// of short entries rather than something worth sharing across Python/JS.
+const SERVICES = {
+  1: { name: "Bid Writing", why: "translating your real experience into evaluator-ready evidence" },
+  2: { name: "Bid Management", why: "tracking every deadline and milestone so nothing slips" },
+  3: { name: "Bid Writing", why: "writing the submission itself, so inexperience with public-sector bids isn't the blocker" },
+  4: { name: "Bid Management", why: "running the process so it doesn't eat your week" },
+};
+const FALLBACK_SERVICE = { name: "Bid Writing", why: "making sure the submission actually matches what evaluators score" };
+
+function escHtml(s) {
+  return String(s ?? "").replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+}
+
+function tierCopy(tier, service, tenderTitle) {
+  if (tier === "Strong") {
+    return {
+      offerTitle: "Worth a second read",
+      breakdown: `Based on what you told us, you're in a strong position on ${tenderTitle}. The main thing worth tightening before you submit is ${service.why}, nothing more fundamental than that.`,
+      offer: "Even a strong bid benefits from someone reading it cold before it goes in, since you already know what you meant and a reviewer doesn't. If you'd like me to read this one before you submit, just reply to this email and I'll make time this week.",
+    };
+  }
+  if (tier === "Worth a Closer Look") {
+    return {
+      offerTitle: "Where I'd start",
+      breakdown: `Nothing here rules you out of ${tenderTitle}, but ${service.why} is the gap most likely to cost marks if it's left unaddressed.`,
+      offer: `${service.name} is what closes this gap, and it's usually quicker to fix than people expect going in. Reply to this email and I'll walk you through what that looks like for this specific tender.`,
+    };
+  }
+  return {
+    offerTitle: "A straight read before you commit time",
+    breakdown: `The honest read on ${tenderTitle} is that ${service.why} is the real gap, not your fit for the work itself. That's exactly the kind of thing we help close, often faster than people expect.`,
+    offer: "That's exactly the kind of gap I help close, usually faster than people expect going in. Reply to this email and I'll give you a straight answer on whether this one is realistically winnable for you, before you spend more time on it.",
+  };
+}
+
+function factRow(label, value, isLast) {
+  return (
+    `<tr><td style="padding:9px 0;${isLast ? "" : "border-bottom:1px solid #d0e8ee;"}">` +
+      `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>` +
+        `<td style="width:150px;vertical-align:top;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;font-weight:600;color:#1c3d4f">${escHtml(label)}</td>` +
+        `<td style="vertical-align:top;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;color:#4a6572">${escHtml(value)}</td>` +
+      `</tr></table>` +
+    `</td></tr>`
+  );
+}
+
+function card(innerHtml, bg) {
+  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:18px"><tr><td style="background:${bg || "#ffffff"};border:1px solid #d0e8ee;border-radius:12px;padding:22px">${innerHtml}</td></tr></table>`;
+}
+
+function cardHeading(text) {
+  return `<div style="font-family:'Source Serif 4',Georgia,'Times New Roman',serif;font-size:16px;font-weight:600;color:#1c3d4f;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid #d0e8ee">${escHtml(text)}</div>`;
+}
+
+// The full personalised report -- what the lead actually receives, not
+// just an "unlocked" repeat of the free on-page teaser. See the reviewed
+// mockup this was built from for why it's shaped this way (plain fact-row
+// cards matching the real site, no pills/eyebrows/arrows, named sign-off).
+function buildLeadReportHtml(body) {
+  const tenderTitle = body.tenderTitle || "this tender";
+  const service = SERVICES[body.weakestStep] || FALLBACK_SERVICE;
+  const copy = tierCopy(body.scoreTier, service, tenderTitle);
+
+  const deadlineValue = body.deadline
+    ? typeof body.daysLeft === "number"
+      ? `${body.deadline} (${body.daysLeft} day${body.daysLeft === 1 ? "" : "s"} left)`
+      : body.deadline
+    : null;
+
+  const tenderRowsArr = [
+    ["Tender", tenderTitle],
+    ["Buyer", body.buyer],
+    ["Sector", body.sector],
+    ["Est. value", body.value],
+    ["Deadline", deadlineValue],
+  ].filter(([, v]) => v);
+  const tenderRows = tenderRowsArr.map(([l, v], i) => factRow(l, v, i === tenderRowsArr.length - 1)).join("");
+
+  const answers = Array.isArray(body.answers) ? body.answers : [];
+  const answerRows = answers
+    .map((a, i) => {
+      const q = QUESTIONS[a.step];
+      if (!q) return "";
+      const label = q.options[a.points] ?? String(a.points);
+      return factRow(q.text, label, i === answers.length - 1);
+    })
+    .join("");
+
+  const scoreSplitLine = body.scoreSplit
+    ? `<div style="font-family:'Segoe UI',Arial,sans-serif;font-size:12.5px;color:#4a6572;margin-top:10px;font-style:italic">This one is scored ${escHtml(body.scoreSplit)}, so that is where the marks actually are.</div>`
+    : "";
+
+  const replyTo = process.env.REPLY_TO_EMAIL || process.env.ALERT_EMAIL_TO || "hello@hawkeye-solutions.co.uk";
+
+  const preheader =
+    body.scoreTier === "Strong"
+      ? `You scored ${body.score ?? "?"} out of 12 on ${tenderTitle}. Here is the one thing worth tightening.`
+      : body.scoreTier === "Worth a Closer Look"
+      ? `You scored ${body.score ?? "?"} out of 12 on ${tenderTitle}. Here is exactly what to fix first.`
+      : `Your honest breakdown on ${tenderTitle}, plus where to start.`;
+
+  const subject =
+    body.scoreTier === "Strong"
+      ? "Your Bid Readiness Score: Strong"
+      : body.scoreTier === "Worth a Closer Look"
+      ? "Your Bid Readiness Score: Worth a Closer Look"
+      : "Your Bid Readiness Breakdown";
+
+  const html =
+    `<div style="display:none;max-height:0;overflow:hidden;opacity:0">${escHtml(preheader)}</div>` +
+    `<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" align="center" style="width:600px;max-width:100%">` +
+      `<tr><td style="background:#1c3d4f;border-radius:12px 12px 0 0;padding:22px 28px">` +
+        `<div style="font-family:'Source Serif 4',Georgia,'Times New Roman',serif;font-size:17px;font-weight:600;color:#ffffff">Hawkeye Solutions</div>` +
+      `</td></tr>` +
+
+      `<tr><td style="background:#ffffff;border:1px solid #d0e8ee;border-top:none;padding:24px 28px 4px">` +
+        `<div style="font-family:'Source Serif 4',Georgia,'Times New Roman',serif;font-size:21px;font-weight:700;color:#0e4a57;line-height:1.3">Bid Readiness: ${escHtml(body.scoreTier || "Unknown")}</div>` +
+        `<div style="font-family:'Segoe UI',Arial,sans-serif;font-size:13px;color:#4a6572;margin-top:3px">${escHtml(body.score ?? "?")} of 12 points</div>` +
+      `</td></tr>` +
+
+      `<tr><td style="background:#ffffff;border:1px solid #d0e8ee;border-top:none;border-bottom:none;padding:20px 28px 0">` +
+        card(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${tenderRows}</table>`) +
+      `</td></tr>` +
+
+      `<tr><td style="background:#ffffff;border:1px solid #d0e8ee;border-top:none;border-bottom:none;padding:0 28px">` +
+        card(cardHeading("What I'm seeing") +
+          `<div style="font-family:'Segoe UI',Arial,sans-serif;font-size:13.5px;color:#1a2e35;line-height:1.65">${escHtml(copy.breakdown)}</div>` +
+          scoreSplitLine
+        ) +
+      `</td></tr>` +
+
+      `<tr><td style="background:#ffffff;border:1px solid #d0e8ee;border-top:none;border-bottom:none;padding:0 28px">` +
+        card(cardHeading("How you answered") + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${answerRows}</table>`) +
+      `</td></tr>` +
+
+      `<tr><td style="background:#ffffff;border:1px solid #d0e8ee;border-top:none;border-bottom:none;padding:0 28px">` +
+        card(
+          cardHeading("What I'll bring to the call") +
+            `<div style="font-family:'Segoe UI',Arial,sans-serif;font-size:13.5px;color:#1a2e35;line-height:1.65">Beyond your own answers, I also look at who has actually won contracts like this one before: how many suppliers, what size they tend to be, and whether this particular buyer favours a certain scale of company. That is the part that is hard to judge from the outside, so I will bring it into the conversation when we speak rather than guess at it here.</div>`,
+          "#e8f4f7"
+        ) +
+      `</td></tr>` +
+
+      `<tr><td style="background:#1c3d4f;border:1px solid #1c3d4f;border-radius:0 0 12px 12px;padding:24px 28px">` +
+        `<div style="font-family:'Source Serif 4',Georgia,'Times New Roman',serif;font-size:17px;font-weight:600;color:#ffffff;margin-bottom:8px">${escHtml(copy.offerTitle)}</div>` +
+        `<div style="font-family:'Segoe UI',Arial,sans-serif;font-size:13.5px;color:rgba(255,255,255,.88);line-height:1.6;margin-bottom:16px">${escHtml(copy.offer)}</div>` +
+        `<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#ffffff;border-radius:8px"><a href="mailto:${escHtml(replyTo)}" style="display:block;padding:11px 20px;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;font-weight:700;color:#0e4a57;text-decoration:none">Reply to this email</a></td></tr></table>` +
+        `<div style="font-family:'Segoe UI',Arial,sans-serif;font-size:12.5px;color:rgba(255,255,255,.65);margin-top:18px">Philip Pitt, Bid Writing, Hawkeye Solutions</div>` +
+      `</td></tr>` +
+
+      `<tr><td style="padding:18px 6px 0">` +
+        `<div style="font-family:'Segoe UI',Arial,sans-serif;font-size:11.5px;color:#5b7680;line-height:1.6">You are receiving this because you completed the Bid Readiness quiz for this tender on hawkeye-solutions.co.uk.${body.tenderUrl ? ` <a href="${escHtml(body.tenderUrl)}" style="color:#1a6b7c;font-weight:600">View this tender</a>` : ""}</div>` +
+      `</td></tr>` +
+    `</table>`;
+
+  return { subject, html };
+}
+
+async function sendLeadReport(body) {
+  const RESEND_API_KEY = process.env.RESEND_API_KEY;
+  if (!RESEND_API_KEY) {
+    console.warn("quiz-lead: skipping lead report email -- RESEND_API_KEY not set");
+    return;
+  }
+
+  const from = process.env.REPORT_FROM || "Philip Pitt <onboarding@resend.dev>";
+  const replyTo = process.env.REPLY_TO_EMAIL || process.env.ALERT_EMAIL_TO || undefined;
+  const { subject, html } = buildLeadReportHtml(body);
+
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${RESEND_API_KEY}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ from, to: body.email, subject, html, reply_to: replyTo }),
+    });
+    if (!res.ok) {
+      console.error("quiz-lead: lead report email failed", res.status, await res.text());
+    }
+  } catch (err) {
+    console.error("quiz-lead: lead report email error", err);
   }
 }
 
@@ -217,7 +418,7 @@ exports.handler = async (event) => {
 
     // Best-effort only -- the lead is already safely in the CRM above,
     // so an email hiccup here must never turn into a failed response.
-    await sendLeadAlert(body);
+    await Promise.all([sendLeadAlert(body), sendLeadReport(body)]);
 
     return { statusCode: 200, body: JSON.stringify({ ok: true }) };
   } catch (err) {
