@@ -376,12 +376,12 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
       <div class="tl-dot" style="background:var(--text-muted);"></div>
       <div class="tl-label">Published</div>
       <div class="tl-date">9 Dec 2026</div>
-      <div class="tl-rel" style="color:var(--text-muted)">Today</div>
+      <div class="tl-rel" style="color:var(--text-muted)">1 day ago</div>
     </div>
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -547,7 +547,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Property Insurance Services for the British Embassy in Paris", "slug": "property-insurance-services-for-the-british-embassy-in-paris-07ce7a", "value": "£259k", "rawValue": 259350, "sector": "Financial Services", "daysLeft": 26, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Property Insurance Services for the British Embassy in Paris", "slug": "property-insurance-services-for-the-british-embassy-in-paris-07ce7a", "value": "£259k", "rawValue": 259350, "sector": "Financial Services", "buyer": "Foreign, Commonwealth and Development Office", "deadline": "4 Jan 2027", "daysLeft": 25, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -680,6 +680,10 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

@@ -381,7 +381,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -490,7 +490,7 @@ Procurement Assist is publishing this Notice of Amendment made pursuant to the o
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Fire Prevention Services", "slug": "fire-prevention-services-04cfb6", "value": "£50.0m", "rawValue": 50000000, "sector": "Installation Services", "daysLeft": 903, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Fire Prevention Services", "slug": "fire-prevention-services-04cfb6", "value": "£50.0m", "rawValue": 50000000, "sector": "Installation Services", "buyer": "Procurement Assist Limited c/o Integrated Facilities Management Bolton Ltd (iFM Bolton)", "deadline": "31 May 2029", "daysLeft": 902, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -623,6 +623,10 @@ Procurement Assist is publishing this Notice of Amendment made pursuant to the o
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

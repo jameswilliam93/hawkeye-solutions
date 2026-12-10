@@ -381,7 +381,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -482,7 +482,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Provisions", "slug": "provisions-07b2a1", "value": "£39.0m", "rawValue": 39000000, "sector": "Food & Beverages", "daysLeft": 28, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Provisions", "slug": "provisions-07b2a1", "value": "£39.0m", "rawValue": 39000000, "sector": "Food & Beverages", "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)", "deadline": "7 Jan 2027", "daysLeft": 27, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -615,6 +615,10 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

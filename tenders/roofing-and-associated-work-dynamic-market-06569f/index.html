@@ -381,7 +381,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -571,7 +571,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Roofing and Associated Work - Dynamic Market", "slug": "roofing-and-associated-work-dynamic-market-06569f", "value": "", "rawValue": null, "sector": "Works", "daysLeft": 3341, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Roofing and Associated Work - Dynamic Market", "slug": "roofing-and-associated-work-dynamic-market-06569f", "value": "", "rawValue": null, "sector": "Works", "buyer": "PROCUREMENT FOR HOUSING", "deadline": "1 Feb 2036", "daysLeft": 3340, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -704,6 +704,10 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

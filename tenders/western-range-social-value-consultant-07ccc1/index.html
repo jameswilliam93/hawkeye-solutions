@@ -376,12 +376,12 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
       <div class="tl-dot" style="background:var(--text-muted);"></div>
       <div class="tl-label">Published</div>
       <div class="tl-date">7 Dec 2026</div>
-      <div class="tl-rel" style="color:var(--text-muted)">2 days ago</div>
+      <div class="tl-rel" style="color:var(--text-muted)">3 days ago</div>
     </div>
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -569,7 +569,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Western Range Social Value Consultant", "slug": "western-range-social-value-consultant-07ccc1", "value": "£200k", "rawValue": 200000, "sector": "Architecture & Engineering", "daysLeft": 41, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Western Range Social Value Consultant", "slug": "western-range-social-value-consultant-07ccc1", "value": "£200k", "rawValue": 200000, "sector": "Architecture & Engineering", "buyer": "British Museum", "deadline": "20 Jan 2027", "daysLeft": 40, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -702,6 +702,10 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,
@@ -739,7 +743,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
 </div>
 <div class="card">
   <h2 style="font-size:13px">More from British Museum</h2>
-  <div class="rel-tenders"><p class="rel-empty">Nothing else currently listed.</p></div>
+  <div class="rel-tenders"><a class="rel-tender" href="/tenders/western-range-building-envelope-facade-consultant-07cfcc/"><span class="rel-arrow">&rsaquo;</span><span><span class="rel-title">Western Range Building Envelope &amp; Facade Consultant</span><span class="rel-meta">British Museum</span></span></a></div>
 </div>
 <div class="card">
   <h2 style="font-size:13px">Related in Architecture &amp; Engineering</h2>

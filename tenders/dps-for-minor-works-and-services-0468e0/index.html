@@ -381,7 +381,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -573,7 +573,7 @@ During the DPS validity period, an Authorised User or Contracting Authority will
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "DPS for Minor Works and Services", "slug": "dps-for-minor-works-and-services-0468e0", "value": "£250.0m", "rawValue": 250000000.0, "sector": "Works", "daysLeft": 2637, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "DPS for Minor Works and Services", "slug": "dps-for-minor-works-and-services-0468e0", "value": "£250.0m", "rawValue": 250000000.0, "sector": "Works", "buyer": "Hyde Housing Association Ltd", "deadline": "28 Feb 2034", "daysLeft": 2636, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -706,6 +706,10 @@ During the DPS validity period, an Authorised User or Contracting Authority will
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

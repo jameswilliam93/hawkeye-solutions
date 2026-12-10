@@ -376,12 +376,12 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
       <div class="tl-dot" style="background:var(--text-muted);"></div>
       <div class="tl-label">Published</div>
       <div class="tl-date">4 Dec 2026</div>
-      <div class="tl-rel" style="color:var(--text-muted)">5 days ago</div>
+      <div class="tl-rel" style="color:var(--text-muted)">6 days ago</div>
     </div>
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -492,7 +492,7 @@ Suppliers mu</p>
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Employee Healthcare Subscription and Cash Plan Benefit", "slug": "employee-healthcare-subscription-and-cash-plan-benefit-079179", "value": "£292k", "rawValue": 291666.67, "sector": "Public Administration", "daysLeft": 29, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Employee Healthcare Subscription and Cash Plan Benefit", "slug": "employee-healthcare-subscription-and-cash-plan-benefit-079179", "value": "£292k", "rawValue": 291666.67, "sector": "Public Administration", "buyer": "Hafod Housing Association", "deadline": "8 Jan 2027", "daysLeft": 28, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -625,6 +625,10 @@ Suppliers mu</p>
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

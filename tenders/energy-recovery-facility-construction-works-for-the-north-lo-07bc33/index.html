@@ -381,7 +381,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div></div>
 </div>
@@ -548,7 +548,7 @@ The ERF has already been partially completed pursuant to the underlying Contract
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Energy Recovery Facility Construction Works for the North London Heat & Power Project (\"NLHPP\") - Agreement dated 24 January 2022 as previously amended by Variation Agreement No. 1 dated 27 June 2023 and Variation Agreement No. 2 dated 26 July 2026. It is proposed to further amend the Contract by way of a draft Settlement and Variation Agreement No. 3 intended to be signed on 14 December 2026", "slug": "energy-recovery-facility-construction-works-for-the-north-lo-07bc33", "value": "", "rawValue": null, "sector": "Works", "daysLeft": null, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Energy Recovery Facility Construction Works for the North London Heat & Power Project (\"NLHPP\") - Agreement dated 24 January 2022 as previously amended by Variation Agreement No. 1 dated 27 June 2023 and Variation Agreement No. 2 dated 26 July 2026. It is proposed to further amend the Contract by way of a draft Settlement and Variation Agreement No. 3 intended to be signed on 14 December 2026", "slug": "energy-recovery-facility-construction-works-for-the-north-lo-07bc33", "value": "", "rawValue": null, "sector": "Works", "buyer": "North London Waste Authority", "deadline": "", "daysLeft": null, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -681,6 +681,10 @@ The ERF has already been partially completed pursuant to the underlying Contract
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

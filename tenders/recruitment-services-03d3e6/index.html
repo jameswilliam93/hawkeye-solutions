@@ -381,14 +381,14 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-mid);"></div>
       <div class="tl-label">Closes</div>
       <div class="tl-date">23 May 2031</div>
-      <div class="tl-rel" style="color:var(--teal-mid)">in 4.5 years</div>
+      <div class="tl-rel" style="color:var(--teal-mid)">in 4.4 years</div>
     </div></div>
 </div>
 
@@ -540,7 +540,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Recruitment services", "slug": "recruitment-services-03d3e6", "value": "£10.0m", "rawValue": 10000000, "sector": "Recruitment & Staffing", "daysLeft": 1625, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Recruitment services", "slug": "recruitment-services-03d3e6", "value": "£10.0m", "rawValue": 10000000, "sector": "Recruitment & Staffing", "buyer": "Flagship Housing Group", "deadline": "23 May 2031", "daysLeft": 1624, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -673,6 +673,10 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

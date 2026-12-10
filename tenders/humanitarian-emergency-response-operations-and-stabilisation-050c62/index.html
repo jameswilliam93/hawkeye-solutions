@@ -376,19 +376,19 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
       <div class="tl-dot" style="background:var(--text-muted);"></div>
       <div class="tl-label">Published</div>
       <div class="tl-date">3 Dec 2026</div>
-      <div class="tl-rel" style="color:var(--text-muted)">6 days ago</div>
+      <div class="tl-rel" style="color:var(--text-muted)">7 days ago</div>
     </div>
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
-      <div class="tl-dot" style="background:#b7670a;"></div>
+      <div class="tl-dot" style="background:#c0392b;"></div>
       <div class="tl-label">Closes</div>
       <div class="tl-date">18 Dec 2026</div>
-      <div class="tl-rel" style="color:#b7670a">in 9 days</div>
+      <div class="tl-rel" style="color:#c0392b">in 8 days</div>
     </div></div>
 </div>
 
@@ -577,7 +577,7 @@ The Authority considers that the Transfer of Undertakings (Protect</p>
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Humanitarian Emergency Response Operations and Stabilisation 2.0 (HEROS 2.0)", "slug": "humanitarian-emergency-response-operations-and-stabilisation-050c62", "value": "£350.6m", "rawValue": 350600000.0, "sector": "Public Administration", "daysLeft": 8, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Humanitarian Emergency Response Operations and Stabilisation 2.0 (HEROS 2.0)", "slug": "humanitarian-emergency-response-operations-and-stabilisation-050c62", "value": "£350.6m", "rawValue": 350600000.0, "sector": "Public Administration", "buyer": "Foreign, Commonwealth and Development Office", "deadline": "18 Dec 2026", "daysLeft": 7, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -710,6 +710,10 @@ The Authority considers that the Transfer of Undertakings (Protect</p>
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

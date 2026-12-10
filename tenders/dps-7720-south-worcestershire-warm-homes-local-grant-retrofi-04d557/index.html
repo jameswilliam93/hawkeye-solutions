@@ -381,7 +381,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -582,7 +582,7 @@ accountable body for the Midlands Net Zero Hub. It is being put in place to give
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "(DPS 7720) South Worcestershire Warm Homes: Local Grant - Retrofit Installer and Professional Services", "slug": "dps-7720-south-worcestershire-warm-homes-local-grant-retrofi-04d557", "value": "£100.0m", "rawValue": 100000000, "sector": "Works", "daysLeft": 805, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "(DPS 7720) South Worcestershire Warm Homes: Local Grant - Retrofit Installer and Professional Services", "slug": "dps-7720-south-worcestershire-warm-homes-local-grant-retrofi-04d557", "value": "£100.0m", "rawValue": 100000000, "sector": "Works", "buyer": "Derbyshire Dales District Council", "deadline": "22 Feb 2029", "daysLeft": 804, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -715,6 +715,10 @@ accountable body for the Midlands Net Zero Hub. It is being put in place to give
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,

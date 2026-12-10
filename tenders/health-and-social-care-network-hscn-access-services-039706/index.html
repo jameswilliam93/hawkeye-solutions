@@ -381,7 +381,7 @@ footer{background:var(--steel);color:rgba(255,255,255,.6);padding:36px 5% 24px}
     <div class="tl-node">
       <div class="tl-dot" style="background:var(--teal-dark);box-shadow:0 0 0 4px rgba(26,107,124,.15);"></div>
       <div class="tl-label">Today</div>
-      <div class="tl-date">9 Dec 2026</div>
+      <div class="tl-date">10 Dec 2026</div>
       <div class="tl-rel" style="color:var(--teal-dark)">Today</div>
     </div>
     <div class="tl-node">
@@ -556,7 +556,7 @@ Suppliers who are successfully appointed to the DPS will be invited to submit te
 </div>
 <script>
 (function() {
-  var QUIZ_CTX = {"title": "Health and Social Care Network (HSCN) Access Services.", "slug": "health-and-social-care-network-hscn-access-services-039706", "value": "£500.0m", "rawValue": 500000000.0, "sector": "Communications", "daysLeft": 531, "scoreSplit": ""};
+  var QUIZ_CTX = {"title": "Health and Social Care Network (HSCN) Access Services.", "slug": "health-and-social-care-network-hscn-access-services-039706", "value": "£500.0m", "rawValue": 500000000.0, "sector": "Communications", "buyer": "Crown Commercial Service", "deadline": "23 May 2028", "daysLeft": 530, "scoreSplit": ""};
   var quizAnswers = [];
 
   window.quizNext = function(step, points) {
@@ -689,6 +689,10 @@ Suppliers who are successfully appointed to the DPS will be invited to submit te
         sector: QUIZ_CTX.sector,
         value: QUIZ_CTX.value,
         rawValue: QUIZ_CTX.rawValue,
+        buyer: QUIZ_CTX.buyer,
+        deadline: QUIZ_CTX.deadline,
+        daysLeft: QUIZ_CTX.daysLeft,
+        scoreSplit: QUIZ_CTX.scoreSplit,
         score: lead.total,
         scoreTier: lead.scoreTier,
         weakestStep: lead.weakestStep,
