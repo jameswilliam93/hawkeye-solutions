@@ -1,70 +1,5 @@
 [
   {
-    "slug": "flare-india-hospitality-consultant-diagnostic-assessments-im-07c5a4",
-    "href": "/tenders/flare-india-hospitality-consultant-diagnostic-assessments-im-07c5a4/",
-    "title": "FLARE India Hospitality Consultant - Diagnostic Assessments & Implementation Pilots",
-    "reference": "ocds-h6vhtk-07c5a4",
-    "status": "live",
-    "date": "2026-11-27",
-    "deadline": "2026-12-11",
-    "value": "EUR 50k",
-    "sector": "Business Services",
-    "location": "IN",
-    "contracting_authority": "Waste & Resources Action Programme"
-  },
-  {
-    "slug": "bhcc-rs-oakley-house-residential-redevelopment-07bda0",
-    "href": "/tenders/bhcc-rs-oakley-house-residential-redevelopment-07bda0/",
-    "title": "BHCC - RS - Oakley House Residential Redevelopment",
-    "reference": "ocds-h6vhtk-07bda0",
-    "status": "live",
-    "date": "2026-11-17",
-    "deadline": "2026-12-11",
-    "value": "\u00a36.0m",
-    "sector": "Construction Works",
-    "location": "North East England",
-    "contracting_authority": "Brighton and Hove City Council"
-  },
-  {
-    "slug": "post-office-branch-ferndale-07bcb6",
-    "href": "/tenders/post-office-branch-ferndale-07bcb6/",
-    "title": "Post Office Branch - Ferndale",
-    "reference": "ocds-h6vhtk-07bcb6",
-    "status": "live",
-    "date": "2026-11-16",
-    "deadline": "2026-12-11",
-    "value": "\u00a312k",
-    "sector": "Other",
-    "location": "Hampshire and Isle of Wight",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "2026-ws3200788718-software-resellers-07b9fc",
-    "href": "/tenders/2026-ws3200788718-software-resellers-07b9fc/",
-    "title": "2026 WS3200788718 Software Resellers",
-    "reference": "ocds-h6vhtk-07b9fc",
-    "status": "live",
-    "date": "2026-11-11",
-    "deadline": "2026-12-11",
-    "value": "\u00a315.0m",
-    "sector": "IT Services",
-    "location": "East Anglia",
-    "contracting_authority": "Anglian Water Services Limited"
-  },
-  {
-    "slug": "tender-for-building-improvement-works-at-the-ryefields-centr-07b65c",
-    "href": "/tenders/tender-for-building-improvement-works-at-the-ryefields-centr-07b65c/",
-    "title": "Tender for building improvement works at The Ryefields Centre, Ross-On-Wye",
-    "reference": "ocds-h6vhtk-07b65c",
-    "status": "live",
-    "date": "2026-11-11",
-    "deadline": "2026-12-11",
-    "value": "\u00a31.5m",
-    "sector": "Construction Works",
-    "location": "Herefordshire and Worcestershire",
-    "contracting_authority": "Herefordshire Council"
-  },
-  {
     "slug": "nortms-external-audit-07bd77",
     "href": "/tenders/nortms-external-audit-07bd77/",
     "title": "NorTMS External Audit",
@@ -89,19 +24,6 @@
     "sector": "Hospitality",
     "location": "ZA",
     "contracting_authority": "British Council"
-  },
-  {
-    "slug": "refurbishment-and-associated-building-works-framework-0783ae",
-    "href": "/tenders/refurbishment-and-associated-building-works-framework-0783ae/",
-    "title": "Refurbishment and Associated Building Works Framework",
-    "reference": "ocds-h6vhtk-0783ae",
-    "status": "live",
-    "date": "2026-11-06",
-    "deadline": "2026-12-12",
-    "value": "\u00a340.0m",
-    "sector": "Construction Works",
-    "location": "Yorkshire and The Humber",
-    "contracting_authority": "West Yorkshire Fire and Rescue Service"
   },
   {
     "slug": "sir-roger-manwoods-school-grange-sixth-form-refurbishment-07bbd3",
@@ -3588,6 +3510,19 @@
     "contracting_authority": "The Mayor and Commonalty and Citizens of the City of London"
   },
   {
+    "slug": "250246-legionella-mangement-services-07c152",
+    "href": "/tenders/250246-legionella-mangement-services-07c152/",
+    "title": "250246 Legionella Mangement Services",
+    "reference": "ocds-h6vhtk-07c152",
+    "status": "live",
+    "date": "2026-12-11",
+    "deadline": "2026-12-18",
+    "value": "\u00a3950k",
+    "sector": "Maintenance & Repair",
+    "location": "Northern Ireland",
+    "contracting_authority": "Queen's University Belfast"
+  },
+  {
     "slug": "met-ocean-study-07d06b",
     "href": "/tenders/met-ocean-study-07d06b/",
     "title": "Met Ocean Study",
@@ -3651,19 +3586,6 @@
     "sector": "Research & Development",
     "location": "Inner London",
     "contracting_authority": "Science Museum Group"
-  },
-  {
-    "slug": "250246-legionella-mangement-services-07c152",
-    "href": "/tenders/250246-legionella-mangement-services-07c152/",
-    "title": "250246 Legionella Mangement Services",
-    "reference": "ocds-h6vhtk-07c152",
-    "status": "live",
-    "date": "2026-12-10",
-    "deadline": "2026-12-18",
-    "value": "\u00a3950k",
-    "sector": "Maintenance & Repair",
-    "location": "Northern Ireland",
-    "contracting_authority": "Queen's University Belfast"
   },
   {
     "slug": "ukri-7481-downhole-geophysical-equipment-for-hydrogeological-07b631",
@@ -6251,6 +6173,19 @@
     "sector": "Environmental Services",
     "location": "Scotland",
     "contracting_authority": "Scottish Borders Council"
+  },
+  {
+    "slug": "supply-of-loose-furniture-for-great-yarmouth-campus-07bdff",
+    "href": "/tenders/supply-of-loose-furniture-for-great-yarmouth-campus-07bdff/",
+    "title": "Supply of loose furniture for Great Yarmouth campus",
+    "reference": "ocds-h6vhtk-07bdff",
+    "status": "live",
+    "date": "2026-12-12",
+    "deadline": "2026-12-22",
+    "value": "\u00a3500k",
+    "sector": "Furniture",
+    "location": "East Anglia",
+    "contracting_authority": "East Coast College"
   },
   {
     "slug": "specialised-support-for-an-individual-with-complex-needs-065377",
@@ -9332,6 +9267,19 @@
     "sector": "Vehicles & Transport",
     "location": "East Anglia",
     "contracting_authority": "Cambridgeshire County Council"
+  },
+  {
+    "slug": "yavneh-college-cleaning-tender-07d11d",
+    "href": "/tenders/yavneh-college-cleaning-tender-07d11d/",
+    "title": "Yavneh College Cleaning Tender",
+    "reference": "ocds-h6vhtk-07d11d",
+    "status": "live",
+    "date": "2026-12-12",
+    "deadline": "2027-01-06",
+    "value": "\u00a31",
+    "sector": "Environmental Services",
+    "location": "Bedfordshire and Hertfordshire",
+    "contracting_authority": "Yavneh College (RM&C)"
   },
   {
     "slug": "housekeeping-cleaning-services-for-vietnam-hcmn-hanoi-07cfbe",
@@ -14573,6 +14521,19 @@
     "contracting_authority": "Rutherglen & Cambuslang Housing Association  C/o Howden UK Insurance Brokers Ltd"
   },
   {
+    "slug": "maldon-town-council-grounds-maintenance-and-floral-displays-07d11f",
+    "href": "/tenders/maldon-town-council-grounds-maintenance-and-floral-displays-07d11f/",
+    "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+    "reference": "ocds-h6vhtk-07d11f",
+    "status": "live",
+    "date": "2026-12-12",
+    "deadline": "2027-01-15",
+    "value": "\u00a3315k",
+    "sector": "Other",
+    "location": "East of England",
+    "contracting_authority": "Maldon Town Council"
+  },
+  {
     "slug": "the-provision-of-storage-maintenance-and-transportation-of-p-06151a",
     "href": "/tenders/the-provision-of-storage-maintenance-and-transportation-of-p-06151a/",
     "title": "The Provision of Storage, Maintenance and Transportation of Portable Hygiene Units to Protracted Incidents",
@@ -17990,6 +17951,19 @@
     "sector": "Services",
     "location": "UK",
     "contracting_authority": "ENERGY SYSTEMS CATAPULT LIMITED"
+  },
+  {
+    "slug": "early-works-partner-reservoir-framework-07d11b",
+    "href": "/tenders/early-works-partner-reservoir-framework-07d11b/",
+    "title": "Early Works Partner Reservoir Framework",
+    "reference": "ocds-h6vhtk-07d11b",
+    "status": "live",
+    "date": "2026-12-12",
+    "deadline": "2027-01-22",
+    "value": "\u00a376.2m",
+    "sector": "Architecture & Engineering",
+    "location": "UK",
+    "contracting_authority": "Anglian Water Services Ltd"
   },
   {
     "slug": "framework-agreement-for-the-provision-of-send-childrens-shor-06ce30",
@@ -38114,96 +38088,5 @@
     "sector": "Services",
     "location": "Shropshire and Staffordshire",
     "contracting_authority": "NHS Staffordshire and Stoke-on-Trent Integrated Care Board"
-  },
-  {
-    "slug": "nhs-bristol-north-somerset-south-gloucestershire-icb-msk1322-067d3f",
-    "href": "/tenders/nhs-bristol-north-somerset-south-gloucestershire-icb-msk1322-067d3f/",
-    "title": "NHS Bristol, North Somerset, South Gloucestershire ICB  MSK13/22/getUBetter",
-    "reference": "ocds-h6vhtk-067d3f",
-    "status": "live",
-    "date": "2026-06-15",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Gloucestershire and Bristol",
-    "contracting_authority": "NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD"
-  },
-  {
-    "slug": "apms-slough-05e11d",
-    "href": "/tenders/apms-slough-05e11d/",
-    "title": "APMS Slough",
-    "reference": "ocds-h6vhtk-05e11d",
-    "status": "live",
-    "date": "2026-06-15",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "South East England",
-    "contracting_authority": "NHS Frimley Integrated Care Board"
-  },
-  {
-    "slug": "great-ormond-street-hospital-blood-sciences-06a72c",
-    "href": "/tenders/great-ormond-street-hospital-blood-sciences-06a72c/",
-    "title": "Great Ormond Street Hospital - Blood Sciences",
-    "reference": "ocds-h6vhtk-06a72c",
-    "status": "live",
-    "date": "2026-06-15",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Tyne and Wear",
-    "contracting_authority": "The Newcastle Upon Tyne Hospitals NHS Foundation Trust"
-  },
-  {
-    "slug": "royal-borough-of-windsor-and-maidenhead-rbwm-same-day-servic-05e115",
-    "href": "/tenders/royal-borough-of-windsor-and-maidenhead-rbwm-same-day-servic-05e115/",
-    "title": "Royal Borough of Windsor and Maidenhead (RBWM) Same Day Service",
-    "reference": "ocds-h6vhtk-05e115",
-    "status": "live",
-    "date": "2026-06-15",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "South East England",
-    "contracting_authority": "NHS Frimley Integrated Care Board"
-  },
-  {
-    "slug": "swindon-and-wiltshire-community-eating-disorder-service-067ec6",
-    "href": "/tenders/swindon-and-wiltshire-community-eating-disorder-service-067ec6/",
-    "title": "Swindon and Wiltshire Community Eating Disorder Service",
-    "reference": "ocds-h6vhtk-067ec6",
-    "status": "live",
-    "date": "2026-06-15",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Gloucestershire and Bristol",
-    "contracting_authority": "NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD"
-  },
-  {
-    "slug": "mobile-dental-inclusion-and-outreach-service-059c36",
-    "href": "/tenders/mobile-dental-inclusion-and-outreach-service-059c36/",
-    "title": "Mobile Dental Inclusion and Outreach Service",
-    "reference": "ocds-h6vhtk-059c36",
-    "status": "live",
-    "date": "2026-06-15",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "South East England",
-    "contracting_authority": "NHS HAMPSHIRE AND THE ISLE OF WIGHT INTEGRATED CARE BOARD"
-  },
-  {
-    "slug": "apms-contract-for-the-provision-of-primary-medical-services-065ef1",
-    "href": "/tenders/apms-contract-for-the-provision-of-primary-medical-services-065ef1/",
-    "title": "APMS Contract for the Provision of Primary Medical Services at the Anchor Centre and Meridian Practice (Direct Award Process C)",
-    "reference": "ocds-h6vhtk-065ef1",
-    "status": "live",
-    "date": "2026-06-15",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "West Midlands",
-    "contracting_authority": "NHS Coventry and Warwickshire Integrated Care Board (ICB)"
   }
 ]
