@@ -1,31 +1,5 @@
 [
   {
-    "slug": "nortms-external-audit-07bd77",
-    "href": "/tenders/nortms-external-audit-07bd77/",
-    "title": "NorTMS External Audit",
-    "reference": "ocds-h6vhtk-07bd77",
-    "status": "live",
-    "date": "2026-11-17",
-    "deadline": "2026-12-12",
-    "value": "",
-    "sector": "IT Services",
-    "location": "Greater Manchester",
-    "contracting_authority": "Transport for the North"
-  },
-  {
-    "slug": "itt-for-exam-venue-hire-services-for-south-africa-07bc3d",
-    "href": "/tenders/itt-for-exam-venue-hire-services-for-south-africa-07bc3d/",
-    "title": "ITT for Exam Venue Hire Services for South Africa",
-    "reference": "ocds-h6vhtk-07bc3d",
-    "status": "live",
-    "date": "2026-11-16",
-    "deadline": "2026-12-12",
-    "value": "\u00a3170k",
-    "sector": "Hospitality",
-    "location": "ZA",
-    "contracting_authority": "British Council"
-  },
-  {
     "slug": "sir-roger-manwoods-school-grange-sixth-form-refurbishment-07bbd3",
     "href": "/tenders/sir-roger-manwoods-school-grange-sixth-form-refurbishment-07bbd3/",
     "title": "Sir Roger Manwood's School - Grange Sixth Form refurbishment",
@@ -37,19 +11,6 @@
     "sector": "Construction Works",
     "location": "North East England",
     "contracting_authority": "SIR ROGER MANWOOD'S SCHOOL"
-  },
-  {
-    "slug": "cbc-2192-t-zh-fire-systems-and-equipment-servicing-and-maint-07bc2c",
-    "href": "/tenders/cbc-2192-t-zh-fire-systems-and-equipment-servicing-and-maint-07bc2c/",
-    "title": "CBC-2192-T-ZH Fire Systems and Equipment Servicing and Maintenance",
-    "reference": "ocds-h6vhtk-07bc2c",
-    "status": "live",
-    "date": "2026-11-13",
-    "deadline": "2026-12-13",
-    "value": "\u00a3405k",
-    "sector": "Maintenance & Repair",
-    "location": "Bedfordshire and Hertfordshire",
-    "contracting_authority": "Central Bedfordshire Council"
   },
   {
     "slug": "mandatory-training-for-students-enrolled-on-healthcare-progr-07ba15",
@@ -14142,6 +14103,19 @@
     "sector": "Other",
     "location": "Cornwall",
     "contracting_authority": "Post Office Limited"
+  },
+  {
+    "slug": "healthy-homes-dorset-2027-06a2e2",
+    "href": "/tenders/healthy-homes-dorset-2027-06a2e2/",
+    "title": "Healthy Homes Dorset 2027",
+    "reference": "ocds-h6vhtk-06a2e2",
+    "status": "live",
+    "date": "2026-12-13",
+    "deadline": "2027-01-14",
+    "value": "\u00a316.0m",
+    "sector": "Construction Works",
+    "location": "Dorset and Somerset",
+    "contracting_authority": "Dorset Council"
   },
   {
     "slug": "welsh-and-english-translation-transcription-interpretation-f-07d10e",
@@ -37984,109 +37958,5 @@
     "sector": "Goods",
     "location": "Tyne and Wear",
     "contracting_authority": "The Newcastle Upon Tyne Hospitals NHS Foundation Trust"
-  },
-  {
-    "slug": "cleaning-services-02aeba",
-    "href": "/tenders/cleaning-services-02aeba/",
-    "title": "Cleaning Services",
-    "reference": "ocds-h6vhtk-02aeba",
-    "status": "live",
-    "date": "2026-06-16",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "North East England",
-    "contracting_authority": "NEUPC Ltd"
-  },
-  {
-    "slug": "security-services-02f62c",
-    "href": "/tenders/security-services-02f62c/",
-    "title": "Security Services",
-    "reference": "ocds-h6vhtk-02f62c",
-    "status": "live",
-    "date": "2026-06-16",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "North East England",
-    "contracting_authority": "NEUPC Ltd"
-  },
-  {
-    "slug": "bnssg-icb-self-injury-support-service-065f47",
-    "href": "/tenders/bnssg-icb-self-injury-support-service-065f47/",
-    "title": "BNSSG ICB - Self Injury Support Service",
-    "reference": "ocds-h6vhtk-065f47",
-    "status": "live",
-    "date": "2026-06-16",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Gloucestershire and Bristol",
-    "contracting_authority": "NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD"
-  },
-  {
-    "slug": "urology-service-06ac23",
-    "href": "/tenders/urology-service-06ac23/",
-    "title": "Urology Service",
-    "reference": "ocds-h6vhtk-06ac23",
-    "status": "live",
-    "date": "2026-06-16",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Tyne and Wear",
-    "contracting_authority": "The Newcastle Upon Tyne Hospitals NHS Foundation Trust"
-  },
-  {
-    "slug": "mri-scanning-for-neurology-06aa86",
-    "href": "/tenders/mri-scanning-for-neurology-06aa86/",
-    "title": "MRI Scanning for Neurology",
-    "reference": "ocds-h6vhtk-06aa86",
-    "status": "live",
-    "date": "2026-06-16",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Tyne and Wear",
-    "contracting_authority": "The Newcastle Upon Tyne Hospitals NHS Foundation Trust"
-  },
-  {
-    "slug": "bnssg-icb-womens-crisis-house-065f3c",
-    "href": "/tenders/bnssg-icb-womens-crisis-house-065f3c/",
-    "title": "BNSSG ICB -  Women's Crisis House",
-    "reference": "ocds-h6vhtk-065f3c",
-    "status": "live",
-    "date": "2026-06-16",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Gloucestershire and Bristol",
-    "contracting_authority": "NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD"
-  },
-  {
-    "slug": "somerset-suicide-bereavement-support-service-068486",
-    "href": "/tenders/somerset-suicide-bereavement-support-service-068486/",
-    "title": "Somerset Suicide Bereavement Support Service",
-    "reference": "ocds-h6vhtk-068486",
-    "status": "live",
-    "date": "2026-06-16",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Dorset and Somerset",
-    "contracting_authority": "NHS SOMERSET INTEGRATED CARE BOARD"
-  },
-  {
-    "slug": "provision-of-apms-services-at-gordon-street-surgery-04e9ec",
-    "href": "/tenders/provision-of-apms-services-at-gordon-street-surgery-04e9ec/",
-    "title": "Provision of APMS Services at Gordon Street Surgery",
-    "reference": "ocds-h6vhtk-04e9ec",
-    "status": "live",
-    "date": "2026-06-16",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Shropshire and Staffordshire",
-    "contracting_authority": "NHS Staffordshire and Stoke-on-Trent Integrated Care Board"
   }
 ]
