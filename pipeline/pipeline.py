@@ -455,6 +455,14 @@ def load_progress() -> dict:
             pass
     return {"done_months": []}
 
+def load_state() -> dict:
+    if STATE_FILE.exists():
+        try:
+            return json.loads(STATE_FILE.read_text())
+        except Exception:
+            pass
+    return {}
+
 def save_progress(progress: dict):
     PROGRESS_FILE.write_text(json.dumps(progress, indent=2))
 
@@ -539,8 +547,22 @@ def main():
 
     else:
         log.info("Daily update starting")
-        date_from = (now - timedelta(days=1)).strftime("%Y-%m-%dT00:00:00")
-        date_to   = now.strftime("%Y-%m-%dT%H:%M:%S")
+        # Fetch from the last *successful* run (STATE_FILE is only ever written
+        # after success, so this naturally self-heals a missed/failed day
+        # instead of only ever looking back a fixed 24 hours). A 6-hour overlap
+        # guards against API publish lag; re-fetched tenders just merge safely
+        # via write_output's id-based dedup. Falls back to the original fixed
+        # 1-day lookback if there's no state yet (first run) or it's unreadable.
+        default_from = (now - timedelta(days=1)).strftime("%Y-%m-%dT00:00:00")
+        last_run_iso = load_state().get("last_run")
+        date_from = default_from
+        if last_run_iso:
+            try:
+                last_run_dt = datetime.fromisoformat(last_run_iso)
+                date_from = (last_run_dt - timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%S")
+            except Exception:
+                date_from = default_from
+        date_to = now.strftime("%Y-%m-%dT%H:%M:%S")
         log.info(f"Fetching {date_from} → {date_to}")
 
         try:
