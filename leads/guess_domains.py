@@ -42,9 +42,12 @@ LOG_FILE    = Path(__file__).parent / "guess_domains.log"
 
 TIMEOUT = 6
 REQUEST_DELAY = 0.1
-TLDS = [".co.uk", ".com"]
+TLDS = [".co.uk", ".com", ".uk", ".org.uk"]
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; HawkeyeLeadResearch/1.0)"}
 LEGAL_SUFFIXES = re.compile(r"\b(limited|ltd|llp|plc|llc)\b\.?", re.I)
+# A real domain is often shorter than the registered legal name — these
+# generic business-descriptor words get tried both with and without.
+TRAILING_GENERIC_WORDS = {"solutions", "services", "group", "consultancy", "associates", "partners", "holdings", "international", "uk"}
 
 logging.basicConfig(
     level=logging.INFO,
@@ -127,21 +130,48 @@ def fetch_site(domain):
     return {"fetched_ok": False}
 
 
-def slugs_for(company_name):
+def hypotheses_for(company_name):
+    """Yields (candidate_domains, verification_words) pairs, most specific
+    (full name) first, then with trailing generic words dropped one at a
+    time — tried in that order so the full-name match wins when it exists,
+    and a shorter guess is only trusted against the words it actually
+    kept (requiring "solutions" on the page when the guessed domain
+    deliberately dropped it would just produce false negatives)."""
     name = LEGAL_SUFFIXES.sub("", company_name)
     words = re.findall(r"[a-z0-9]+", name.lower())
     if not words:
-        return []
-    bases = list(dict.fromkeys(["".join(words), "-".join(words)]))
-    return [base + tld for base in bases for tld in TLDS], words
+        return
+
+    def candidates_for(word_list):
+        bases = list(dict.fromkeys(["".join(word_list), "-".join(word_list)]))
+        return [base + tld for base in bases for tld in TLDS]
+
+    yield candidates_for(words), words
+
+    trimmed = words
+    while len(trimmed) > 1 and trimmed[-1] in TRAILING_GENERIC_WORDS:
+        trimmed = trimmed[:-1]
+        yield candidates_for(trimmed), trimmed
 
 
 def looks_like_match(site, words):
     """Require every distinctive word in the company name to appear on the
     page — a single generic word matching (e.g. "plus") isn't enough and
     was producing real false positives (Kare Plus -> an unrelated betting
-    site) before this was tightened."""
-    text = f"{site.get('title','')} {site.get('meta_description','')} {site.get('body_text','')}".lower()
+    site) before this was tightened.
+
+    Also require some actual page content. A parked/placeholder domain
+    can resolve fine with an essentially empty page whose only text is a
+    browser-generated title matching the bare domain itself — which
+    trivially "contains" every word of a squashed company name without
+    there being a real business behind it (caught live: adamsonpartners.com
+    resolves with title "adamsonpartners.com" and nothing else)."""
+    body = (site.get("body_text") or "").strip()
+    title = (site.get("title") or "").strip()
+    domain_like_title = "." in title and " " not in title  # e.g. "adamsonpartners.com"
+    if len(body) < 80 and (not title or domain_like_title):
+        return False
+    text = f"{title} {site.get('meta_description','')} {body}".lower()
     significant = [w for w in words if len(w) > 3]
     if not significant:
         return False
@@ -167,16 +197,18 @@ def main():
 
     for i, lead in enumerate(tier2, start=1):
         number = lead["company_number"]
-        if number in state:
-            continue
-        candidates, words = slugs_for(lead["company_name"])
+        if number in state and state[number].get("fetched_ok"):
+            continue  # already matched — re-running only retries previous misses
         found = None
-        for domain in candidates:
-            site = fetch_site(domain)
-            if site["fetched_ok"] and looks_like_match(site, words):
-                found = {"domain": domain, **site}
+        for candidates, words in hypotheses_for(lead["company_name"]):
+            for domain in candidates:
+                site = fetch_site(domain)
+                if site["fetched_ok"] and looks_like_match(site, words):
+                    found = {"domain": domain, **site}
+                    break
+                time.sleep(REQUEST_DELAY)
+            if found:
                 break
-            time.sleep(REQUEST_DELAY)
         state[number] = found or {"domain": None, "fetched_ok": False}
         if i % 50 == 0:
             STATE_FILE.write_text(json.dumps(state))
