@@ -100,8 +100,22 @@ def normalise_number(num: str) -> str:
     return num.zfill(8) if num.isdigit() else num
 
 
+LEGAL_SUFFIX_RE = re.compile(r"\b(limited|ltd|llp|plc|llc|inc)\b\.?,?", re.I)
+TRADING_AS_RE = re.compile(r"\bt\s*/?\s*a\b.*$", re.I)  # "T/A ..." (or "TA ...") and everything after
+
+
 def normalise_name(name: str) -> str:
-    return " ".join((name or "").strip().upper().split())
+    """Matching on exact-after-uppercasing alone left real duplicates
+    uncollapsed — the same company sitting in the CRM up to 4 times
+    (seen live: "Reed Specialist Recruitment Ltd." / "Limited" / "Limited
+    T/A Reed Specialist Recruitment" / "Limited,") because punctuation,
+    legal suffix style, and a trading-as clause all varied. Strip all
+    three before comparing."""
+    name = (name or "").strip()
+    name = TRADING_AS_RE.sub("", name)
+    name = LEGAL_SUFFIX_RE.sub("", name)
+    name = re.sub(r"[^A-Za-z0-9]+", " ", name)
+    return " ".join(name.upper().split())
 
 
 def first_nonempty(values: list[str]) -> str:
