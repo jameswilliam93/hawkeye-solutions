@@ -2,7 +2,7 @@ name: Update tenders
 
 on:
   schedule:
-    - cron: '0 6 * * *'  # 06:00 UTC daily
+    - cron: '17 6 * * *'  # 06:17 UTC daily -- off the top of the hour to avoid GitHub's scheduler congestion/drift
   workflow_dispatch: {}
 
 permissions:
