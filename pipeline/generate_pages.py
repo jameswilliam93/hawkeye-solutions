@@ -1524,10 +1524,11 @@ def build_page(t: dict, slug: str, is_closed: bool, buyer_others=None, sector_re
         seo_title += f" – {buyer}"
     seo_title += " | UK Government Tender | Hawkeye Solutions"
     if len(seo_title) > 65:
-        if len(title_raw) > 52:
-            seo_title = f"{title_raw[:52].rstrip()}… | Hawkeye Solutions"
-        else:
-            seo_title = f"{title_raw} | Hawkeye Solutions"
+        # Keep the full tender title intact rather than cutting it mid-sentence —
+        # the trailing words (location, item name) are usually what people search
+        # for, and Google truncates display on its own without losing indexing
+        # value from the untruncated tag.
+        seo_title = f"{title_raw} | Hawkeye Solutions"
 
     return f"""<!DOCTYPE html>
 <html lang="en">
