@@ -1,70 +1,5 @@
 [
   {
-    "slug": "post-office-branch-london-road-07cc4e",
-    "href": "/tenders/post-office-branch-london-road-07cc4e/",
-    "title": "Post Office Branch - London Road",
-    "reference": "ocds-h6vhtk-07cc4e",
-    "status": "live",
-    "date": "2026-12-07",
-    "deadline": "2026-12-16",
-    "value": "\u00a38k",
-    "sector": "Other",
-    "location": "Surrey and Sussex",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "fdis-cranwell-replacement-boilers-and-ccus-etc-to-a-plant-ro-07ca2e",
-    "href": "/tenders/fdis-cranwell-replacement-boilers-and-ccus-etc-to-a-plant-ro-07ca2e/",
-    "title": "FDIS - Cranwell replacement boilers and CCUs etc. to a plant room serving a single large domestic property - FY2026/27 - Amey Central Region - East Midlands",
-    "reference": "ocds-h6vhtk-07ca2e",
-    "status": "live",
-    "date": "2026-12-03",
-    "deadline": "2026-12-16",
-    "value": "\u00a3113k",
-    "sector": "Works",
-    "location": "East Midlands",
-    "contracting_authority": "AMEY DEFENCE SERVICES LIMITED"
-  },
-  {
-    "slug": "procurement-of-membrane-aerated-biofilm-reactor-mabr-systems-06eee1",
-    "href": "/tenders/procurement-of-membrane-aerated-biofilm-reactor-mabr-systems-06eee1/",
-    "title": "Procurement of Membrane Aerated Biofilm Reactor (MABR) systems",
-    "reference": "ocds-h6vhtk-06eee1",
-    "status": "live",
-    "date": "2026-11-06",
-    "deadline": "2026-12-16",
-    "value": "\u00a344.4m",
-    "sector": "Industrial Machinery",
-    "location": "UK",
-    "contracting_authority": "SEVERN TRENT WATER LIMITED"
-  },
-  {
-    "slug": "short-breaks-for-disabled-children-and-young-people-077415",
-    "href": "/tenders/short-breaks-for-disabled-children-and-young-people-077415/",
-    "title": "Short Breaks for Disabled Children and Young People",
-    "reference": "ocds-h6vhtk-077415",
-    "status": "live",
-    "date": "2026-12-14",
-    "deadline": "2026-12-17",
-    "value": "\u00a39.7m",
-    "sector": "Health & Social Care",
-    "location": "Inner London",
-    "contracting_authority": "London Borough of Lambeth"
-  },
-  {
-    "slug": "su0227-student-recruitment-services-in-south-asia-07b8dc",
-    "href": "/tenders/su0227-student-recruitment-services-in-south-asia-07b8dc/",
-    "title": "SU02(27) Student Recruitment Services in South Asia",
-    "reference": "ocds-h6vhtk-07b8dc",
-    "status": "live",
-    "date": "2026-12-08",
-    "deadline": "2026-12-17",
-    "value": "\u00a3750k",
-    "sector": "Education & Training",
-    "location": "UK",
-    "contracting_authority": "Swansea University"
-  },
-  {
     "slug": "pride-in-place-programme-community-engagement-survey-support-07cd80",
     "href": "/tenders/pride-in-place-programme-community-engagement-survey-support-07cd80/",
     "title": "Pride in Place Programme -Community Engagement, Survey Support and Pride in Place Plan Development Services.",
@@ -91,58 +26,6 @@
     "contracting_authority": "Golding Homes"
   },
   {
-    "slug": "birmingham-metropolitan-college-tender-for-cleaning-services-07c09d",
-    "href": "/tenders/birmingham-metropolitan-college-tender-for-cleaning-services-07c09d/",
-    "title": "Birmingham Metropolitan College Tender for Cleaning Services Contract",
-    "reference": "ocds-h6vhtk-07c09d",
-    "status": "live",
-    "date": "2026-12-07",
-    "deadline": "2026-12-17",
-    "value": "\u00a32.2m",
-    "sector": "Environmental Services",
-    "location": "UK",
-    "contracting_authority": "BMet College"
-  },
-  {
-    "slug": "radon-gas-monitoring-and-assessment-services-provision-of-07ca81",
-    "href": "/tenders/radon-gas-monitoring-and-assessment-services-provision-of-07ca81/",
-    "title": "Radon Gas Monitoring and Assessment Services [Provision of]",
-    "reference": "ocds-h6vhtk-07ca81",
-    "status": "live",
-    "date": "2026-12-03",
-    "deadline": "2026-12-17",
-    "value": "\u00a330k",
-    "sector": "Maintenance & Repair",
-    "location": "West Wales",
-    "contracting_authority": "Swansea Bay University Health Board"
-  },
-  {
-    "slug": "event-management-and-production-for-uk-film-week-in-morocco-07c9ad",
-    "href": "/tenders/event-management-and-production-for-uk-film-week-in-morocco-07c9ad/",
-    "title": "Event Management and production for UK film week in Morocco",
-    "reference": "ocds-h6vhtk-07c9ad",
-    "status": "live",
-    "date": "2026-12-03",
-    "deadline": "2026-12-17",
-    "value": "\u00a335k",
-    "sector": "Events & Conferences",
-    "location": "MA",
-    "contracting_authority": "British Council"
-  },
-  {
-    "slug": "nepo407-food-supply-06b7f9",
-    "href": "/tenders/nepo407-food-supply-06b7f9/",
-    "title": "NEPO407 - Food Supply",
-    "reference": "ocds-h6vhtk-06b7f9",
-    "status": "live",
-    "date": "2026-12-02",
-    "deadline": "2026-12-17",
-    "value": "\u00a3200.0m",
-    "sector": "Food & Beverages",
-    "location": "North East England",
-    "contracting_authority": "The Association of North East Councils Limited (NEPO)"
-  },
-  {
     "slug": "peatlands-restoration-scrub-control-on-brackagh-assi-funded-07c50a",
     "href": "/tenders/peatlands-restoration-scrub-control-on-brackagh-assi-funded-07c50a/",
     "title": "Peatlands Restoration - Scrub Control on Brackagh ASSI funded by PEACEPLUS PEAT+",
@@ -154,19 +37,6 @@
     "sector": "Construction Works",
     "location": "Northern Ireland",
     "contracting_authority": "Armagh City Banbridge and Craigavon Borough Council"
-  },
-  {
-    "slug": "strategic-transport-corridor-studies-07c466",
-    "href": "/tenders/strategic-transport-corridor-studies-07c466/",
-    "title": "Strategic Transport Corridor Studies",
-    "reference": "ocds-h6vhtk-07c466",
-    "status": "live",
-    "date": "2026-11-26",
-    "deadline": "2026-12-17",
-    "value": "\u00a3150k",
-    "sector": "Architecture & Engineering",
-    "location": "Yorkshire and The Humber",
-    "contracting_authority": "York and North Yorkshire Combined Authority"
   },
   {
     "slug": "post-office-branch-allerton-07c3f4",
@@ -208,19 +78,6 @@
     "contracting_authority": "Post Office Limited"
   },
   {
-    "slug": "frimley-lodge-car-park-project-07b566",
-    "href": "/tenders/frimley-lodge-car-park-project-07b566/",
-    "title": "Frimley Lodge Car Park Project",
-    "reference": "ocds-h6vhtk-07b566",
-    "status": "live",
-    "date": "2026-11-25",
-    "deadline": "2026-12-17",
-    "value": "\u00a31.2m",
-    "sector": "Construction Works",
-    "location": "Surrey and Sussex",
-    "contracting_authority": "Surrey Heath Borough Council"
-  },
-  {
     "slug": "post-office-branch-brayton-07c32a",
     "href": "/tenders/post-office-branch-brayton-07c32a/",
     "title": "Post Office Branch - Brayton",
@@ -245,32 +102,6 @@
     "sector": "Research & Development",
     "location": "Inner London",
     "contracting_authority": "Improvement and Development Agency for Local Government (IDeA)"
-  },
-  {
-    "slug": "3-high-swivel-dumpers-07c2cd",
-    "href": "/tenders/3-high-swivel-dumpers-07c2cd/",
-    "title": "3 High Swivel Dumpers",
-    "reference": "ocds-h6vhtk-07c2cd",
-    "status": "live",
-    "date": "2026-11-24",
-    "deadline": "2026-12-17",
-    "value": "\u00a375k",
-    "sector": "Vehicles & Transport",
-    "location": "Leicestershire and Northamptonshire",
-    "contracting_authority": "Leicester City Council"
-  },
-  {
-    "slug": "t2627-046-hospitality-provision-coffee-kiosk-with-canopy-nav-07c23a",
-    "href": "/tenders/t2627-046-hospitality-provision-coffee-kiosk-with-canopy-nav-07c23a/",
-    "title": "T2627-046 HOSPITALITY PROVISION-COFFEE KIOSK WITH CANOPY, NAVIGATION HOUSE",
-    "reference": "ocds-h6vhtk-07c23a",
-    "status": "live",
-    "date": "2026-11-24",
-    "deadline": "2026-12-17",
-    "value": "\u00a3148k",
-    "sector": "Construction Works",
-    "location": "Northern Ireland",
-    "contracting_authority": "Lisburn and Castlereagh City Council"
   },
   {
     "slug": "provision-of-works-for-sudborough-house-and-the-workshop-07c10b",
@@ -325,32 +156,6 @@
     "contracting_authority": "Northamptonshire Healthcare NHS Foundation Trust"
   },
   {
-    "slug": "1086555735-t1431-defective-on-train-equipment-and-train-canc-07c104",
-    "href": "/tenders/1086555735-t1431-defective-on-train-equipment-and-train-canc-07c104/",
-    "title": "1086555735 T1431 - Defective On-Train Equipment and train cancellations: Understanding decision-making in degraded operation",
-    "reference": "ocds-h6vhtk-07c104",
-    "status": "live",
-    "date": "2026-11-23",
-    "deadline": "2026-12-17",
-    "value": "\u00a3125k",
-    "sector": "Research & Development",
-    "location": "Inner London",
-    "contracting_authority": "RSSB"
-  },
-  {
-    "slug": "procurement-for-loler-thorough-examination-and-inspection-se-07be61",
-    "href": "/tenders/procurement-for-loler-thorough-examination-and-inspection-se-07be61/",
-    "title": "Procurement for LOLER Thorough Examination and Inspection Services (Habinteg)",
-    "reference": "ocds-h6vhtk-07be61",
-    "status": "live",
-    "date": "2026-11-23",
-    "deadline": "2026-12-17",
-    "value": "\u00a3370k",
-    "sector": "Maintenance & Repair",
-    "location": "North East England",
-    "contracting_authority": "Habinteg Housing Association Limited"
-  },
-  {
     "slug": "id-6665359-daera-niea-the-collection-and-disposal-of-waste-a-07bff4",
     "href": "/tenders/id-6665359-daera-niea-the-collection-and-disposal-of-waste-a-07bff4/",
     "title": "ID 6665359 - DAERA - NIEA - The Collection and Disposal of Waste at Bonfire Sites",
@@ -362,19 +167,6 @@
     "sector": "Environmental Services",
     "location": "Northern Ireland",
     "contracting_authority": "Northern Ireland Environment Agency"
-  },
-  {
-    "slug": "supply-of-swimming-products-07bfc6",
-    "href": "/tenders/supply-of-swimming-products-07bfc6/",
-    "title": "Supply of Swimming Products",
-    "reference": "ocds-h6vhtk-07bfc6",
-    "status": "live",
-    "date": "2026-11-19",
-    "deadline": "2026-12-17",
-    "value": "\u00a3140k",
-    "sector": "Clothing & Textiles",
-    "location": "East Anglia",
-    "contracting_authority": "Ipswich Borough Council"
   },
   {
     "slug": "id-6689974-dfe-invest-ni-global-spirits-database-07bf8c",
@@ -390,149 +182,6 @@
     "contracting_authority": "Invest Northern Ireland"
   },
   {
-    "slug": "rfq-202650-nmandd-peaceplus-thriving-together-minority-commu-07bf72",
-    "href": "/tenders/rfq-202650-nmandd-peaceplus-thriving-together-minority-commu-07bf72/",
-    "title": "RFQ 2026/50 - NMANDD PEACEPLUS Thriving Together \u2013 Minority Community Integration programme - Capturing Culture, An Ulster-Scots Film Project",
-    "reference": "ocds-h6vhtk-07bf72",
-    "status": "live",
-    "date": "2026-11-19",
-    "deadline": "2026-12-17",
-    "value": "\u00a310k",
-    "sector": "Other Services",
-    "location": "UK",
-    "contracting_authority": "Newry, Mourne and Down District Council (NMD) "
-  },
-  {
-    "slug": "provision-of-independent-careers-advice-and-guidance-to-ogat-0777c1",
-    "href": "/tenders/provision-of-independent-careers-advice-and-guidance-to-ogat-0777c1/",
-    "title": "Provision of Independent Careers Advice and Guidance to OGAT",
-    "reference": "ocds-h6vhtk-0777c1",
-    "status": "live",
-    "date": "2026-11-19",
-    "deadline": "2026-12-17",
-    "value": "\u00a32.0m",
-    "sector": "Recruitment & Staffing",
-    "location": "North East England",
-    "contracting_authority": "Outwood Grange Academies Trust"
-  },
-  {
-    "slug": "rfq-202649-nmandd-peaceplus-thriving-together-celebrating-cu-07bf51",
-    "href": "/tenders/rfq-202649-nmandd-peaceplus-thriving-together-celebrating-cu-07bf51/",
-    "title": "RFQ 2026/49 - NMANDD PEACEPLUS Thriving Together \u2013 Celebrating Cultures and Diversity - 3.5 Women\u2019s Festival",
-    "reference": "ocds-h6vhtk-07bf51",
-    "status": "live",
-    "date": "2026-11-19",
-    "deadline": "2026-12-17",
-    "value": "\u00a320k",
-    "sector": "Recreation & Culture",
-    "location": "UK",
-    "contracting_authority": "Newry, Mourne and Down District Council (NMD) "
-  },
-  {
-    "slug": "planned-internal-and-external-works-framework-07bebd",
-    "href": "/tenders/planned-internal-and-external-works-framework-07bebd/",
-    "title": "Planned Internal and External Works Framework",
-    "reference": "ocds-h6vhtk-07bebd",
-    "status": "live",
-    "date": "2026-11-18",
-    "deadline": "2026-12-17",
-    "value": "\u00a3180.0m",
-    "sector": "Construction Works",
-    "location": "Inner London",
-    "contracting_authority": "London Borough of Hackney"
-  },
-  {
-    "slug": "management-information-system-mis-for-the-adult-college-06d474",
-    "href": "/tenders/management-information-system-mis-for-the-adult-college-06d474/",
-    "title": "Management Information System (MIS) for the Adult College",
-    "reference": "ocds-h6vhtk-06d474",
-    "status": "live",
-    "date": "2026-11-18",
-    "deadline": "2026-12-17",
-    "value": "\u00a3400k",
-    "sector": "Software",
-    "location": "Outer London",
-    "contracting_authority": "London Borough of Barking and Dagenham"
-  },
-  {
-    "slug": "normothermic-machine-perfusion-associated-consumables-07bd43",
-    "href": "/tenders/normothermic-machine-perfusion-associated-consumables-07bd43/",
-    "title": "Normothermic Machine Perfusion & Associated Consumables",
-    "reference": "ocds-h6vhtk-07bd43",
-    "status": "live",
-    "date": "2026-11-17",
-    "deadline": "2026-12-17",
-    "value": "\u00a31.6m",
-    "sector": "Medical Supplies",
-    "location": "East Anglia",
-    "contracting_authority": "CAMBRIDGE UNIVERSITY HOSPITALS NHS FOUNDATION TRUST"
-  },
-  {
-    "slug": "rcc-1652-the-provision-of-dry-mixed-recycling-treatment-and-066fb8",
-    "href": "/tenders/rcc-1652-the-provision-of-dry-mixed-recycling-treatment-and-066fb8/",
-    "title": "RCC-1652 THE PROVISION OF DRY MIXED RECYCLING TREATMENT AND PROCESSING SERVICES",
-    "reference": "ocds-h6vhtk-066fb8",
-    "status": "live",
-    "date": "2026-11-16",
-    "deadline": "2026-12-17",
-    "value": "\u00a31.5m",
-    "sector": "Environmental Services",
-    "location": "Leicestershire and Northamptonshire",
-    "contracting_authority": "Rutland County Council"
-  },
-  {
-    "slug": "aerial-services-including-asset-inspection-and-surveys-051cf1",
-    "href": "/tenders/aerial-services-including-asset-inspection-and-surveys-051cf1/",
-    "title": "Aerial Services including asset inspection and surveys",
-    "reference": "ocds-h6vhtk-051cf1",
-    "status": "live",
-    "date": "2026-11-16",
-    "deadline": "2026-12-17",
-    "value": "\u00a334.4m",
-    "sector": "Transport Services",
-    "location": "Scotland",
-    "contracting_authority": "NETWORK RAIL INFRASTRUCTURE LIMITED"
-  },
-  {
-    "slug": "links-for-life-community-partner-programme-february-2027-mar-0780b2",
-    "href": "/tenders/links-for-life-community-partner-programme-february-2027-mar-0780b2/",
-    "title": "Links for Life Community Partner Programme:  February 2027/ March 2029",
-    "reference": "ocds-h6vhtk-0780b2",
-    "status": "live",
-    "date": "2026-11-16",
-    "deadline": "2026-12-17",
-    "value": "\u00a3225k",
-    "sector": "Research & Development",
-    "location": "Tyne and Wear",
-    "contracting_authority": "Sunderland City Council"
-  },
-  {
-    "slug": "general-office-supplies-2027-06b40e",
-    "href": "/tenders/general-office-supplies-2027-06b40e/",
-    "title": "General Office Supplies 2027",
-    "reference": "ocds-h6vhtk-06b40e",
-    "status": "live",
-    "date": "2026-11-16",
-    "deadline": "2026-12-17",
-    "value": "\u00a338.0m",
-    "sector": "IT Hardware",
-    "location": "Scotland",
-    "contracting_authority": "Scottish Government"
-  },
-  {
-    "slug": "enterprise-fraud-and-financial-crime-tooling-06f508",
-    "href": "/tenders/enterprise-fraud-and-financial-crime-tooling-06f508/",
-    "title": "Enterprise Fraud and Financial Crime Tooling",
-    "reference": "ocds-h6vhtk-06f508",
-    "status": "live",
-    "date": "2026-11-13",
-    "deadline": "2026-12-17",
-    "value": "\u00a33.8m",
-    "sector": "Business Services",
-    "location": "UK",
-    "contracting_authority": "British Business Bank Plc"
-  },
-  {
     "slug": "insurance-and-risk-related-services-associated-with-property-07b9e3",
     "href": "/tenders/insurance-and-risk-related-services-associated-with-property-07b9e3/",
     "title": "Insurance and risk related services associated with Property, legal liability and other general (non-life) insurable risks as required by Lochfield Park Housing Association Limited",
@@ -544,97 +193,6 @@
     "sector": "Financial Services",
     "location": "Scotland",
     "contracting_authority": "Lochfield Park Housing Association Limited"
-  },
-  {
-    "slug": "nhsdg-estates-property-term-joinery-contractor-07ba85",
-    "href": "/tenders/nhsdg-estates-property-term-joinery-contractor-07ba85/",
-    "title": "NHSDG Estates & Property - Term Joinery Contractor",
-    "reference": "ocds-h6vhtk-07ba85",
-    "status": "live",
-    "date": "2026-11-12",
-    "deadline": "2026-12-17",
-    "value": "\u00a3180k",
-    "sector": "Construction Works",
-    "location": "Scotland",
-    "contracting_authority": "Dumfries and Galloway Health Board"
-  },
-  {
-    "slug": "catering-services-contract-for-the-university-of-chichester-07ba79",
-    "href": "/tenders/catering-services-contract-for-the-university-of-chichester-07ba79/",
-    "title": "Catering Services Contract for the University of Chichester",
-    "reference": "ocds-h6vhtk-07ba79",
-    "status": "live",
-    "date": "2026-11-12",
-    "deadline": "2026-12-17",
-    "value": "\u00a39.8m",
-    "sector": "Hospitality",
-    "location": "Surrey and Sussex",
-    "contracting_authority": "THE UNIVERSITY OF CHICHESTER"
-  },
-  {
-    "slug": "nhsdg-estates-property-grounds-maintenance-07ba3a",
-    "href": "/tenders/nhsdg-estates-property-grounds-maintenance-07ba3a/",
-    "title": "NHSDG Estates & Property Grounds Maintenance",
-    "reference": "ocds-h6vhtk-07ba3a",
-    "status": "live",
-    "date": "2026-11-12",
-    "deadline": "2026-12-17",
-    "value": "\u00a3300k",
-    "sector": "Other",
-    "location": "Scotland",
-    "contracting_authority": "Dumfries and Galloway Health Board"
-  },
-  {
-    "slug": "nhsdg-estates-property-grounds-maintenance-07ba39",
-    "href": "/tenders/nhsdg-estates-property-grounds-maintenance-07ba39/",
-    "title": "NHSDG Estates & Property Grounds Maintenance",
-    "reference": "ocds-h6vhtk-07ba39",
-    "status": "live",
-    "date": "2026-11-12",
-    "deadline": "2026-12-17",
-    "value": "\u00a3300k",
-    "sector": "Other",
-    "location": "Scotland",
-    "contracting_authority": "Dumfries and Galloway Health Board"
-  },
-  {
-    "slug": "purchase-of-materials-for-prestatyn-luf-project-07ba31",
-    "href": "/tenders/purchase-of-materials-for-prestatyn-luf-project-07ba31/",
-    "title": "Purchase of Materials for Prestatyn LUF Project",
-    "reference": "ocds-h6vhtk-07ba31",
-    "status": "live",
-    "date": "2026-11-12",
-    "deadline": "2026-12-17",
-    "value": "\u00a3790k",
-    "sector": "Construction Materials",
-    "location": "West Wales",
-    "contracting_authority": "Denbighshire County Council"
-  },
-  {
-    "slug": "manual-total-stations-07b991",
-    "href": "/tenders/manual-total-stations-07b991/",
-    "title": "Manual Total Stations",
-    "reference": "ocds-h6vhtk-07b991",
-    "status": "live",
-    "date": "2026-11-11",
-    "deadline": "2026-12-17",
-    "value": "\u00a3284k",
-    "sector": "Laboratory Equipment",
-    "location": "West Midlands",
-    "contracting_authority": "Aston University"
-  },
-  {
-    "slug": "mobile-voice-and-data-services-06b33c",
-    "href": "/tenders/mobile-voice-and-data-services-06b33c/",
-    "title": "Mobile Voice and Data Services",
-    "reference": "ocds-h6vhtk-06b33c",
-    "status": "live",
-    "date": "2026-11-10",
-    "deadline": "2026-12-17",
-    "value": "\u00a350.0m",
-    "sector": "Electronics",
-    "location": "Scotland",
-    "contracting_authority": "Scottish Government"
   },
   {
     "slug": "ea-rfca-dunstable-cadet-centre-remodelling-and-refurbishment-07b80f",
@@ -650,32 +208,6 @@
     "contracting_authority": "Reserve Forces' and Cadets' Associations of East Anglia"
   },
   {
-    "slug": "specialist-immigration-advice-services-07b5f1",
-    "href": "/tenders/specialist-immigration-advice-services-07b5f1/",
-    "title": "Specialist Immigration Advice Services",
-    "reference": "ocds-h6vhtk-07b5f1",
-    "status": "live",
-    "date": "2026-11-05",
-    "deadline": "2026-12-17",
-    "value": "\u00a327.9m",
-    "sector": "Business Services",
-    "location": "North East England",
-    "contracting_authority": "Greater London Authority (GLA)"
-  },
-  {
-    "slug": "construction-of-new-fire-training-building-at-the-joint-trai-07b584",
-    "href": "/tenders/construction-of-new-fire-training-building-at-the-joint-trai-07b584/",
-    "title": "Construction of New Fire Training Building at the Joint Training Centre",
-    "reference": "ocds-h6vhtk-07b584",
-    "status": "live",
-    "date": "2026-11-05",
-    "deadline": "2026-12-17",
-    "value": "\u00a33.0m",
-    "sector": "Construction Works",
-    "location": "UK",
-    "contracting_authority": "The Police and Crime Commissioner for Derbyshire"
-  },
-  {
     "slug": "procurement-of-repairs-and-maintenance-services-079359",
     "href": "/tenders/procurement-of-repairs-and-maintenance-services-079359/",
     "title": "Procurement of repairs and maintenance services",
@@ -689,17 +221,17 @@
     "contracting_authority": "Muircroft Housing Association"
   },
   {
-    "slug": "ukri-6349-uplift-refrigerant-based-helium-gas-cooler-077574",
-    "href": "/tenders/ukri-6349-uplift-refrigerant-based-helium-gas-cooler-077574/",
-    "title": "UKRI-6349 UPLiFT Refrigerant-based Helium Gas Cooler",
-    "reference": "ocds-h6vhtk-077574",
+    "slug": "crowland-and-cowbit-landscape-visioning-07c475",
+    "href": "/tenders/crowland-and-cowbit-landscape-visioning-07c475/",
+    "title": "Crowland and Cowbit Landscape Visioning",
+    "reference": "ocds-h6vhtk-07c475",
     "status": "live",
-    "date": "2026-10-23",
-    "deadline": "2026-12-17",
-    "value": "\u00a3140k",
-    "sector": "Industrial Machinery",
-    "location": "Berkshire and Oxfordshire",
-    "contracting_authority": "UK Research & Innovation (UKRI)"
+    "date": "2026-12-16",
+    "deadline": "2026-12-18",
+    "value": "\u00a350k",
+    "sector": "Architecture & Engineering",
+    "location": "East Midlands",
+    "contracting_authority": "Environment Agency"
   },
   {
     "slug": "l26062-t-jwsj-grab-go-multi-lot-notice-07d426",
@@ -752,19 +284,6 @@
     "sector": "Construction Works",
     "location": "Northern Ireland",
     "contracting_authority": "Lisburn and Castlereagh City Council"
-  },
-  {
-    "slug": "crowland-and-cowbit-landscape-visioning-07c475",
-    "href": "/tenders/crowland-and-cowbit-landscape-visioning-07c475/",
-    "title": "Crowland and Cowbit Landscape Visioning",
-    "reference": "ocds-h6vhtk-07c475",
-    "status": "live",
-    "date": "2026-12-15",
-    "deadline": "2026-12-18",
-    "value": "\u00a350k",
-    "sector": "Architecture & Engineering",
-    "location": "East Midlands",
-    "contracting_authority": "Environment Agency"
   },
   {
     "slug": "lawrence-house-museum-conservation-architect-led-heritage-re-07c2d7",
@@ -1989,19 +1508,6 @@
     "contracting_authority": "Ards and North Down Borough Council"
   },
   {
-    "slug": "mbc1685-events-and-markets-delivery-partner-for-the-stockyar-07bd1b",
-    "href": "/tenders/mbc1685-events-and-markets-delivery-partner-for-the-stockyar-07bd1b/",
-    "title": "MBC1685 Events and Markets Delivery Partner for the Stockyard",
-    "reference": "ocds-h6vhtk-07bd1b",
-    "status": "live",
-    "date": "2026-11-16",
-    "deadline": "2026-12-18",
-    "value": "\u00a33.0m",
-    "sector": "Business Services",
-    "location": "Leicestershire and Northamptonshire",
-    "contracting_authority": "Melton Borough Council"
-  },
-  {
     "slug": "fts054-leadership-entrepreneurship-and-innovation-framework-07bd16",
     "href": "/tenders/fts054-leadership-entrepreneurship-and-innovation-framework-07bd16/",
     "title": "FTS054 Leadership, Entrepreneurship and Innovation Framework - Lot 2 Innovation and Digital",
@@ -2169,19 +1675,6 @@
     "sector": "Hospitality",
     "location": "London",
     "contracting_authority": "St Angela's Ursuline School"
-  },
-  {
-    "slug": "collection-and-disposal-of-lagoon-tank-or-combined-leachate-07babb",
-    "href": "/tenders/collection-and-disposal-of-lagoon-tank-or-combined-leachate-07babb/",
-    "title": "Collection and Disposal of Lagoon, Tank or Combined Leachate from Penhesgyn IVC",
-    "reference": "ocds-h6vhtk-07babb",
-    "status": "live",
-    "date": "2026-11-12",
-    "deadline": "2026-12-18",
-    "value": "\u00a364k",
-    "sector": "Agriculture & Forestry",
-    "location": "UK",
-    "contracting_authority": "Isle of Anglesey County Council"
   },
   {
     "slug": "framework-agreement-for-the-provision-of-marketing-services-06f6a2",
@@ -3072,19 +2565,6 @@
     "href": "/tenders/provision-of-services-to-accept-process-and-market-mixed-and-07c0d9/",
     "title": "PROVISION OF SERVICES TO ACCEPT, PROCESS AND MARKET MIXED AND SOURCE SEPARATED WASTE FOR RECYCLING",
     "reference": "ocds-h6vhtk-07c0d9",
-    "status": "live",
-    "date": "2026-11-20",
-    "deadline": "2026-12-21",
-    "value": "\u00a314.9m",
-    "sector": "Environmental Services",
-    "location": "Northern Ireland",
-    "contracting_authority": "arc21"
-  },
-  {
-    "slug": "provision-of-services-to-accept-process-and-market-mixed-and-07c0d8",
-    "href": "/tenders/provision-of-services-to-accept-process-and-market-mixed-and-07c0d8/",
-    "title": "PROVISION OF SERVICES TO ACCEPT, PROCESS AND MARKET MIXED AND SOURCE SEPARATED WASTE FOR RECYCLING",
-    "reference": "ocds-h6vhtk-07c0d8",
     "status": "live",
     "date": "2026-11-20",
     "deadline": "2026-12-21",
@@ -4615,19 +4095,6 @@
     "contracting_authority": "Post Office Limited"
   },
   {
-    "slug": "structural-repairs-and-associated-works-at-14-southey-street-07bfbe",
-    "href": "/tenders/structural-repairs-and-associated-works-at-14-southey-street-07bfbe/",
-    "title": "Structural Repairs and Associated Works at 14 Southey Street, Barry, CF62 8EO",
-    "reference": "ocds-h6vhtk-07bfbe",
-    "status": "live",
-    "date": "2026-12-16",
-    "deadline": "2026-12-28",
-    "value": "\u00a372k",
-    "sector": "Construction Works",
-    "location": "East Wales",
-    "contracting_authority": "Vale of Glamorgan Council"
-  },
-  {
     "slug": "cleaning-contract-07cb09",
     "href": "/tenders/cleaning-contract-07cb09/",
     "title": "Cleaning Contract",
@@ -4665,6 +4132,19 @@
     "sector": "Hospitality",
     "location": "Scotland",
     "contracting_authority": "Design Dundee Limited (V&A Dundee)"
+  },
+  {
+    "slug": "structural-repairs-and-associated-works-at-14-southey-street-07bfbe",
+    "href": "/tenders/structural-repairs-and-associated-works-at-14-southey-street-07bfbe/",
+    "title": "Structural Repairs and Associated Works at 14 Southey Street, Barry, CF62 8EO",
+    "reference": "ocds-h6vhtk-07bfbe",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2026-12-29",
+    "value": "\u00a372k",
+    "sector": "Construction Works",
+    "location": "East Wales",
+    "contracting_authority": "Vale of Glamorgan Council"
   },
   {
     "slug": "cardiff-and-vale-uhb-private-patient-services-review-07cfeb",
@@ -5005,6 +4485,19 @@
     "contracting_authority": "Post Office Limited"
   },
   {
+    "slug": "post-office-branch-hollyhedge-road-07d55e",
+    "href": "/tenders/post-office-branch-hollyhedge-road-07d55e/",
+    "title": "Post Office Branch - Hollyhedge Road",
+    "reference": "ocds-h6vhtk-07d55e",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2026-12-31",
+    "value": "\u00a362k",
+    "sector": "Other",
+    "location": "Greater Manchester",
+    "contracting_authority": "Post Office Limited"
+  },
+  {
     "slug": "catering-tender-for-four-primary-schools-in-wolverhampton-07cc7d",
     "href": "/tenders/catering-tender-for-four-primary-schools-in-wolverhampton-07cc7d/",
     "title": "Catering tender for four primary schools in Wolverhampton",
@@ -5278,6 +4771,19 @@
     "contracting_authority": "Leeds City Council"
   },
   {
+    "slug": "collection-and-disposal-of-lagoon-tank-or-combined-leachate-07babb",
+    "href": "/tenders/collection-and-disposal-of-lagoon-tank-or-combined-leachate-07babb/",
+    "title": "Collection and Disposal of Lagoon, Tank or Combined Leachate from Penhesgyn IVC",
+    "reference": "ocds-h6vhtk-07babb",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-04",
+    "value": "\u00a364k",
+    "sector": "Agriculture & Forestry",
+    "location": "UK",
+    "contracting_authority": "Isle of Anglesey County Council"
+  },
+  {
     "slug": "supply-and-management-of-microsoft-365-charity-licences-for-07d412",
     "href": "/tenders/supply-and-management-of-microsoft-365-charity-licences-for-07d412/",
     "title": "Supply and Management of Microsoft 365 Charity Licences for St Basils",
@@ -5341,19 +4847,6 @@
     "sector": "Construction Works",
     "location": "West Wales",
     "contracting_authority": "Denbighshire County Council"
-  },
-  {
-    "slug": "haringey-council-emergency-out-of-hours-call-handling-servic-07c7b6",
-    "href": "/tenders/haringey-council-emergency-out-of-hours-call-handling-servic-07c7b6/",
-    "title": "Haringey Council Emergency Out of Hours Call Handling Service",
-    "reference": "ocds-h6vhtk-07c7b6",
-    "status": "live",
-    "date": "2026-12-14",
-    "deadline": "2027-01-04",
-    "value": "\u00a31.2m",
-    "sector": "Business Services",
-    "location": "London",
-    "contracting_authority": "London Borough of Haringey"
   },
   {
     "slug": "cafe-and-catering-services-for-stratford-office-07c8ab",
@@ -6082,6 +5575,45 @@
     "sector": "Construction Works",
     "location": "Leicestershire and Northamptonshire",
     "contracting_authority": "West Northamptonshire Council"
+  },
+  {
+    "slug": "supply-of-electricity-07d551",
+    "href": "/tenders/supply-of-electricity-07d551/",
+    "title": "Supply of Electricity",
+    "reference": "ocds-h6vhtk-07d551",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-05",
+    "value": "\u00a3350k",
+    "sector": "Energy",
+    "location": "UK",
+    "contracting_authority": "Anglian Learning"
+  },
+  {
+    "slug": "supply-of-gas-07d550",
+    "href": "/tenders/supply-of-gas-07d550/",
+    "title": "Supply of Gas",
+    "reference": "ocds-h6vhtk-07d550",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-05",
+    "value": "\u00a3220k",
+    "sector": "Energy",
+    "location": "UK",
+    "contracting_authority": "Anglian Learning"
+  },
+  {
+    "slug": "supply-of-electricity-07d526",
+    "href": "/tenders/supply-of-electricity-07d526/",
+    "title": "Supply of Electricity",
+    "reference": "ocds-h6vhtk-07d526",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-05",
+    "value": "\u00a3230k",
+    "sector": "Energy",
+    "location": "UK",
+    "contracting_authority": "Greenhead College"
   },
   {
     "slug": "burhill-primary-school-cleaning-tender-07d2a8",
@@ -7124,19 +6656,6 @@
     "contracting_authority": "Post Office Limited"
   },
   {
-    "slug": "ict-26-002-tachograph-analysis-and-support-07bfce",
-    "href": "/tenders/ict-26-002-tachograph-analysis-and-support-07bfce/",
-    "title": "ICT-26-002 Tachograph Analysis and Support",
-    "reference": "ocds-h6vhtk-07bfce",
-    "status": "live",
-    "date": "2026-12-16",
-    "deadline": "2027-01-07",
-    "value": "\u00a3357k",
-    "sector": "Transport Services",
-    "location": "Northern Ireland",
-    "contracting_authority": "the Education Authority"
-  },
-  {
     "slug": "pan3580-provision-of-vehicle-recovery-service-06b971",
     "href": "/tenders/pan3580-provision-of-vehicle-recovery-service-06b971/",
     "title": "PAN3580 \u2013 Provision of Vehicle Recovery Service",
@@ -7616,6 +7135,19 @@
     "sector": "Other Services",
     "location": "South East England",
     "contracting_authority": "Horsham District Council"
+  },
+  {
+    "slug": "nepo407-food-supply-06b7f9",
+    "href": "/tenders/nepo407-food-supply-06b7f9/",
+    "title": "NEPO407 - Food Supply",
+    "reference": "ocds-h6vhtk-06b7f9",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-08",
+    "value": "\u00a3200.0m",
+    "sector": "Food & Beverages",
+    "location": "North East England",
+    "contracting_authority": "The Association of North East Councils Limited (NEPO)"
   },
   {
     "slug": "ashton-library-scaffolding-and-temporary-roof-07d4a6",
@@ -9386,6 +8918,58 @@
     "contracting_authority": "Langar cum Barnstone Parish Coucil"
   },
   {
+    "slug": "metrology-3d-scanning-and-materials-testing-07c50c",
+    "href": "/tenders/metrology-3d-scanning-and-materials-testing-07c50c/",
+    "title": "Metrology, 3D scanning and materials testing",
+    "reference": "ocds-h6vhtk-07c50c",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-11",
+    "value": "\u00a3192k",
+    "sector": "Electronics",
+    "location": "Wales",
+    "contracting_authority": "Cardiff and Vale College"
+  },
+  {
+    "slug": "automation-renewable-energy-and-green-technology-training-sy-07c4a1",
+    "href": "/tenders/automation-renewable-energy-and-green-technology-training-sy-07c4a1/",
+    "title": "Automation, Renewable Energy and Green technology Training Systems",
+    "reference": "ocds-h6vhtk-07c4a1",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-11",
+    "value": "\u00a31.0m",
+    "sector": "Electronics",
+    "location": "Wales",
+    "contracting_authority": "Cardiff and Vale College"
+  },
+  {
+    "slug": "asset-management-and-service-manager-solution-06da34",
+    "href": "/tenders/asset-management-and-service-manager-solution-06da34/",
+    "title": "Asset Management and Service Manager Solution",
+    "reference": "ocds-h6vhtk-06da34",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-11",
+    "value": "\u00a31.5m",
+    "sector": "Software",
+    "location": "UK",
+    "contracting_authority": "West Yorkshire Combined Authority"
+  },
+  {
+    "slug": "framework-agreement-for-the-provision-of-facilities-manageme-069ded",
+    "href": "/tenders/framework-agreement-for-the-provision-of-facilities-manageme-069ded/",
+    "title": "Framework Agreement for the Provision of Facilities Management Repair and Maintenance Services",
+    "reference": "ocds-h6vhtk-069ded",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-11",
+    "value": "\u00a39.0m",
+    "sector": "Architecture & Engineering",
+    "location": "East Riding and North Lincolnshire",
+    "contracting_authority": "North East Lincolnshire Borough Council"
+  },
+  {
     "slug": "cyclical-electrical-inspections-remediations-eicrs-2027-07d478",
     "href": "/tenders/cyclical-electrical-inspections-remediations-eicrs-2027-07d478/",
     "title": "Cyclical Electrical Inspections & Remediations (EICRs) 2027",
@@ -9436,19 +9020,6 @@
     "sector": "Business Services",
     "location": "West Midlands",
     "contracting_authority": "Black Country Healthcare NHS Foundation Trust"
-  },
-  {
-    "slug": "asset-management-and-service-manager-solution-06da34",
-    "href": "/tenders/asset-management-and-service-manager-solution-06da34/",
-    "title": "Asset Management and Service Manager Solution",
-    "reference": "ocds-h6vhtk-06da34",
-    "status": "live",
-    "date": "2026-12-15",
-    "deadline": "2027-01-11",
-    "value": "\u00a31.5m",
-    "sector": "Software",
-    "location": "West Yorkshire",
-    "contracting_authority": "West Yorkshire Combined Authority"
   },
   {
     "slug": "sf6-leak-repair-framework-06f388",
@@ -9527,19 +9098,6 @@
     "sector": "Hospitality",
     "location": "UK",
     "contracting_authority": "Awdurdod Parc Cenedlaethol Eryri"
-  },
-  {
-    "slug": "automation-renewable-energy-and-green-technology-training-sy-07c4a1",
-    "href": "/tenders/automation-renewable-energy-and-green-technology-training-sy-07c4a1/",
-    "title": "Automation, Renewable Energy and Green technology Training Systems",
-    "reference": "ocds-h6vhtk-07c4a1",
-    "status": "live",
-    "date": "2026-12-14",
-    "deadline": "2027-01-11",
-    "value": "\u00a31.0m",
-    "sector": "Electronics",
-    "location": "Wales",
-    "contracting_authority": "Cardiff and Vale College"
   },
   {
     "slug": "general-build-repair-and-maintenance-and-void-works-for-popl-06c843",
@@ -9644,19 +9202,6 @@
     "sector": "Maintenance & Repair",
     "location": "Devon",
     "contracting_authority": "Mid Devon District Council"
-  },
-  {
-    "slug": "metrology-3d-scanning-and-materials-testing-07c50c",
-    "href": "/tenders/metrology-3d-scanning-and-materials-testing-07c50c/",
-    "title": "Metrology, 3D scanning and materials testing",
-    "reference": "ocds-h6vhtk-07c50c",
-    "status": "live",
-    "date": "2026-12-10",
-    "deadline": "2027-01-11",
-    "value": "\u00a3192k",
-    "sector": "Electronics",
-    "location": "Wales",
-    "contracting_authority": "Cardiff and Vale College"
   },
   {
     "slug": "external-painting-services-07c25c",
@@ -10125,19 +9670,6 @@
     "sector": "Energy",
     "location": "Cornwall",
     "contracting_authority": "CORSERV SOLUTIONS LIMITED"
-  },
-  {
-    "slug": "framework-agreement-for-the-provision-of-facilities-manageme-069ded",
-    "href": "/tenders/framework-agreement-for-the-provision-of-facilities-manageme-069ded/",
-    "title": "Framework Agreement for the Provision of Facilities Management Repair and Maintenance Services",
-    "reference": "ocds-h6vhtk-069ded",
-    "status": "live",
-    "date": "2026-12-02",
-    "deadline": "2027-01-11",
-    "value": "\u00a39.0m",
-    "sector": "Architecture & Engineering",
-    "location": "East Riding and North Lincolnshire",
-    "contracting_authority": "North East Lincolnshire Borough Council"
   },
   {
     "slug": "sps-02394-maintenance-of-ups-uninterruptible-power-supplies-07c25f",
@@ -10686,6 +10218,19 @@
     "contracting_authority": "Wigginton and Hopwas Parish Council"
   },
   {
+    "slug": "robotics-equipment-07c468",
+    "href": "/tenders/robotics-equipment-07c468/",
+    "title": "Robotics Equipment",
+    "reference": "ocds-h6vhtk-07c468",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-12",
+    "value": "\u00a3960k",
+    "sector": "Electronics",
+    "location": "Wales",
+    "contracting_authority": "Cardiff and Vale College"
+  },
+  {
     "slug": "blackpool-housing-company-building-refurbishment-framework-07c8b0",
     "href": "/tenders/blackpool-housing-company-building-refurbishment-framework-07c8b0/",
     "title": "Blackpool Housing Company - Building Refurbishment Framework",
@@ -10749,19 +10294,6 @@
     "sector": "Services",
     "location": "Scotland",
     "contracting_authority": "Scottish Police Authority"
-  },
-  {
-    "slug": "robotics-equipment-07c468",
-    "href": "/tenders/robotics-equipment-07c468/",
-    "title": "Robotics Equipment",
-    "reference": "ocds-h6vhtk-07c468",
-    "status": "live",
-    "date": "2026-12-10",
-    "deadline": "2027-01-12",
-    "value": "\u00a3960k",
-    "sector": "Electronics",
-    "location": "Wales",
-    "contracting_authority": "Cardiff and Vale College"
   },
   {
     "slug": "id-6710410-afbi-csb-supply-delivery-and-support-of-a-liquid-07cf8e",
@@ -11204,6 +10736,19 @@
     "sector": "Financial Services",
     "location": "East Anglia",
     "contracting_authority": "CAMBRIDGE UNIVERSITY HOSPITALS NHS FOUNDATION TRUST"
+  },
+  {
+    "slug": "post-office-branch-far-lane-07d527",
+    "href": "/tenders/post-office-branch-far-lane-07d527/",
+    "title": "Post Office Branch - Far Lane",
+    "reference": "ocds-h6vhtk-07d527",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-13",
+    "value": "\u00a311k",
+    "sector": "Other",
+    "location": "South Yorkshire",
+    "contracting_authority": "Post Office Limited"
   },
   {
     "slug": "north-east-lincolnshire-waste-disposal-contract-technical-ad-06ef6f",
@@ -11765,6 +11310,45 @@
     "contracting_authority": "Post Office Limited"
   },
   {
+    "slug": "post-office-branch-streethouse-07d539",
+    "href": "/tenders/post-office-branch-streethouse-07d539/",
+    "title": "Post Office Branch - Streethouse",
+    "reference": "ocds-h6vhtk-07d539",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-14",
+    "value": "\u00a312k",
+    "sector": "Other",
+    "location": "West Yorkshire",
+    "contracting_authority": "Post Office Limited"
+  },
+  {
+    "slug": "ict-26-002-tachograph-analysis-and-support-07bfce",
+    "href": "/tenders/ict-26-002-tachograph-analysis-and-support-07bfce/",
+    "title": "ICT-26-002 Tachograph Analysis and Support",
+    "reference": "ocds-h6vhtk-07bfce",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-14",
+    "value": "\u00a3357k",
+    "sector": "Transport Services",
+    "location": "Northern Ireland",
+    "contracting_authority": "the Education Authority"
+  },
+  {
+    "slug": "ce62ees122026-scoping-review-and-design-of-technical-assista-07d4cd",
+    "href": "/tenders/ce62ees122026-scoping-review-and-design-of-technical-assista-07d4cd/",
+    "title": "CE62EES122026 - Scoping Review and Design of Technical Assistance in English, School Systems and Empowerment",
+    "reference": "ocds-h6vhtk-07d4cd",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-14",
+    "value": "\u00a360k",
+    "sector": "Research & Development",
+    "location": "PK",
+    "contracting_authority": "British Council"
+  },
+  {
     "slug": "sce0059-supported-living-services-framework-051e7b",
     "href": "/tenders/sce0059-supported-living-services-framework-051e7b/",
     "title": "SCE0059 - Supported Living Services Framework",
@@ -12207,6 +11791,71 @@
     "contracting_authority": "Rutherglen & Cambuslang Housing Association  C/o Howden UK Insurance Brokers Ltd"
   },
   {
+    "slug": "haringey-council-emergency-out-of-hours-call-handling-servic-07c7b6",
+    "href": "/tenders/haringey-council-emergency-out-of-hours-call-handling-servic-07c7b6/",
+    "title": "Haringey Council Emergency Out of Hours Call Handling Service",
+    "reference": "ocds-h6vhtk-07c7b6",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-15",
+    "value": "\u00a31.2m",
+    "sector": "Business Services",
+    "location": "London",
+    "contracting_authority": "London Borough of Haringey"
+  },
+  {
+    "slug": "tender-for-emptying-of-litter-and-dog-waste-bins-07d505",
+    "href": "/tenders/tender-for-emptying-of-litter-and-dog-waste-bins-07d505/",
+    "title": "Tender for Emptying of Litter and Dog Waste Bins",
+    "reference": "ocds-h6vhtk-07d505",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-15",
+    "value": "\u00a362k",
+    "sector": "Environmental Services",
+    "location": "Gloucestershire and Bristol",
+    "contracting_authority": "Clevedon Town Council"
+  },
+  {
+    "slug": "mbc1685-events-and-markets-delivery-partner-for-the-stockyar-07bd1b",
+    "href": "/tenders/mbc1685-events-and-markets-delivery-partner-for-the-stockyar-07bd1b/",
+    "title": "MBC1685 Events and Markets Delivery Partner for the Stockyard",
+    "reference": "ocds-h6vhtk-07bd1b",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-15",
+    "value": "\u00a33.0m",
+    "sector": "Business Services",
+    "location": "Leicestershire and Northamptonshire",
+    "contracting_authority": "Melton Borough Council"
+  },
+  {
+    "slug": "provision-of-services-to-accept-process-and-market-mixed-and-07c0d8",
+    "href": "/tenders/provision-of-services-to-accept-process-and-market-mixed-and-07c0d8/",
+    "title": "PROVISION OF SERVICES TO ACCEPT, PROCESS AND MARKET MIXED AND SOURCE SEPARATED WASTE FOR RECYCLING",
+    "reference": "ocds-h6vhtk-07c0d8",
+    "status": "live",
+    "date": "2026-12-16",
+    "deadline": "2027-01-15",
+    "value": "\u00a314.9m",
+    "sector": "Environmental Services",
+    "location": "Northern Ireland",
+    "contracting_authority": "arc21"
+  },
+  {
+    "slug": "framework-vcsossmes-contracts-re-opening-pdps-for-nhs-essex-042194",
+    "href": "/tenders/framework-vcsossmes-contracts-re-opening-pdps-for-nhs-essex-042194/",
+    "title": "Framework VCSOs/SMEs Contracts (re-opening PDPS) for NHS Essex ICB",
+    "reference": "ocds-h6vhtk-042194",
+    "status": "live",
+    "date": "2026-12-16",
+    "deadline": "2027-01-15",
+    "value": "\u00a3500.0m",
+    "sector": "Health & Social Care",
+    "location": "Essex",
+    "contracting_authority": "NHS Essex Integrated Care Board"
+  },
+  {
     "slug": "2026-066-engineering-electricity-generation-demand-storage-t-07d480",
     "href": "/tenders/2026-066-engineering-electricity-generation-demand-storage-t-07d480/",
     "title": "2026-066 Engineering: Electricity Generation, Demand, Storage, Transmission and Distribution",
@@ -12244,6 +11893,19 @@
     "sector": "Maintenance & Repair",
     "location": "Berkshire and Oxfordshire",
     "contracting_authority": "Oxfordshire County Council"
+  },
+  {
+    "slug": "soni100-ds3-system-services-volume-capped-gate-16-07d2be",
+    "href": "/tenders/soni100-ds3-system-services-volume-capped-gate-16-07d2be/",
+    "title": "SONI100 DS3 System Services \u2013 Volume Capped Gate 16",
+    "reference": "ocds-h6vhtk-07d2be",
+    "status": "live",
+    "date": "2026-12-16",
+    "deadline": "2027-01-15",
+    "value": "\u00a368.7m",
+    "sector": "Utilities",
+    "location": "UK",
+    "contracting_authority": "SONI Ltd"
   },
   {
     "slug": "sh2024-064-workwear-ppe-provision-05ac00",
@@ -12426,19 +12088,6 @@
     "sector": "Construction Works",
     "location": "East Riding and North Lincolnshire",
     "contracting_authority": "North East Lincolnshire Borough Council"
-  },
-  {
-    "slug": "soni100-ds3-system-services-volume-capped-gate-16-07d2be",
-    "href": "/tenders/soni100-ds3-system-services-volume-capped-gate-16-07d2be/",
-    "title": "SONI100 DS3 System Services \u2013 Volume Capped Gate 16",
-    "reference": "ocds-h6vhtk-07d2be",
-    "status": "live",
-    "date": "2026-12-15",
-    "deadline": "2027-01-15",
-    "value": "\u00a368.7m",
-    "sector": "Utilities",
-    "location": "UK",
-    "contracting_authority": "SONI Ltd"
   },
   {
     "slug": "itt-cleaning-services-at-historic-england-london-office-uid-07d2b5",
@@ -14651,6 +14300,45 @@
     "contracting_authority": "Bedford Borough Council"
   },
   {
+    "slug": "the-challenge-academy-trust-external-audit-supporting-servic-07d54c",
+    "href": "/tenders/the-challenge-academy-trust-external-audit-supporting-servic-07d54c/",
+    "title": "The Challenge Academy Trust - External Audit & Supporting Services",
+    "reference": "ocds-h6vhtk-07d54c",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-18",
+    "value": "\u00a3200k",
+    "sector": "Business Services",
+    "location": "UK",
+    "contracting_authority": "The Challenge Academy Trust"
+  },
+  {
+    "slug": "industrial-composite-and-metal-additive-manufacturing-system-07c664",
+    "href": "/tenders/industrial-composite-and-metal-additive-manufacturing-system-07c664/",
+    "title": "Industrial Composite and Metal Additive Manufacturing System",
+    "reference": "ocds-h6vhtk-07c664",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-18",
+    "value": "\u00a3200k",
+    "sector": "Electronics",
+    "location": "Wales",
+    "contracting_authority": "Cardiff and Vale College"
+  },
+  {
+    "slug": "rfp-py95ees122026-event-management-services-for-education-sy-07d4ce",
+    "href": "/tenders/rfp-py95ees122026-event-management-services-for-education-sy-07d4ce/",
+    "title": "RFP - PY95EES122026 - Event Management Services for Education Symposium 2027",
+    "reference": "ocds-h6vhtk-07d4ce",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-18",
+    "value": "\u00a375k",
+    "sector": "Events & Conferences",
+    "location": "PK",
+    "contracting_authority": "British Council"
+  },
+  {
     "slug": "foxhall-manor-park-pump-station-refurbishment-project-07d4aa",
     "href": "/tenders/foxhall-manor-park-pump-station-refurbishment-project-07d4aa/",
     "title": "Foxhall Manor Park Pump Station Refurbishment Project",
@@ -14701,6 +14389,19 @@
     "sector": "Construction Works",
     "location": "Northern Ireland",
     "contracting_authority": "Ark Housing Association"
+  },
+  {
+    "slug": "white-goods-furniture-and-furnishings-and-repairs-tender-07d212",
+    "href": "/tenders/white-goods-furniture-and-furnishings-and-repairs-tender-07d212/",
+    "title": "White Goods, Furniture and Furnishings and Repairs Tender",
+    "reference": "ocds-h6vhtk-07d212",
+    "status": "live",
+    "date": "2026-12-16",
+    "deadline": "2027-01-18",
+    "value": "\u00a31.6m",
+    "sector": "Furniture",
+    "location": "UK",
+    "contracting_authority": "NOTTINGHAM COMMUNITY HOUSING ASSOCIATION LIMITED"
   },
   {
     "slug": "leeds-culture-strategy-renewal-previously-tender657-07d413",
@@ -14818,19 +14519,6 @@
     "sector": "Health & Social Care",
     "location": "West Wales",
     "contracting_authority": "City & County of Swansea"
-  },
-  {
-    "slug": "white-goods-furniture-and-furnishings-and-repairs-tender-07d212",
-    "href": "/tenders/white-goods-furniture-and-furnishings-and-repairs-tender-07d212/",
-    "title": "White Goods, Furniture and Furnishings and Repairs Tender",
-    "reference": "ocds-h6vhtk-07d212",
-    "status": "live",
-    "date": "2026-12-15",
-    "deadline": "2027-01-18",
-    "value": "\u00a31.6m",
-    "sector": "Furniture",
-    "location": "UK",
-    "contracting_authority": "NOTTINGHAM COMMUNITY HOUSING ASSOCIATION LIMITED"
   },
   {
     "slug": "provision-of-structural-and-civil-engineering-consultancy-se-07d234",
@@ -14974,19 +14662,6 @@
     "sector": "Health & Social Care",
     "location": "South West England",
     "contracting_authority": "Improvement and Development Agency for Local Government (IDeA)"
-  },
-  {
-    "slug": "industrial-composite-and-metal-additive-manufacturing-system-07c664",
-    "href": "/tenders/industrial-composite-and-metal-additive-manufacturing-system-07c664/",
-    "title": "Industrial Composite and Metal Additive Manufacturing System",
-    "reference": "ocds-h6vhtk-07c664",
-    "status": "live",
-    "date": "2026-12-10",
-    "deadline": "2027-01-18",
-    "value": "\u00a3200k",
-    "sector": "Electronics",
-    "location": "Wales",
-    "contracting_authority": "Cardiff and Vale College"
   },
   {
     "slug": "fieldfare-disposable-liners-06e23a",
@@ -15613,6 +15288,19 @@
     "contracting_authority": "Drayton Bassett Parish Council"
   },
   {
+    "slug": "multi-use-games-area-muga-refurbishment-at-batsub-07d537",
+    "href": "/tenders/multi-use-games-area-muga-refurbishment-at-batsub-07d537/",
+    "title": "Multi-Use Games Area (MUGA) Refurbishment at BATSUB",
+    "reference": "ocds-h6vhtk-07d537",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-19",
+    "value": "\u00a380k",
+    "sector": "Construction Works",
+    "location": "BZ",
+    "contracting_authority": "Defence Infrastructure Organisation"
+  },
+  {
     "slug": "tender-for-provision-of-waste-wood-treatment-outlet-07d386",
     "href": "/tenders/tender-for-provision-of-waste-wood-treatment-outlet-07d386/",
     "title": "Tender For Provision Of Waste Wood Treatment Outlet",
@@ -15923,6 +15611,19 @@
     "sector": "IT Consultancy",
     "location": "Scotland",
     "contracting_authority": "Social Security Scotland"
+  },
+  {
+    "slug": "nhs-wales-staff-survey-07d4fc",
+    "href": "/tenders/nhs-wales-staff-survey-07d4fc/",
+    "title": "NHS Wales Staff Survey",
+    "reference": "ocds-h6vhtk-07d4fc",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-20",
+    "value": "\u00a3170k",
+    "sector": "Business Services",
+    "location": "Wales",
+    "contracting_authority": "Health Education and Improvement Wales"
   },
   {
     "slug": "supply-of-general-laboratory-equipment-07d4a7",
@@ -16302,6 +16003,32 @@
     "contracting_authority": "Transpennine Trains Limited"
   },
   {
+    "slug": "triangle-housing-association-limavady-land-design-and-build-07d545",
+    "href": "/tenders/triangle-housing-association-limavady-land-design-and-build-07d545/",
+    "title": "Triangle Housing Association Limavady Land, Design and Build Competition December 2026",
+    "reference": "ocds-h6vhtk-07d545",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-21",
+    "value": "\u00a34.3m",
+    "sector": "Construction Works",
+    "location": "Northern Ireland",
+    "contracting_authority": "Triangle Housing"
+  },
+  {
+    "slug": "gcc-highways-specialist-supplier-framework-07d529",
+    "href": "/tenders/gcc-highways-specialist-supplier-framework-07d529/",
+    "title": "GCC Highways Specialist Supplier Framework",
+    "reference": "ocds-h6vhtk-07d529",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-21",
+    "value": "\u00a34.0m",
+    "sector": "Architecture & Engineering",
+    "location": "Gloucestershire and Bristol",
+    "contracting_authority": "Gloucestershire County Council-"
+  },
+  {
     "slug": "tender-for-provision-of-waste-wood-treatment-outlet-07d446",
     "href": "/tenders/tender-for-provision-of-waste-wood-treatment-outlet-07d446/",
     "title": "Tender For Provision Of Waste Wood Treatment Outlet",
@@ -16508,6 +16235,32 @@
     "sector": "Services",
     "location": "UK",
     "contracting_authority": "ENERGY SYSTEMS CATAPULT LIMITED"
+  },
+  {
+    "slug": "strategic-flood-risk-assessment-level-1-surrey-heath-local-p-07d528",
+    "href": "/tenders/strategic-flood-risk-assessment-level-1-surrey-heath-local-p-07d528/",
+    "title": "Strategic Flood Risk Assessment Level 1 - Surrey Heath Local Plan Review",
+    "reference": "ocds-h6vhtk-07d528",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-22",
+    "value": "\u00a335k",
+    "sector": "Architecture & Engineering",
+    "location": "Surrey and Sussex",
+    "contracting_authority": "Surrey Heath Borough Council"
+  },
+  {
+    "slug": "scraptoft-valley-school-roofing-works-07d4b8",
+    "href": "/tenders/scraptoft-valley-school-roofing-works-07d4b8/",
+    "title": "Scraptoft Valley School Roofing Works",
+    "reference": "ocds-h6vhtk-07d4b8",
+    "status": "live",
+    "date": "2026-12-16",
+    "deadline": "2027-01-22",
+    "value": "\u00a3250k",
+    "sector": "Construction Works",
+    "location": "Leicestershire and Northamptonshire",
+    "contracting_authority": "Leicester City Council"
   },
   {
     "slug": "audio-visual-design-and-pre-construction-services-with-the-p-07d4a3",
@@ -17524,6 +17277,19 @@
     "contracting_authority": "Maiden Erlegh Trust"
   },
   {
+    "slug": "workshop-tool-control-automotive-equipment-and-secure-asset-07c787",
+    "href": "/tenders/workshop-tool-control-automotive-equipment-and-secure-asset-07c787/",
+    "title": "Workshop Tool Control Automotive Equipment and Secure Asset Storage",
+    "reference": "ocds-h6vhtk-07c787",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-25",
+    "value": "\u00a3216k",
+    "sector": "Electronics",
+    "location": "Wales",
+    "contracting_authority": "Cardiff and Vale College"
+  },
+  {
     "slug": "gmca-1441-scientific-support-services-06e63f",
     "href": "/tenders/gmca-1441-scientific-support-services-06e63f/",
     "title": "GMCA 1441 Scientific Support Services",
@@ -17797,19 +17563,6 @@
     "contracting_authority": "British Museum"
   },
   {
-    "slug": "workshop-tool-control-automotive-equipment-and-secure-asset-07c787",
-    "href": "/tenders/workshop-tool-control-automotive-equipment-and-secure-asset-07c787/",
-    "title": "Workshop Tool Control Automotive Equipment and Secure Asset Storage",
-    "reference": "ocds-h6vhtk-07c787",
-    "status": "live",
-    "date": "2026-12-10",
-    "deadline": "2027-01-25",
-    "value": "\u00a3216k",
-    "sector": "Electronics",
-    "location": "Wales",
-    "contracting_authority": "Cardiff and Vale College"
-  },
-  {
     "slug": "educational-psychology-advice-for-education-health-and-care-07cf2e",
     "href": "/tenders/educational-psychology-advice-for-education-health-and-care-07cf2e/",
     "title": "EDUCATIONAL PSYCHOLOGY ADVICE FOR EDUCATION HEALTH AND CARE NEEDS ASSESSMENTS",
@@ -17979,6 +17732,19 @@
     "contracting_authority": "Telford and Wrekin Council"
   },
   {
+    "slug": "handforth-community-centre-partial-refurbishment-works-07d184",
+    "href": "/tenders/handforth-community-centre-partial-refurbishment-works-07d184/",
+    "title": "Handforth Community Centre - Partial Refurbishment Works",
+    "reference": "ocds-h6vhtk-07d184",
+    "status": "live",
+    "date": "2026-12-16",
+    "deadline": "2027-01-26",
+    "value": "\u00a3250k",
+    "sector": "Construction Works",
+    "location": "North West England",
+    "contracting_authority": "Handforth Town Council"
+  },
+  {
     "slug": "bulk-transfer-of-waste-to-waste-treatment-outlets-07d498",
     "href": "/tenders/bulk-transfer-of-waste-to-waste-treatment-outlets-07d498/",
     "title": "Bulk Transfer of Waste to Waste Treatment Outlets",
@@ -18042,19 +17808,6 @@
     "sector": "Communications",
     "location": "South Yorkshire",
     "contracting_authority": "South Yorkshire Mayoral Combined Authority"
-  },
-  {
-    "slug": "handforth-community-centre-partial-refurbishment-works-07d184",
-    "href": "/tenders/handforth-community-centre-partial-refurbishment-works-07d184/",
-    "title": "Handforth Community Centre - Partial Refurbishment Works",
-    "reference": "ocds-h6vhtk-07d184",
-    "status": "live",
-    "date": "2026-12-15",
-    "deadline": "2027-01-26",
-    "value": "\u00a3250k",
-    "sector": "Construction Works",
-    "location": "North West England",
-    "contracting_authority": "Handforth Town Council"
   },
   {
     "slug": "cwc26142-universal-weight-management-07d2f6",
@@ -18161,6 +17914,32 @@
     "contracting_authority": "University College London Hospitals NHS FT"
   },
   {
+    "slug": "ground-preparation-services-framework-2027-2035-06b705",
+    "href": "/tenders/ground-preparation-services-framework-2027-2035-06b705/",
+    "title": "Ground Preparation Services Framework 2027-2035",
+    "reference": "ocds-h6vhtk-06b705",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-27",
+    "value": "\u00a318.0m",
+    "sector": "Other",
+    "location": "Wales",
+    "contracting_authority": "Natural Resources Wales"
+  },
+  {
+    "slug": "the-provision-of-vacant-property-repairs-voids-06f7f8",
+    "href": "/tenders/the-provision-of-vacant-property-repairs-voids-06f7f8/",
+    "title": "The Provision of Vacant Property Repairs (Voids)",
+    "reference": "ocds-h6vhtk-06f7f8",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-27",
+    "value": "\u00a36.4m",
+    "sector": "Construction Works",
+    "location": "Gloucestershire and Bristol",
+    "contracting_authority": "Swindon Borough Council"
+  },
+  {
     "slug": "1114evebs-audio-and-visual-equipment-for-city-hall-and-wider-06bc10",
     "href": "/tenders/1114evebs-audio-and-visual-equipment-for-city-hall-and-wider-06bc10/",
     "title": "1114EVEBS - Audio and Visual Equipment for City Hall and Wider Estate",
@@ -18252,6 +18031,45 @@
     "contracting_authority": "Northern Housing Consortium Ltd"
   },
   {
+    "slug": "st-peters-catholic-voluntary-academy-trust-cleaning-services-07d506",
+    "href": "/tenders/st-peters-catholic-voluntary-academy-trust-cleaning-services-07d506/",
+    "title": "St Peter's Catholic Voluntary Academy Trust - Cleaning Services",
+    "reference": "ocds-h6vhtk-07d506",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-28",
+    "value": "\u00a31.4m",
+    "sector": "Environmental Services",
+    "location": "Dorset and Somerset",
+    "contracting_authority": "ST PETER'S CATHOLIC VOLUNTARY ACADEMY TRUST"
+  },
+  {
+    "slug": "bhcc-dr-corporate-enforcement-services-07d502",
+    "href": "/tenders/bhcc-dr-corporate-enforcement-services-07d502/",
+    "title": "BHCC DR Corporate Enforcement Services",
+    "reference": "ocds-h6vhtk-07d502",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-28",
+    "value": "\u00a321.7m",
+    "sector": "Business Services",
+    "location": "Surrey and Sussex",
+    "contracting_authority": "Brighton and Hove City Council"
+  },
+  {
+    "slug": "pla26105-mechanical-plant-servicing-07d4c4",
+    "href": "/tenders/pla26105-mechanical-plant-servicing-07d4c4/",
+    "title": "PLA26105 Mechanical Plant Servicing",
+    "reference": "ocds-h6vhtk-07d4c4",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-28",
+    "value": "\u00a3400k",
+    "sector": "Maintenance & Repair",
+    "location": "Devon",
+    "contracting_authority": "Torbay Council"
+  },
+  {
     "slug": "haberdashers-academies-trust-south-catering-tender-07d44a",
     "href": "/tenders/haberdashers-academies-trust-south-catering-tender-07d44a/",
     "title": "Haberdashers\u2019 Academies Trust South Catering Tender",
@@ -18315,6 +18133,149 @@
     "sector": "Software",
     "location": "UK",
     "contracting_authority": "B3 Living"
+  },
+  {
+    "slug": "wellington-bandstand-repairs-and-upgrade-07d565",
+    "href": "/tenders/wellington-bandstand-repairs-and-upgrade-07d565/",
+    "title": "Wellington Bandstand Repairs and Upgrade",
+    "reference": "ocds-h6vhtk-07d565",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a370k",
+    "sector": "Construction Works",
+    "location": "Dorset and Somerset",
+    "contracting_authority": "Wellington Town Council"
+  },
+  {
+    "slug": "653f27-managed-services-for-temporary-agency-resources-mstar-0682a3",
+    "href": "/tenders/653f27-managed-services-for-temporary-agency-resources-mstar-0682a3/",
+    "title": "653F_27 Managed Services for Temporary Agency Resources (MSTAR5)",
+    "reference": "ocds-h6vhtk-0682a3",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a34.2bn",
+    "sector": "Recruitment & Staffing",
+    "location": "UK",
+    "contracting_authority": "Leicestershire County Council, trading as ESPO"
+  },
+  {
+    "slug": "hft-trust-hq-fit-out-07d55a",
+    "href": "/tenders/hft-trust-hq-fit-out-07d55a/",
+    "title": "HFT Trust HQ Fit out",
+    "reference": "ocds-h6vhtk-07d55a",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "",
+    "sector": "Construction Works",
+    "location": "Yorkshire and The Humber",
+    "contracting_authority": "HUMBER TEACHING NHS FOUNDATION TRUST"
+  },
+  {
+    "slug": "haulage-locomotives-065d7f",
+    "href": "/tenders/haulage-locomotives-065d7f/",
+    "title": "Haulage Locomotives",
+    "reference": "ocds-h6vhtk-065d7f",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a35.5m",
+    "sector": "Vehicles & Transport",
+    "location": "Inner London",
+    "contracting_authority": "NETWORK RAIL (HIGH SPEED) LIMITED"
+  },
+  {
+    "slug": "equipment-for-advanced-technology-campus-07d20a",
+    "href": "/tenders/equipment-for-advanced-technology-campus-07d20a/",
+    "title": "Equipment for Advanced Technology Campus",
+    "reference": "ocds-h6vhtk-07d20a",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a3700k",
+    "sector": "Electronics",
+    "location": "East Wales",
+    "contracting_authority": "Cardiff and Vale College"
+  },
+  {
+    "slug": "condition-report-reappraisal-and-riba-stage-3-6-professional-07d522",
+    "href": "/tenders/condition-report-reappraisal-and-riba-stage-3-6-professional-07d522/",
+    "title": "Condition Report Reappraisal and RIBA Stage 3-6 Professional Services for the  'Lead, Levels and Lives: the story of Greenside Mine' National Lottery Heritage Fund (NLHF) Project",
+    "reference": "ocds-h6vhtk-07d522",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a370k",
+    "sector": "Architecture & Engineering",
+    "location": "Cumbria",
+    "contracting_authority": "Lake District National Park Authority"
+  },
+  {
+    "slug": "cov-provision-and-operation-of-coventry-shopmobility-service-07d507",
+    "href": "/tenders/cov-provision-and-operation-of-coventry-shopmobility-service-07d507/",
+    "title": "COV - Provision and Operation of Coventry Shopmobility Services",
+    "reference": "ocds-h6vhtk-07d507",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a3290k",
+    "sector": "Health & Social Care",
+    "location": "West Midlands",
+    "contracting_authority": "Coventry City Council"
+  },
+  {
+    "slug": "bhcc-hrm-pml-roofing-repairs-maintenance-and-associated-scaf-07d4f1",
+    "href": "/tenders/bhcc-hrm-pml-roofing-repairs-maintenance-and-associated-scaf-07d4f1/",
+    "title": "BHCC-HRM-PML - ROOFING REPAIRS, MAINTENANCE AND ASSOCIATED SCAFFOLDING SERVICES PANEL CONTRACT",
+    "reference": "ocds-h6vhtk-07d4f1",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a36.5m",
+    "sector": "Construction Materials",
+    "location": "Surrey and Sussex",
+    "contracting_authority": "Brighton and Hove City Council"
+  },
+  {
+    "slug": "preservation-surface-treatment-works-various-locations-cornw-07d4e7",
+    "href": "/tenders/preservation-surface-treatment-works-various-locations-cornw-07d4e7/",
+    "title": "Preservation Surface Treatment Works Various Locations Cornwall",
+    "reference": "ocds-h6vhtk-07d4e7",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a3500k",
+    "sector": "Construction Works",
+    "location": "UK",
+    "contracting_authority": "Corserv Solutions Ltd"
+  },
+  {
+    "slug": "lower-lemon-street-public-conveniences-external-refurbishmen-07d2a6",
+    "href": "/tenders/lower-lemon-street-public-conveniences-external-refurbishmen-07d2a6/",
+    "title": "Lower Lemon Street Public Conveniences - External Refurbishment Works",
+    "reference": "ocds-h6vhtk-07d2a6",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-01-29",
+    "value": "\u00a355k",
+    "sector": "Construction Works",
+    "location": "North East England",
+    "contracting_authority": "Truro City Council"
+  },
+  {
+    "slug": "procurement-of-spares-b-exam-kits-and-filters-brake-pads-lub-07d4b9",
+    "href": "/tenders/procurement-of-spares-b-exam-kits-and-filters-brake-pads-lub-07d4b9/",
+    "title": "Procurement of Spares: B-Exam kits and Filters, Brake Pads, Lubricants and Wheelsets for SWRL",
+    "reference": "ocds-h6vhtk-07d4b9",
+    "status": "live",
+    "date": "2026-12-16",
+    "deadline": "2027-01-29",
+    "value": "\u00a37.0m",
+    "sector": "Maintenance & Repair",
+    "location": "London",
+    "contracting_authority": "SOUTH WESTERN RAILWAY LIMITED"
   },
   {
     "slug": "vital-signs-monitors-and-associated-equipment-07d47f",
@@ -18499,32 +18460,6 @@
     "contracting_authority": "London Borough of Camden"
   },
   {
-    "slug": "equipment-for-advanced-technology-campus-07d20a",
-    "href": "/tenders/equipment-for-advanced-technology-campus-07d20a/",
-    "title": "Equipment for Advanced Technology Campus",
-    "reference": "ocds-h6vhtk-07d20a",
-    "status": "live",
-    "date": "2026-12-15",
-    "deadline": "2027-01-29",
-    "value": "\u00a3700k",
-    "sector": "Electronics",
-    "location": "East Wales",
-    "contracting_authority": "Cardiff and Vale College"
-  },
-  {
-    "slug": "lower-lemon-street-public-conveniences-external-refurbishmen-07d2a6",
-    "href": "/tenders/lower-lemon-street-public-conveniences-external-refurbishmen-07d2a6/",
-    "title": "Lower Lemon Street Public Conveniences - External Refurbishment Works",
-    "reference": "ocds-h6vhtk-07d2a6",
-    "status": "live",
-    "date": "2026-12-15",
-    "deadline": "2027-01-29",
-    "value": "\u00a355k",
-    "sector": "Construction Works",
-    "location": "North East England",
-    "contracting_authority": "Truro City Council"
-  },
-  {
     "slug": "hdc202612-stray-dog-collection-kennelling-and-rehoming-servi-07d263",
     "href": "/tenders/hdc202612-stray-dog-collection-kennelling-and-rehoming-servi-07d263/",
     "title": "HDC202612 Stray Dog Collection, Kennelling and Rehoming Service",
@@ -18575,19 +18510,6 @@
     "sector": "Construction Works",
     "location": "Wales",
     "contracting_authority": "Caerphilly County Borough Council"
-  },
-  {
-    "slug": "653f27-managed-services-for-temporary-agency-resources-mstar-0682a3",
-    "href": "/tenders/653f27-managed-services-for-temporary-agency-resources-mstar-0682a3/",
-    "title": "653F_27 Managed Services for Temporary Agency Resources (MSTAR5)",
-    "reference": "ocds-h6vhtk-0682a3",
-    "status": "live",
-    "date": "2026-12-14",
-    "deadline": "2027-01-29",
-    "value": "\u00a34.2bn",
-    "sector": "Recruitment & Staffing",
-    "location": "UK",
-    "contracting_authority": "Leicestershire County Council, trading as ESPO"
   },
   {
     "slug": "closed-landfill-services-elstow-landfill-07d1eb",
@@ -19214,6 +19136,19 @@
     "contracting_authority": "THE ASSOCIATION OF NORTH EAST COUNCILS LIMITED"
   },
   {
+    "slug": "id-6779671-doj-rucgc-foundation-memorial-garden-grounds-main-07d54f",
+    "href": "/tenders/id-6779671-doj-rucgc-foundation-memorial-garden-grounds-main-07d54f/",
+    "title": "ID 6779671 - DOJ - RUCGC Foundation - Memorial Garden Grounds Maintenance Contract 2027-2032",
+    "reference": "ocds-h6vhtk-07d54f",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-02-01",
+    "value": "\u00a3110k",
+    "sector": "Other",
+    "location": "Northern Ireland",
+    "contracting_authority": "Department of Justice"
+  },
+  {
     "slug": "provision-of-beach-cleaning-in-pembrokeshire-07d471",
     "href": "/tenders/provision-of-beach-cleaning-in-pembrokeshire-07d471/",
     "title": "Provision of Beach Cleaning in Pembrokeshire",
@@ -19526,6 +19461,32 @@
     "contracting_authority": "London Borough of Newham"
   },
   {
+    "slug": "ncc202600275-security-services-docks-way-disposal-site-07d4d5",
+    "href": "/tenders/ncc202600275-security-services-docks-way-disposal-site-07d4d5/",
+    "title": "NCC202600275 - Security Services Docks Way Disposal Site",
+    "reference": "ocds-h6vhtk-07d4d5",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-02-03",
+    "value": "\u00a3428k",
+    "sector": "Security Equipment",
+    "location": "East Wales",
+    "contracting_authority": "Newport City Council"
+  },
+  {
+    "slug": "independent-review-mechanism-irm-market-engagement-event-077a23",
+    "href": "/tenders/independent-review-mechanism-irm-market-engagement-event-077a23/",
+    "title": "Independent Review Mechanism (IRM)_ Market Engagement Event",
+    "reference": "ocds-h6vhtk-077a23",
+    "status": "live",
+    "date": "2026-12-16",
+    "deadline": "2027-02-03",
+    "value": "\u00a31.6m",
+    "sector": "Health & Social Care",
+    "location": "UK",
+    "contracting_authority": "Department for Education"
+  },
+  {
     "slug": "sbc1226-provision-of-fire-stopping-works-07ce75",
     "href": "/tenders/sbc1226-provision-of-fire-stopping-works-07ce75/",
     "title": "SBC1226 PROVISION OF FIRE STOPPING WORKS",
@@ -19604,6 +19565,32 @@
     "contracting_authority": "Somerset Council"
   },
   {
+    "slug": "installation-of-grasscrete-or-grassblock-paving-to-create-ca-07d32b",
+    "href": "/tenders/installation-of-grasscrete-or-grassblock-paving-to-create-ca-07d32b/",
+    "title": "Installation of grasscrete or grassblock paving to create car park on area 16 x 72m for future sports field",
+    "reference": "ocds-h6vhtk-07d32b",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-02-05",
+    "value": "\u00a3105k",
+    "sector": "Construction Works",
+    "location": "East of England",
+    "contracting_authority": "West Bergholt Parish Council"
+  },
+  {
+    "slug": "new-town-quarter-edinburgh-mid-market-rent-residential-devel-068158",
+    "href": "/tenders/new-town-quarter-edinburgh-mid-market-rent-residential-devel-068158/",
+    "title": "New Town Quarter, Edinburgh \u2013 Mid-Market Rent Residential Development",
+    "reference": "ocds-h6vhtk-068158",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-02-05",
+    "value": "\u00a330.0m",
+    "sector": "Construction Works",
+    "location": "Scotland",
+    "contracting_authority": "The Wheatley Housing Group Limited"
+  },
+  {
     "slug": "internal-reconfiguration-works-07d484",
     "href": "/tenders/internal-reconfiguration-works-07d484/",
     "title": "Internal Reconfiguration Works",
@@ -19667,19 +19654,6 @@
     "sector": "Other Services",
     "location": "North East England",
     "contracting_authority": "LONDON METROPOLITAN UNIVERSITY"
-  },
-  {
-    "slug": "installation-of-grasscrete-or-grassblock-paving-to-create-ca-07d32b",
-    "href": "/tenders/installation-of-grasscrete-or-grassblock-paving-to-create-ca-07d32b/",
-    "title": "Installation of grasscrete or grassblock paving to create car park on area 16 x 72m for future sports field",
-    "reference": "ocds-h6vhtk-07d32b",
-    "status": "live",
-    "date": "2026-12-15",
-    "deadline": "2027-02-05",
-    "value": "\u00a3105k",
-    "sector": "Construction Works",
-    "location": "East of England",
-    "contracting_authority": "West Bergholt Parish Council"
   },
   {
     "slug": "installation-of-outdoor-gym-equipment-07d31c",
@@ -20046,6 +20020,19 @@
     "contracting_authority": "BANK OF ENGLAND"
   },
   {
+    "slug": "authorised-engineer-goods-and-passenger-lifts-07d4c8",
+    "href": "/tenders/authorised-engineer-goods-and-passenger-lifts-07d4c8/",
+    "title": "Authorised Engineer (Goods and Passenger Lifts)",
+    "reference": "ocds-h6vhtk-07d4c8",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-02-09",
+    "value": "\u00a360k",
+    "sector": "Architecture & Engineering",
+    "location": "Greater Manchester",
+    "contracting_authority": "INTEGRATED FACILITIES MANAGEMENT BOLTON LIMITED"
+  },
+  {
     "slug": "28-new-housing-units-teandallon-evanton-phase-3-07d2ca",
     "href": "/tenders/28-new-housing-units-teandallon-evanton-phase-3-07d2ca/",
     "title": "28 New Housing Units, Teandallon, Evanton - Phase 3",
@@ -20319,6 +20306,19 @@
     "contracting_authority": "The Royal Borough of Kingston upon Thames"
   },
   {
+    "slug": "supply-of-devices-consumables-maintenance-repair-for-point-o-051253",
+    "href": "/tenders/supply-of-devices-consumables-maintenance-repair-for-point-o-051253/",
+    "title": "Supply of Devices, Consumables, Maintenance & Repair for Point of Care Haemoglobin Testing Devices",
+    "reference": "ocds-h6vhtk-051253",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-02-16",
+    "value": "\u00a38.1m",
+    "sector": "Laboratory Equipment",
+    "location": "UK",
+    "contracting_authority": "NHS Blood and Transplant"
+  },
+  {
     "slug": "london-and-quadrant-housing-trust-bricks-distributor-dynamic-03a63c",
     "href": "/tenders/london-and-quadrant-housing-trust-bricks-distributor-dynamic-03a63c/",
     "title": "London and Quadrant Housing Trust -  Bricks Distributor Dynamic Purchasing System (DPS)",
@@ -20395,6 +20395,19 @@
     "sector": "Laboratory Equipment",
     "location": "Berkshire and Oxfordshire",
     "contracting_authority": "UK Atomic Energy Authority"
+  },
+  {
+    "slug": "redevelopment-of-the-eyfs-outdoor-playground-07d4cc",
+    "href": "/tenders/redevelopment-of-the-eyfs-outdoor-playground-07d4cc/",
+    "title": "Redevelopment of the EYFS Outdoor Playground",
+    "reference": "ocds-h6vhtk-07d4cc",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "2027-02-19",
+    "value": "\u00a3250k",
+    "sector": "Construction Works",
+    "location": "UK",
+    "contracting_authority": "BRADFORD ACADEMY TRUST"
   },
   {
     "slug": "poverest-housing-scheme-07cc89",
@@ -28819,6 +28832,19 @@
     "sector": "Services",
     "location": "Hampshire and Isle of Wight",
     "contracting_authority": "Southampton City Council"
+  },
+  {
+    "slug": "crisis-text-helpline-services-06daf6",
+    "href": "/tenders/crisis-text-helpline-services-06daf6/",
+    "title": "Crisis Text Helpline Services",
+    "reference": "ocds-h6vhtk-06daf6",
+    "status": "live",
+    "date": "2026-12-17",
+    "deadline": "",
+    "value": "",
+    "sector": "Services",
+    "location": "Inner London",
+    "contracting_authority": "NHS West and North London Integrated Care Board"
   },
   {
     "slug": "nhs-sy-icb-initial-health-assessments-for-looked-after-child-07830d",
