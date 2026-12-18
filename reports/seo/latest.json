@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "window": {
-    "start": "2026-11-17",
-    "end": "2026-12-14",
+    "start": "2026-11-18",
+    "end": "2026-12-15",
     "days": 28
   },
   "site_url": "sc-domain:hawkeye-solutions.co.uk",
   "totals": {
-    "clicks": 239,
-    "impressions": 2616
+    "clicks": 242,
+    "impressions": 2639
   },
   "top_pages": [
     {
@@ -20,10 +20,10 @@
     },
     {
       "page": "https://hawkeye-solutions.co.uk/",
-      "clicks": 19,
-      "impressions": 182,
-      "ctr": 0.1044,
-      "position": 7.85
+      "clicks": 18,
+      "impressions": 180,
+      "ctr": 0.1,
+      "position": 7.86
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/fleet-management-system-064d1c/",
@@ -35,15 +35,15 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/refurbishment-of-eight-wooden-groynes-in-the-bay-area-lake-c-07c62b/",
       "clicks": 6,
-      "impressions": 21,
-      "ctr": 0.2857,
-      "position": 3.86
+      "impressions": 22,
+      "ctr": 0.2727,
+      "position": 3.95
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/glasshouse-fields-estate-external-fire-safety-improvement-sc-07c0cb/",
       "clicks": 5,
-      "impressions": 33,
-      "ctr": 0.1515,
+      "impressions": 34,
+      "ctr": 0.1471,
       "position": 4.91
     },
     {
@@ -56,23 +56,23 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/science-industry-museum-technicians-gallery-digital-interact-07bf79/",
       "clicks": 5,
-      "impressions": 29,
-      "ctr": 0.1724,
-      "position": 8.1
+      "impressions": 30,
+      "ctr": 0.1667,
+      "position": 7.93
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/bowling-green-maintenance-07c621/",
       "clicks": 4,
-      "impressions": 28,
-      "ctr": 0.1429,
-      "position": 6.11
+      "impressions": 29,
+      "ctr": 0.1379,
+      "position": 6.07
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/interpretation-and-exhibition-designer-07cd8d/",
       "clicks": 4,
-      "impressions": 41,
-      "ctr": 0.0976,
-      "position": 6.49
+      "impressions": 44,
+      "ctr": 0.0909,
+      "position": 6.3
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/lowestoft-town-hall-website-design-and-development-07c92d/",
@@ -91,9 +91,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/strategy-2030-delivery-partners-framework-07b97a/",
       "clicks": 4,
-      "impressions": 44,
-      "ctr": 0.0909,
-      "position": 4.95
+      "impressions": 46,
+      "ctr": 0.087,
+      "position": 4.93
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/wakefield-sen-home-to-school-taxi-minibus-contracts-dps-039ad0/",
@@ -105,9 +105,16 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/architect-07cd62/",
       "clicks": 3,
-      "impressions": 35,
-      "ctr": 0.0857,
-      "position": 6.31
+      "impressions": 37,
+      "ctr": 0.0811,
+      "position": 6.27
+    },
+    {
+      "page": "https://hawkeye-solutions.co.uk/tenders/customer-relationship-management-platform-crm-07cf56/",
+      "clicks": 3,
+      "impressions": 17,
+      "ctr": 0.1765,
+      "position": 4.29
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/digital-leadership-and-governance-grab-bags-07c5cb/",
@@ -119,9 +126,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/lg2040-research-into-future-residents-and-digital-local-gove-07c1be/",
       "clicks": 3,
-      "impressions": 9,
-      "ctr": 0.3333,
-      "position": 5
+      "impressions": 10,
+      "ctr": 0.3,
+      "position": 4.6
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/mca-fire-risk-assessments-and-fire-risk-strategy-project-07c060/",
@@ -133,16 +140,16 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/sol30446-sol-fostering-marketing-campaign-2027-07cb61/",
       "clicks": 3,
-      "impressions": 33,
-      "ctr": 0.0909,
-      "position": 4.03
+      "impressions": 35,
+      "ctr": 0.0857,
+      "position": 3.89
     },
     {
       "page": "https://hawkeye-solutions.co.uk/about",
       "clicks": 2,
-      "impressions": 52,
-      "ctr": 0.0385,
-      "position": 8.65
+      "impressions": 51,
+      "ctr": 0.0392,
+      "position": 8.88
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/brimscombe-play-area-project-07c7f2/",
@@ -157,6 +164,13 @@
       "impressions": 24,
       "ctr": 0.0833,
       "position": 4.42
+    },
+    {
+      "page": "https://hawkeye-solutions.co.uk/tenders/childrens-16-supported-accommodation-placements-dps-045219/",
+      "clicks": 2,
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 10.8
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/cleaning-contract-for-the-jewish-free-school-07c0f4/",
@@ -175,16 +189,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/criminal-injuries-compensation-authority-cica-medical-report-06b5e8/",
       "clicks": 2,
-      "impressions": 6,
-      "ctr": 0.3333,
-      "position": 2.67
-    },
-    {
-      "page": "https://hawkeye-solutions.co.uk/tenders/customer-relationship-management-platform-crm-07cf56/",
-      "clicks": 2,
-      "impressions": 11,
-      "ctr": 0.1818,
-      "position": 3.09
+      "impressions": 8,
+      "ctr": 0.25,
+      "position": 3.88
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/design-and-construction-of-a-pump-track-at-works-lane-playin-07c6aa/",
@@ -201,10 +208,17 @@
       "position": 11.29
     },
     {
+      "page": "https://hawkeye-solutions.co.uk/tenders/go-london-young-entrepreneurs-07bb48/",
+      "clicks": 2,
+      "impressions": 20,
+      "ctr": 0.1,
+      "position": 7.4
+    },
+    {
       "page": "https://hawkeye-solutions.co.uk/tenders/grass-cutting-and-grounds-maintenance-contract-07bd1f/",
       "clicks": 2,
-      "impressions": 16,
-      "ctr": 0.125,
+      "impressions": 17,
+      "ctr": 0.1176,
       "position": 5.06
     },
     {
@@ -259,9 +273,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/opa-t916-fot-finnart-pipelines-in-line-inspection-and-integr-07cb08/",
       "clicks": 2,
-      "impressions": 15,
-      "ctr": 0.1333,
-      "position": 5.47
+      "impressions": 16,
+      "ctr": 0.125,
+      "position": 5.19
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/procurement-of-learning-management-system-lms-07b668/",
@@ -280,9 +294,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/provision-of-health-inequalities-pathway-enablement-service-07cc74/",
       "clicks": 2,
-      "impressions": 14,
-      "ctr": 0.1429,
-      "position": 4.79
+      "impressions": 20,
+      "ctr": 0.1,
+      "position": 5.65
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/provision-of-security-management-services-at-the-western-int-06b6e2/",
@@ -301,9 +315,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/retrofit-and-decarbonisation-works-for-council-owned-housing-055a6b/",
       "clicks": 2,
-      "impressions": 46,
-      "ctr": 0.0435,
-      "position": 6.96
+      "impressions": 51,
+      "ctr": 0.0392,
+      "position": 6.73
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/sch-supply-of-access-to-scaffolding-2027-07c6af/",
@@ -336,16 +350,23 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/vascular-therapy-and-associated-products-2028-0687ac/",
       "clicks": 2,
-      "impressions": 11,
-      "ctr": 0.1818,
-      "position": 5.91
+      "impressions": 12,
+      "ctr": 0.1667,
+      "position": 5.83
+    },
+    {
+      "page": "https://hawkeye-solutions.co.uk/tenders/window-and-door-replacement-works-at-the-galleries-listed-bu-07c724/",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 0.1429,
+      "position": 7.36
     },
     {
       "page": "https://hawkeye-solutions.co.uk/bid-management",
       "clicks": 1,
-      "impressions": 458,
-      "ctr": 0.0022,
-      "position": 31.47
+      "impressions": 411,
+      "ctr": 0.0024,
+      "position": 32.65
     },
     {
       "page": "https://hawkeye-solutions.co.uk/contact",
@@ -357,9 +378,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tender-search",
       "clicks": 1,
-      "impressions": 278,
-      "ctr": 0.0036,
-      "position": 26.11
+      "impressions": 294,
+      "ctr": 0.0034,
+      "position": 27.13
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/0-19-health-visiting-and-school-nursing-052695/",
@@ -374,6 +395,13 @@
       "impressions": 10,
       "ctr": 0.1,
       "position": 4.8
+    },
+    {
+      "page": "https://hawkeye-solutions.co.uk/tenders/15mw-building-upgrade-works-07cee0/",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 23
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/2026-sus-008-1083149035-people-centred-climate-impact-assess-07b8ce/",
@@ -399,9 +427,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/796227-decontamination-authorising-engineer-07b6d2/",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 5.5
+      "impressions": 3,
+      "ctr": 0.3333,
+      "position": 7
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/accommodation-based-services-domestic-abuse-07c718/",
@@ -420,16 +448,23 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/adult-domiciliaryhome-based-care-services-030746/",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 6
+      "impressions": 3,
+      "ctr": 0.3333,
+      "position": 7.33
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/ai-growth-zone-programme-1-delivery-of-key-growth-sector-ai-078c80/",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 0.0769,
-      "position": 6.62
+      "impressions": 14,
+      "ctr": 0.0714,
+      "position": 6.5
+    },
+    {
+      "page": "https://hawkeye-solutions.co.uk/tenders/alarm-receiving-centre-call-handling-system-065ed5/",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 5
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/anglian-learning-uniforms-tender-07c03c/",
@@ -469,23 +504,23 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/asset-disposal-management-07c857/",
       "clicks": 1,
-      "impressions": 3,
-      "ctr": 0.3333,
-      "position": 5.67
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 6.5
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/asset-strategy-policy-consultancy-services-07ca00/",
       "clicks": 1,
-      "impressions": 17,
-      "ctr": 0.0588,
-      "position": 8.41
+      "impressions": 18,
+      "ctr": 0.0556,
+      "position": 8.11
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/at1594-selective-and-additional-licensing-07b5cd/",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 5.5
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 5.8
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/audio-visual-and-video-conferencing-services-06b9f7/",
@@ -518,16 +553,16 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/buckinghamshire-highways-professional-services-open-framewor-07c0dd/",
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 0.0833,
-      "position": 6.58
+      "impressions": 13,
+      "ctr": 0.0769,
+      "position": 6.77
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/building-management-system-bms-07c01e/",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 0.04,
-      "position": 5.2
+      "impressions": 27,
+      "ctr": 0.037,
+      "position": 5.19
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/carbine-and-self-loading-pistol-slp-non-lethal-training-muni-078951/",
@@ -560,9 +595,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/cdp-integrated-capital-delivery-investment-works-07cbc3/",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 0.0769,
-      "position": 4
+      "impressions": 18,
+      "ctr": 0.0556,
+      "position": 4.89
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/cfa-fraud-and-corruption-reporting-line-fcrl-07cb91/",
@@ -581,16 +616,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/child-health-infrastructure-and-network-upgrade-07cfcd/",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 0.1667,
-      "position": 5.17
-    },
-    {
-      "page": "https://hawkeye-solutions.co.uk/tenders/childrens-16-supported-accommodation-placements-dps-045219/",
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 13.25
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 5.88
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/chiltern-rail-performance-delay-incident-management-system-079718/",
@@ -602,9 +630,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/cli-fts-63676-womens-and-childrens-health-consumables-052548/",
       "clicks": 1,
-      "impressions": 16,
-      "ctr": 0.0625,
-      "position": 5.06
+      "impressions": 18,
+      "ctr": 0.0556,
+      "position": 5.5
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/commercial-laundry-appliances-stairlift-solutions-05153b/",
@@ -616,9 +644,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/community-impact-fund-programme-management-office-0783ff/",
       "clicks": 1,
-      "impressions": 8,
-      "ctr": 0.125,
-      "position": 4.88
+      "impressions": 12,
+      "ctr": 0.0833,
+      "position": 4.83
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/community-ophthalmology-service-06b86e/",
@@ -644,16 +672,16 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/contract-for-the-design-development-migration-hosting-and-su-07c9bd/",
       "clicks": 1,
-      "impressions": 16,
-      "ctr": 0.0625,
-      "position": 4.69
+      "impressions": 18,
+      "ctr": 0.0556,
+      "position": 5
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/contract-for-the-provision-of-property-valuation-services-07b6c0/",
       "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "position": 13
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 17.5
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/courier-services-031ae6/",
@@ -682,43 +710,15 @@
       "impressions": 5,
       "ctr": 0.2,
       "position": 13.2
-    },
-    {
-      "page": "https://hawkeye-solutions.co.uk/tenders/customer-vulnerability-consumables-and-fulfilment-services-07bcd0/",
-      "clicks": 1,
-      "impressions": 5,
-      "ctr": 0.2,
-      "position": 9.8
-    },
-    {
-      "page": "https://hawkeye-solutions.co.uk/tenders/cwps-pathology-sample-transportation-06002c/",
-      "clicks": 1,
-      "impressions": 25,
-      "ctr": 0.04,
-      "position": 6.52
-    },
-    {
-      "page": "https://hawkeye-solutions.co.uk/tenders/cyclical-decoration-and-pre-decoration-repairs-west-region-o-07c054/",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 2
-    },
-    {
-      "page": "https://hawkeye-solutions.co.uk/tenders/design-fabrication-and-maintenance-of-seating-for-great-russ-07cf8c/",
-      "clicks": 1,
-      "impressions": 11,
-      "ctr": 0.0909,
-      "position": 5.55
     }
   ],
   "top_queries": [
     {
       "query": "hawkeye solutions",
-      "clicks": 15,
-      "impressions": 34,
-      "ctr": 0.4412,
-      "position": 3.15
+      "clicks": 13,
+      "impressions": 32,
+      "ctr": 0.4062,
+      "position": 3.28
     },
     {
       "query": "greenhithe medical centre",
@@ -891,9 +891,9 @@
     {
       "query": "a27 contracts",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 29.25
+      "position": 31.2
     },
     {
       "query": "abbey road wrexham",
@@ -999,6 +999,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 17
+    },
+    {
+      "query": "alliance medicale",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12
     },
     {
       "query": "apprenticeship bid support",
@@ -1192,9 +1199,9 @@
     {
       "query": "bid consultant",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 50.5
+      "position": 50.67
     },
     {
       "query": "bid coordinator services uk",
@@ -1227,23 +1234,23 @@
     {
       "query": "bid management company",
       "clicks": 0,
-      "impressions": 78,
+      "impressions": 49,
       "ctr": 0,
-      "position": 31.42
+      "position": 38
     },
     {
       "query": "bid management consultancy",
       "clicks": 0,
-      "impressions": 54,
+      "impressions": 50,
       "ctr": 0,
-      "position": 43.22
+      "position": 45.12
     },
     {
       "query": "bid management consultants",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 12,
       "ctr": 0,
-      "position": 23.77
+      "position": 23.67
     },
     {
       "query": "bid management recruitment agencies",
@@ -1262,23 +1269,23 @@
     {
       "query": "bid management service",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 38,
       "ctr": 0,
-      "position": 33.25
+      "position": 33.21
     },
     {
       "query": "bid management services",
       "clicks": 0,
-      "impressions": 160,
+      "impressions": 150,
       "ctr": 0,
-      "position": 29.18
+      "position": 28.86
     },
     {
       "query": "bid management services uk",
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 36,
       "ctr": 0,
-      "position": 35.73
+      "position": 37.36
     },
     {
       "query": "bid management solutions",
@@ -1297,9 +1304,9 @@
     {
       "query": "bid proposal writing services",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 68
+      "position": 63
     },
     {
       "query": "bid review and polish",
@@ -1320,7 +1327,7 @@
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 49.29
+      "position": 52.57
     },
     {
       "query": "bid sandwell",
@@ -1334,7 +1341,7 @@
       "clicks": 0,
       "impressions": 57,
       "ctr": 0,
-      "position": 48.32
+      "position": 47.91
     },
     {
       "query": "bid training consultancy",
@@ -1388,9 +1395,9 @@
     {
       "query": "bid writing companies",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 6,
       "ctr": 0,
-      "position": 52.33
+      "position": 52.67
     },
     {
       "query": "bid writing companies uk",
@@ -1402,16 +1409,9 @@
     {
       "query": "bid writing consultancy",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0,
-      "position": 34.75
-    },
-    {
-      "query": "bid writing consultant",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 62
+      "position": 35.4
     }
   ]
 }
