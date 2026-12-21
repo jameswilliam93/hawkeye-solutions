@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "window": {
-    "start": "2026-11-20",
-    "end": "2026-12-17",
+    "start": "2026-11-21",
+    "end": "2026-12-18",
     "days": 28
   },
   "site_url": "sc-domain:hawkeye-solutions.co.uk",
   "totals": {
     "clicks": 251,
-    "impressions": 2857
+    "impressions": 2878
   },
   "top_pages": [
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/consultancy-services-to-produce-a-local-heritage-led-design-07c2bd/",
       "clicks": 37,
-      "impressions": 113,
-      "ctr": 0.3274,
-      "position": 3.6
+      "impressions": 114,
+      "ctr": 0.3246,
+      "position": 3.64
     },
     {
       "page": "https://hawkeye-solutions.co.uk/",
       "clicks": 17,
-      "impressions": 183,
-      "ctr": 0.0929,
-      "position": 7.75
+      "impressions": 184,
+      "ctr": 0.0924,
+      "position": 7.5
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/fleet-management-system-064d1c/",
@@ -91,16 +91,16 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/noe-cpc-total-technology-solutions-ii-06d2ab/",
       "clicks": 4,
-      "impressions": 9,
-      "ctr": 0.4444,
-      "position": 4.56
+      "impressions": 12,
+      "ctr": 0.3333,
+      "position": 4.33
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/sol30446-sol-fostering-marketing-campaign-2027-07cb61/",
       "clicks": 4,
-      "impressions": 45,
-      "ctr": 0.0889,
-      "position": 4.09
+      "impressions": 46,
+      "ctr": 0.087,
+      "position": 4.15
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/strategy-2030-delivery-partners-framework-07b97a/",
@@ -119,9 +119,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/architect-07cd62/",
       "clicks": 3,
-      "impressions": 38,
-      "ctr": 0.0789,
-      "position": 6.37
+      "impressions": 39,
+      "ctr": 0.0769,
+      "position": 6.36
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/customer-relationship-management-platform-crm-07cf56/",
@@ -140,16 +140,16 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/great-british-railways-online-retail-procurement-07cb40/",
       "clicks": 3,
-      "impressions": 95,
-      "ctr": 0.0316,
-      "position": 4.97
+      "impressions": 105,
+      "ctr": 0.0286,
+      "position": 5.1
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/lg2040-research-into-future-residents-and-digital-local-gove-07c1be/",
       "clicks": 3,
-      "impressions": 16,
-      "ctr": 0.1875,
-      "position": 5.38
+      "impressions": 17,
+      "ctr": 0.1765,
+      "position": 5.12
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/mca-fire-risk-assessments-and-fire-risk-strategy-project-07c060/",
@@ -161,9 +161,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/about",
       "clicks": 2,
-      "impressions": 53,
-      "ctr": 0.0377,
-      "position": 8.72
+      "impressions": 54,
+      "ctr": 0.037,
+      "position": 8.74
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/brimscombe-play-area-project-07c7f2/",
@@ -210,9 +210,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/design-and-construction-of-a-pump-track-at-works-lane-playin-07c6aa/",
       "clicks": 2,
-      "impressions": 6,
-      "ctr": 0.3333,
-      "position": 5.83
+      "impressions": 7,
+      "ctr": 0.2857,
+      "position": 5.86
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/design-construction-framework-06c2a4/",
@@ -224,9 +224,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/go-london-young-entrepreneurs-07bb48/",
       "clicks": 2,
-      "impressions": 30,
-      "ctr": 0.0667,
-      "position": 6.4
+      "impressions": 33,
+      "ctr": 0.0606,
+      "position": 6.52
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/grass-cutting-and-grounds-maintenance-contract-07bd1f/",
@@ -266,15 +266,15 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/leadenhall-integrated-marketing-consultancy-07c51d/",
       "clicks": 2,
-      "impressions": 31,
-      "ctr": 0.0645,
-      "position": 5.74
+      "impressions": 32,
+      "ctr": 0.0625,
+      "position": 5.88
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/new-build-development-at-menai-avenue-ref-01046-06f5e8/",
       "clicks": 2,
-      "impressions": 12,
-      "ctr": 0.1667,
+      "impressions": 13,
+      "ctr": 0.1538,
       "position": 7.08
     },
     {
@@ -301,9 +301,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/payment-solutions-direct-debit-management-tender-07d10d/",
       "clicks": 2,
-      "impressions": 11,
-      "ctr": 0.1818,
-      "position": 5.27
+      "impressions": 12,
+      "ctr": 0.1667,
+      "position": 5.5
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/phase-4-of-merthyr-valleys-homes-202728-external-wall-insula-07d0ea/",
@@ -329,9 +329,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/provision-of-health-inequalities-pathway-enablement-service-07cc74/",
       "clicks": 2,
-      "impressions": 36,
-      "ctr": 0.0556,
-      "position": 6.47
+      "impressions": 37,
+      "ctr": 0.0541,
+      "position": 6.54
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/provision-of-security-management-services-at-the-western-int-06b6e2/",
@@ -406,9 +406,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/bid-management",
       "clicks": 1,
-      "impressions": 373,
-      "ctr": 0.0027,
-      "position": 33.23
+      "impressions": 358,
+      "ctr": 0.0028,
+      "position": 32.92
     },
     {
       "page": "https://hawkeye-solutions.co.uk/contact",
@@ -427,9 +427,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tender-search",
       "clicks": 1,
-      "impressions": 299,
+      "impressions": 304,
       "ctr": 0.0033,
-      "position": 27.28
+      "position": 27.8
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/0-19-health-visiting-and-school-nursing-052695/",
@@ -511,9 +511,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/adult-domiciliaryhome-based-care-services-030746/",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 0.2,
-      "position": 6.2
+      "impressions": 6,
+      "ctr": 0.1667,
+      "position": 5.33
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/ai-growth-zone-programme-1-delivery-of-key-growth-sector-ai-078c80/",
@@ -560,16 +560,16 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/assessment-of-community-scale-zero-carbon-energy-technologie-07c25a/",
       "clicks": 1,
-      "impressions": 22,
-      "ctr": 0.0455,
-      "position": 3.73
+      "impressions": 23,
+      "ctr": 0.0435,
+      "position": 3.83
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/asset-disposal-management-07c857/",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 6.5
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 6.4
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/asset-strategy-policy-consultancy-services-07ca00/",
@@ -609,9 +609,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/bha26012-structural-external-insulated-cladding-works-07c8dd/",
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 0.0833,
-      "position": 5.58
+      "impressions": 13,
+      "ctr": 0.0769,
+      "position": 6
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/boston-college-provision-of-a-financial-management-system-07cff2/",
@@ -1234,23 +1234,23 @@
     {
       "query": "bid management company",
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 47,
       "ctr": 0,
-      "position": 40.5
+      "position": 39.38
     },
     {
       "query": "bid management consultancy",
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 38,
       "ctr": 0,
-      "position": 48.07
+      "position": 47.34
     },
     {
       "query": "bid management consultants",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 24
+      "position": 24.89
     },
     {
       "query": "bid management recruitment agencies",
@@ -1269,21 +1269,21 @@
     {
       "query": "bid management service",
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 39,
       "ctr": 0,
-      "position": 31.73
+      "position": 31.64
     },
     {
       "query": "bid management services",
       "clicks": 0,
-      "impressions": 148,
+      "impressions": 146,
       "ctr": 0,
-      "position": 28.9
+      "position": 28.92
     },
     {
       "query": "bid management services uk",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 36,
       "ctr": 0,
       "position": 36.92
     },
@@ -1297,9 +1297,9 @@
     {
       "query": "bid preparation services uk",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 7,
       "ctr": 0,
-      "position": 29
+      "position": 28
     },
     {
       "query": "bid proposal writing services",
@@ -1339,14 +1339,14 @@
     {
       "query": "bid training",
       "clicks": 0,
-      "impressions": 58,
+      "impressions": 56,
       "ctr": 0,
-      "position": 47.52
+      "position": 47.43
     },
     {
       "query": "bid training consultancy",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
       "position": 25.9
     },
@@ -1360,9 +1360,9 @@
     {
       "query": "bid writer courses",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 17,
       "ctr": 0,
-      "position": 57.33
+      "position": 57.12
     },
     {
       "query": "bid writer recruitment agencies",
@@ -1374,9 +1374,9 @@
     {
       "query": "bid writer training",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 27,
       "ctr": 0,
-      "position": 48.57
+      "position": 48.52
     },
     {
       "query": "bid writers",
@@ -1409,9 +1409,9 @@
     {
       "query": "bid writing consultancy",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 32.67
+      "position": 32.2
     }
   ]
 }
