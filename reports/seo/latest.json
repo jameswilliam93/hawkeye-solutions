@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-12-18",
+    "start": "2026-11-22",
+    "end": "2026-12-19",
     "days": 28
   },
   "site_url": "sc-domain:hawkeye-solutions.co.uk",
   "totals": {
-    "clicks": 251,
-    "impressions": 2878
+    "clicks": 250,
+    "impressions": 2857
   },
   "top_pages": [
     {
@@ -20,17 +20,17 @@
     },
     {
       "page": "https://hawkeye-solutions.co.uk/",
-      "clicks": 17,
+      "clicks": 16,
       "impressions": 184,
-      "ctr": 0.0924,
-      "position": 7.5
+      "ctr": 0.087,
+      "position": 7.41
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/fleet-management-system-064d1c/",
       "clicks": 12,
-      "impressions": 57,
-      "ctr": 0.2105,
-      "position": 3.7
+      "impressions": 58,
+      "ctr": 0.2069,
+      "position": 5.26
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/refurbishment-of-eight-wooden-groynes-in-the-bay-area-lake-c-07c62b/",
@@ -406,9 +406,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/bid-management",
       "clicks": 1,
-      "impressions": 358,
-      "ctr": 0.0028,
-      "position": 32.92
+      "impressions": 344,
+      "ctr": 0.0029,
+      "position": 32.78
     },
     {
       "page": "https://hawkeye-solutions.co.uk/contact",
@@ -427,9 +427,9 @@
     {
       "page": "https://hawkeye-solutions.co.uk/tender-search",
       "clicks": 1,
-      "impressions": 304,
-      "ctr": 0.0033,
-      "position": 27.8
+      "impressions": 296,
+      "ctr": 0.0034,
+      "position": 28.32
     },
     {
       "page": "https://hawkeye-solutions.co.uk/tenders/0-19-health-visiting-and-school-nursing-052695/",
@@ -715,10 +715,10 @@
   "top_queries": [
     {
       "query": "hawkeye solutions",
-      "clicks": 12,
-      "impressions": 33,
-      "ctr": 0.3636,
-      "position": 3.24
+      "clicks": 11,
+      "impressions": 32,
+      "ctr": 0.3438,
+      "position": 3.31
     },
     {
       "query": "greenhithe medical centre",
@@ -812,13 +812,6 @@
       "position": 21.5
     },
     {
-      "query": "\"l&q\"",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
       "query": "\"tenders are invited\" regional delivery center",
       "clicks": 0,
       "impressions": 1,
@@ -828,16 +821,9 @@
     {
       "query": "\"west end\" \"london\" \"construction company\" (administration or insolvent) -jobs -careers -site:colliers.com -site:costar.com -site:estatesgazette.co.uk -site:facebook.com -site:instagram.com -site:linkedin.com -site:loopnet.co.uk -site:loopnet.com -site:propertyweek.com -site:reddit.com -site:rightmove.co.uk -site:tiktok.com -site:twitter.com -site:x.com -site:youtube.com",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5.71
-    },
-    {
-      "query": "\"west end\" \"london\" office \"main contractor\" appointed -jobs -careers -site:colliers.com -site:costar.com -site:estatesgazette.co.uk -site:facebook.com -site:instagram.com -site:linkedin.com -site:loopnet.co.uk -site:loopnet.com -site:propertyweek.com -site:reddit.com -site:rightmove.co.uk -site:tiktok.com -site:twitter.com -site:x.com -site:youtube.com",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
+      "position": 5
     },
     {
       "query": "01264368000",
@@ -1234,23 +1220,23 @@
     {
       "query": "bid management company",
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 44,
       "ctr": 0,
-      "position": 39.38
+      "position": 37.8
     },
     {
       "query": "bid management consultancy",
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 37,
       "ctr": 0,
-      "position": 47.34
+      "position": 47.03
     },
     {
       "query": "bid management consultants",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 24.89
+      "position": 25.75
     },
     {
       "query": "bid management recruitment agencies",
@@ -1262,30 +1248,30 @@
     {
       "query": "bid management recruitment agency",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 34.43
+      "position": 39.67
     },
     {
       "query": "bid management service",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 37,
       "ctr": 0,
-      "position": 31.64
+      "position": 31.35
     },
     {
       "query": "bid management services",
       "clicks": 0,
-      "impressions": 146,
+      "impressions": 145,
       "ctr": 0,
-      "position": 28.92
+      "position": 30.76
     },
     {
       "query": "bid management services uk",
       "clicks": 0,
       "impressions": 36,
       "ctr": 0,
-      "position": 36.92
+      "position": 38.86
     },
     {
       "query": "bid management solutions",
@@ -1339,16 +1325,16 @@
     {
       "query": "bid training",
       "clicks": 0,
-      "impressions": 56,
+      "impressions": 54,
       "ctr": 0,
-      "position": 47.43
+      "position": 47.35
     },
     {
       "query": "bid training consultancy",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 19,
       "ctr": 0,
-      "position": 25.9
+      "position": 25.84
     },
     {
       "query": "bid writer course",
@@ -1374,9 +1360,9 @@
     {
       "query": "bid writer training",
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 26,
       "ctr": 0,
-      "position": 48.52
+      "position": 48.42
     },
     {
       "query": "bid writers",
@@ -1409,9 +1395,23 @@
     {
       "query": "bid writing consultancy",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 32.2
+      "position": 33
+    },
+    {
+      "query": "bid writing consultants",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 52.58
+    },
+    {
+      "query": "bid writing course",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 54.14
     }
   ]
 }
