@@ -1,44 +1,5 @@
 [
   {
-    "slug": "survey-and-coding-certification-for-bsc-rhibs-07c869",
-    "href": "/tenders/survey-and-coding-certification-for-bsc-rhibs-07c869/",
-    "title": "Survey and Coding Certification for BSC RHIBs",
-    "reference": "ocds-h6vhtk-07c869",
-    "status": "live",
-    "date": "2026-12-07",
-    "deadline": "2026-12-24",
-    "value": "\u00a372k",
-    "sector": "Vehicles & Transport",
-    "location": "UK",
-    "contracting_authority": "Home Office"
-  },
-  {
-    "slug": "cisco-support-and-subscriptions-07c5a8",
-    "href": "/tenders/cisco-support-and-subscriptions-07c5a8/",
-    "title": "Cisco support and subscriptions",
-    "reference": "ocds-h6vhtk-07c5a8",
-    "status": "live",
-    "date": "2026-11-27",
-    "deadline": "2026-12-24",
-    "value": "\u00a3120k",
-    "sector": "Software",
-    "location": "Berkshire and Oxfordshire",
-    "contracting_authority": "Bracknell Forest Borough Council"
-  },
-  {
-    "slug": "occupational-health-services-2028-2033-supplier-1-0678ca",
-    "href": "/tenders/occupational-health-services-2028-2033-supplier-1-0678ca/",
-    "title": "Occupational Health Services 2028-2033 - Supplier 1",
-    "reference": "ocds-h6vhtk-0678ca",
-    "status": "live",
-    "date": "2026-11-23",
-    "deadline": "2026-12-24",
-    "value": "\u00a3111.3m",
-    "sector": "Health & Social Care",
-    "location": "UK",
-    "contracting_authority": "Mayor's Office for Policing and Crime"
-  },
-  {
     "slug": "independent-person-for-wypf-07c261",
     "href": "/tenders/independent-person-for-wypf-07c261/",
     "title": "Independent Person for WYPF",
@@ -7358,6 +7319,19 @@
     "contracting_authority": "Post Office Limited"
   },
   {
+    "slug": "morden-parade-restoration-07db34",
+    "href": "/tenders/morden-parade-restoration-07db34/",
+    "title": "Morden Parade Restoration",
+    "reference": "ocds-h6vhtk-07db34",
+    "status": "live",
+    "date": "2026-12-24",
+    "deadline": "2027-01-14",
+    "value": "\u00a3500k",
+    "sector": "Architecture & Engineering",
+    "location": "London",
+    "contracting_authority": "London Borough of Merton"
+  },
+  {
     "slug": "eded2603s-ysgol-t-gwyn-jones-window-redecoration-and-interna-07da0c",
     "href": "/tenders/eded2603s-ysgol-t-gwyn-jones-window-redecoration-and-interna-07da0c/",
     "title": "EDED2603S - Ysgol T Gwyn Jones Window Redecoration and Internal Works",
@@ -7917,6 +7891,19 @@
     "contracting_authority": "Rutherglen & Cambuslang Housing Association  C/o Howden UK Insurance Brokers Ltd"
   },
   {
+    "slug": "maldon-town-council-grounds-maintenance-and-floral-displays-07d11f",
+    "href": "/tenders/maldon-town-council-grounds-maintenance-and-floral-displays-07d11f/",
+    "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+    "reference": "ocds-h6vhtk-07d11f",
+    "status": "live",
+    "date": "2026-12-24",
+    "deadline": "2027-01-15",
+    "value": "\u00a3315k",
+    "sector": "Other",
+    "location": "East of England",
+    "contracting_authority": "Maldon Town Council"
+  },
+  {
     "slug": "thanet-district-council-decarbonisation-retrofit-scheme-buil-07c632",
     "href": "/tenders/thanet-district-council-decarbonisation-retrofit-scheme-buil-07c632/",
     "title": "Thanet District Council Decarbonisation Retrofit Scheme Build",
@@ -7967,19 +7954,6 @@
     "sector": "Security Equipment",
     "location": "Inner London",
     "contracting_authority": "Victoria and Albert Museum"
-  },
-  {
-    "slug": "maldon-town-council-grounds-maintenance-and-floral-displays-07d11f",
-    "href": "/tenders/maldon-town-council-grounds-maintenance-and-floral-displays-07d11f/",
-    "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
-    "reference": "ocds-h6vhtk-07d11f",
-    "status": "live",
-    "date": "2026-12-22",
-    "deadline": "2027-01-15",
-    "value": "\u00a3315k",
-    "sector": "Other",
-    "location": "East of England",
-    "contracting_authority": "Maldon Town Council"
   },
   {
     "slug": "provision-of-a-debt-and-money-advice-service-07d914",
@@ -14755,6 +14729,19 @@
     "contracting_authority": "Maiden Erlegh Trust"
   },
   {
+    "slug": "tc032-adult-advocacy-service-07db33",
+    "href": "/tenders/tc032-adult-advocacy-service-07db33/",
+    "title": "TC032 - Adult Advocacy Service",
+    "reference": "ocds-h6vhtk-07db33",
+    "status": "live",
+    "date": "2026-12-24",
+    "deadline": "2027-01-25",
+    "value": "\u00a31.6m",
+    "sector": "Health & Social Care",
+    "location": "Greater Manchester",
+    "contracting_authority": "Bolton Metropolitan Borough Council"
+  },
+  {
     "slug": "pa23-uk4-tender-notice-for-amman-integrated-fm-07dac1",
     "href": "/tenders/pa23-uk4-tender-notice-for-amman-integrated-fm-07dac1/",
     "title": "PA23 UK4 - Tender notice for Amman Integrated FM",
@@ -16237,6 +16224,19 @@
     "contracting_authority": "B3 Living"
   },
   {
+    "slug": "p-1824-career-progression-programme-07dad1",
+    "href": "/tenders/p-1824-career-progression-programme-07dad1/",
+    "title": "P-1824 - Career Progression Programme",
+    "reference": "ocds-h6vhtk-07dad1",
+    "status": "live",
+    "date": "2026-12-24",
+    "deadline": "2027-01-29",
+    "value": "\u00a31.4m",
+    "sector": "Recruitment & Staffing",
+    "location": "Greater Manchester",
+    "contracting_authority": "Manchester City Council"
+  },
+  {
     "slug": "pow-itt-65202-ystradgynlais-cmht-and-tawe-ward-works-07db23",
     "href": "/tenders/pow-itt-65202-ystradgynlais-cmht-and-tawe-ward-works-07db23/",
     "title": "POW-ITT-65202 - Ystradgynlais CMHT and TAWE Ward - Works",
@@ -16261,6 +16261,32 @@
     "sector": "Software",
     "location": "Leicestershire and Northamptonshire",
     "contracting_authority": "University Hospitals of Leicester NHS Trust"
+  },
+  {
+    "slug": "young-futures-mansfield-07da65",
+    "href": "/tenders/young-futures-mansfield-07da65/",
+    "title": "Young Futures (Mansfield)",
+    "reference": "ocds-h6vhtk-07da65",
+    "status": "live",
+    "date": "2026-12-24",
+    "deadline": "2027-01-29",
+    "value": "\u00a344k",
+    "sector": "Health & Social Care",
+    "location": "Derbyshire and Nottinghamshire",
+    "contracting_authority": "The Police and Crime Commissioner for Nottinghamshire"
+  },
+  {
+    "slug": "young-futures-nottingham-7-another-way-07da66",
+    "href": "/tenders/young-futures-nottingham-7-another-way-07da66/",
+    "title": "Young Futures (Nottingham) 7 Another Way",
+    "reference": "ocds-h6vhtk-07da66",
+    "status": "live",
+    "date": "2026-12-24",
+    "deadline": "2027-01-29",
+    "value": "\u00a3242k",
+    "sector": "Health & Social Care",
+    "location": "Derbyshire and Nottinghamshire",
+    "contracting_authority": "The Police and Crime Commissioner for Nottinghamshire"
   },
   {
     "slug": "internal-audit-services-07da89",
@@ -16313,32 +16339,6 @@
     "sector": "Chemicals",
     "location": "West Midlands",
     "contracting_authority": "Coventry City Council"
-  },
-  {
-    "slug": "young-futures-nottingham-7-another-way-07da66",
-    "href": "/tenders/young-futures-nottingham-7-another-way-07da66/",
-    "title": "Young Futures (Nottingham) 7 Another Way",
-    "reference": "ocds-h6vhtk-07da66",
-    "status": "live",
-    "date": "2026-12-23",
-    "deadline": "2027-01-29",
-    "value": "\u00a3242k",
-    "sector": "Health & Social Care",
-    "location": "Derbyshire and Nottinghamshire",
-    "contracting_authority": "The Police and Crime Commissioner for Nottinghamshire"
-  },
-  {
-    "slug": "young-futures-mansfield-07da65",
-    "href": "/tenders/young-futures-mansfield-07da65/",
-    "title": "Young Futures (Mansfield)",
-    "reference": "ocds-h6vhtk-07da65",
-    "status": "live",
-    "date": "2026-12-23",
-    "deadline": "2027-01-29",
-    "value": "\u00a344k",
-    "sector": "Health & Social Care",
-    "location": "Derbyshire and Nottinghamshire",
-    "contracting_authority": "The Police and Crime Commissioner for Nottinghamshire"
   },
   {
     "slug": "bar-end-all-weather-pitch-replacement-2027-07da55",
