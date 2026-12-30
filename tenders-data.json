@@ -1,83 +1,5 @@
 [
   {
-    "slug": "void-works-contracts-north-south-07c445",
-    "href": "/tenders/void-works-contracts-north-south-07c445/",
-    "title": "Void Works Contracts North & South",
-    "reference": "ocds-h6vhtk-07c445",
-    "status": "live",
-    "date": "2026-12-10",
-    "deadline": "2026-12-29",
-    "value": "\u00a38.0m",
-    "sector": "Construction Works",
-    "location": "North East England",
-    "contracting_authority": "London Borough of Camden"
-  },
-  {
-    "slug": "project-smith-lambeth-07c85a",
-    "href": "/tenders/project-smith-lambeth-07c85a/",
-    "title": "Project Smith - Lambeth",
-    "reference": "ocds-h6vhtk-07c85a",
-    "status": "live",
-    "date": "2026-12-01",
-    "deadline": "2026-12-29",
-    "value": "\u00a3474k",
-    "sector": "Health & Social Care",
-    "location": "London",
-    "contracting_authority": "NHS South East London Integrated Care Board"
-  },
-  {
-    "slug": "less-lethal-weapons-llw-0-50m-systems-framework-for-policing-05d736",
-    "href": "/tenders/less-lethal-weapons-llw-0-50m-systems-framework-for-policing-05d736/",
-    "title": "Less Lethal Weapons (LLW) 0-50m Systems Framework for Policing",
-    "reference": "ocds-h6vhtk-05d736",
-    "status": "live",
-    "date": "2026-11-25",
-    "deadline": "2026-12-29",
-    "value": "\u00a3120.0m",
-    "sector": "Security Equipment",
-    "location": "UK",
-    "contracting_authority": "Home Office"
-  },
-  {
-    "slug": "post-office-branch-inchture-077e7b",
-    "href": "/tenders/post-office-branch-inchture-077e7b/",
-    "title": "Post Office Branch - Inchture",
-    "reference": "ocds-h6vhtk-077e7b",
-    "status": "live",
-    "date": "2026-10-01",
-    "deadline": "2026-12-29",
-    "value": "\u00a320k",
-    "sector": "Other",
-    "location": "Scotland",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "post-office-branch-dodworth-077e74",
-    "href": "/tenders/post-office-branch-dodworth-077e74/",
-    "title": "Post Office Branch - Dodworth",
-    "reference": "ocds-h6vhtk-077e74",
-    "status": "live",
-    "date": "2026-10-01",
-    "deadline": "2026-12-29",
-    "value": "\u00a38k",
-    "sector": "Other",
-    "location": "South Yorkshire",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "debt-collection-06f584",
-    "href": "/tenders/debt-collection-06f584/",
-    "title": "Debt Collection",
-    "reference": "ocds-h6vhtk-06f584",
-    "status": "live",
-    "date": "2026-09-09",
-    "deadline": "2026-12-29",
-    "value": "\u00a343.6m",
-    "sector": "Business Services",
-    "location": "North West England",
-    "contracting_authority": "United Utilities Water Limited"
-  },
-  {
     "slug": "post-office-branch-long-whatton-07da52",
     "href": "/tenders/post-office-branch-long-whatton-07da52/",
     "title": "Post Office Branch - Long Whatton",
@@ -169,19 +91,6 @@
     "contracting_authority": "Department for Business, Innovation, Science & Trade"
   },
   {
-    "slug": "satellite-enabled-heat-and-humidity-risk-management-for-nhs-07966a",
-    "href": "/tenders/satellite-enabled-heat-and-humidity-risk-management-for-nhs-07966a/",
-    "title": "Satellite-Enabled Heat and Humidity Risk Management for NHS Estates",
-    "reference": "ocds-h6vhtk-07966a",
-    "status": "live",
-    "date": "2026-12-03",
-    "deadline": "2026-12-30",
-    "value": "\u00a31.2m",
-    "sector": "Vehicles & Transport",
-    "location": "UK",
-    "contracting_authority": "Department for Science, Innovation & Technology"
-  },
-  {
     "slug": "cm3720-semd-drivers-077602",
     "href": "/tenders/cm3720-semd-drivers-077602/",
     "title": "CM3720 - SEMD Drivers",
@@ -247,19 +156,6 @@
     "contracting_authority": "Post Office Limited"
   },
   {
-    "slug": "debt-recovery-services-swl-06094a",
-    "href": "/tenders/debt-recovery-services-swl-06094a/",
-    "title": "Debt Recovery Services - SWL",
-    "reference": "ocds-h6vhtk-06094a",
-    "status": "live",
-    "date": "2026-11-30",
-    "deadline": "2026-12-30",
-    "value": "\u00a33.3m",
-    "sector": "Business Services",
-    "location": "London",
-    "contracting_authority": "St George's University Hospitals NHS Foundation Trust"
-  },
-  {
     "slug": "provision-of-insurance-and-related-services-to-education-aut-07c0ab",
     "href": "/tenders/provision-of-insurance-and-related-services-to-education-aut-07c0ab/",
     "title": "Provision of Insurance and Related Services to Education Authority, & GMIMS",
@@ -271,19 +167,6 @@
     "sector": "Financial Services",
     "location": "Northern Ireland",
     "contracting_authority": "the Education Authority"
-  },
-  {
-    "slug": "pro004917-services-framework-operational-technology-build-on-069ca9",
-    "href": "/tenders/pro004917-services-framework-operational-technology-build-on-069ca9/",
-    "title": "PRO004917-Services-Framework-Operational Technology Build Only",
-    "reference": "ocds-h6vhtk-069ca9",
-    "status": "live",
-    "date": "2026-10-27",
-    "deadline": "2026-12-30",
-    "value": "\u00a320.0m",
-    "sector": "Installation Services",
-    "location": "Cheshire",
-    "contracting_authority": "United Utilities Water Limited"
   },
   {
     "slug": "25013-flexible-learning-support-framework-round-2-06d7bd",
@@ -4654,6 +4537,58 @@
     "contracting_authority": "Langar cum Barnstone Parish Coucil"
   },
   {
+    "slug": "north-northamptonshire-council-digital-hybrid-mail-solution-06103c",
+    "href": "/tenders/north-northamptonshire-council-digital-hybrid-mail-solution-06103c/",
+    "title": "North Northamptonshire Council Digital Hybrid Mail Solution",
+    "reference": "ocds-h6vhtk-06103c",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-11",
+    "value": "\u00a33.3m",
+    "sector": "Other",
+    "location": "Leicestershire and Northamptonshire",
+    "contracting_authority": "North Northamptonshire Council"
+  },
+  {
+    "slug": "aylesford-school-cleaning-services-tender-07dbb8",
+    "href": "/tenders/aylesford-school-cleaning-services-tender-07dbb8/",
+    "title": "Aylesford School Cleaning Services Tender",
+    "reference": "ocds-h6vhtk-07dbb8",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-11",
+    "value": "\u00a31.7m",
+    "sector": "Environmental Services",
+    "location": "Herefordshire and Worcestershire",
+    "contracting_authority": "AYLESFORD SCHOOL WARWICK"
+  },
+  {
+    "slug": "garden-maintenance-tender-07dbad",
+    "href": "/tenders/garden-maintenance-tender-07dbad/",
+    "title": "Garden Maintenance Tender",
+    "reference": "ocds-h6vhtk-07dbad",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-11",
+    "value": "\u00a36k",
+    "sector": "Maintenance & Repair",
+    "location": "North East England",
+    "contracting_authority": "Tupton Parish Council"
+  },
+  {
+    "slug": "grounds-maintenance-07dba5",
+    "href": "/tenders/grounds-maintenance-07dba5/",
+    "title": "Grounds Maintenance",
+    "reference": "ocds-h6vhtk-07dba5",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-11",
+    "value": "\u00a348k",
+    "sector": "Maintenance & Repair",
+    "location": "North East England",
+    "contracting_authority": "Tupton Parish Council"
+  },
+  {
     "slug": "automation-renewable-energy-and-green-technology-training-sy-07c4a1",
     "href": "/tenders/automation-renewable-energy-and-green-technology-training-sy-07c4a1/",
     "title": "Automation, Renewable Energy and Green technology Training Systems",
@@ -4951,19 +4886,6 @@
     "sector": "Maintenance & Repair",
     "location": "London",
     "contracting_authority": "Poplar HARCA"
-  },
-  {
-    "slug": "north-northamptonshire-council-digital-hybrid-mail-solution-06103c",
-    "href": "/tenders/north-northamptonshire-council-digital-hybrid-mail-solution-06103c/",
-    "title": "North Northamptonshire Council Digital Hybrid Mail Solution",
-    "reference": "ocds-h6vhtk-06103c",
-    "status": "live",
-    "date": "2026-12-14",
-    "deadline": "2027-01-11",
-    "value": "\u00a33.3m",
-    "sector": "Other",
-    "location": "Leicestershire and Northamptonshire",
-    "contracting_authority": "North Northamptonshire Council"
   },
   {
     "slug": "witley-house-landscape-improvement-works-07d1a3",
@@ -6227,19 +6149,6 @@
     "contracting_authority": "Department for Education"
   },
   {
-    "slug": "47556-upgrading-remote-condition-monitoring-system-for-the-n-07cb53",
-    "href": "/tenders/47556-upgrading-remote-condition-monitoring-system-for-the-n-07cb53/",
-    "title": "47556 Upgrading Remote Condition Monitoring System for the National Lift Estate",
-    "reference": "ocds-h6vhtk-07cb53",
-    "status": "live",
-    "date": "2026-12-04",
-    "deadline": "2027-01-12",
-    "value": "\u00a36.3m",
-    "sector": "Construction Works",
-    "location": "UK",
-    "contracting_authority": "NETWORK RAIL INFRASTRUCTURE LIMITED"
-  },
-  {
     "slug": "home-groups-north-east-voids-and-decants-contractor-support-07cb51",
     "href": "/tenders/home-groups-north-east-voids-and-decants-contractor-support-07cb51/",
     "title": "Home Group's North East Voids and Decants Contractor Support Framework",
@@ -7202,6 +7111,19 @@
     "contracting_authority": "Post Office Limited"
   },
   {
+    "slug": "supply-of-ohl-stay-wire-0790c9",
+    "href": "/tenders/supply-of-ohl-stay-wire-0790c9/",
+    "title": "Supply of OHL Stay Wire",
+    "reference": "ocds-h6vhtk-0790c9",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-14",
+    "value": "\u00a31.4m",
+    "sector": "Construction Materials",
+    "location": "Gloucestershire and Bristol",
+    "contracting_authority": "NATIONAL GRID ELECTRICITY DISTRIBUTION PLC"
+  },
+  {
     "slug": "morden-parade-restoration-07db34",
     "href": "/tenders/morden-parade-restoration-07db34/",
     "title": "Morden Parade Restoration",
@@ -7774,6 +7696,19 @@
     "contracting_authority": "Rutherglen & Cambuslang Housing Association  C/o Howden UK Insurance Brokers Ltd"
   },
   {
+    "slug": "maldon-town-council-grounds-maintenance-and-floral-displays-07d11f",
+    "href": "/tenders/maldon-town-council-grounds-maintenance-and-floral-displays-07d11f/",
+    "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+    "reference": "ocds-h6vhtk-07d11f",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-15",
+    "value": "\u00a3315k",
+    "sector": "Other",
+    "location": "East of England",
+    "contracting_authority": "Maldon Town Council"
+  },
+  {
     "slug": "provision-of-an-independent-mediation-service-07d721",
     "href": "/tenders/provision-of-an-independent-mediation-service-07d721/",
     "title": "Provision of an Independent Mediation Service",
@@ -7785,19 +7720,6 @@
     "sector": "Health & Social Care",
     "location": "Tyne and Wear",
     "contracting_authority": "Northumberland County Council"
-  },
-  {
-    "slug": "maldon-town-council-grounds-maintenance-and-floral-displays-07d11f",
-    "href": "/tenders/maldon-town-council-grounds-maintenance-and-floral-displays-07d11f/",
-    "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
-    "reference": "ocds-h6vhtk-07d11f",
-    "status": "live",
-    "date": "2026-12-24",
-    "deadline": "2027-01-15",
-    "value": "\u00a3315k",
-    "sector": "Other",
-    "location": "East of England",
-    "contracting_authority": "Maldon Town Council"
   },
   {
     "slug": "thanet-district-council-decarbonisation-retrofit-scheme-buil-07c632",
@@ -11700,6 +11622,19 @@
     "contracting_authority": "Drayton Bassett Parish Council"
   },
   {
+    "slug": "47556-upgrading-remote-condition-monitoring-system-for-the-n-07cb53",
+    "href": "/tenders/47556-upgrading-remote-condition-monitoring-system-for-the-n-07cb53/",
+    "title": "47556 Upgrading Remote Condition Monitoring System for the National Lift Estate",
+    "reference": "ocds-h6vhtk-07cb53",
+    "status": "live",
+    "date": "2026-12-29",
+    "deadline": "2027-01-19",
+    "value": "\u00a36.3m",
+    "sector": "Construction Works",
+    "location": "UK",
+    "contracting_authority": "NETWORK RAIL INFRASTRUCTURE LIMITED"
+  },
+  {
     "slug": "e-ffective-governance-project-bdris-citizen-portal-design-an-07d857",
     "href": "/tenders/e-ffective-governance-project-bdris-citizen-portal-design-an-07d857/",
     "title": "E-ffective Governance Project: BDRIS Citizen Portal Design and Development",
@@ -12673,6 +12608,19 @@
     "sector": "Vehicles & Transport",
     "location": "UK",
     "contracting_authority": "Transpennine Trains Limited"
+  },
+  {
+    "slug": "rfq202654-nmandd-peaceplus-food-hygiene-and-allergen-awarene-07dbb1",
+    "href": "/tenders/rfq202654-nmandd-peaceplus-food-hygiene-and-allergen-awarene-07dbb1/",
+    "title": "RFQ2026/54 - NMANDD PEACEPLUS - Food Hygiene and Allergen Awareness Training",
+    "reference": "ocds-h6vhtk-07dbb1",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-21",
+    "value": "\u00a326k",
+    "sector": "Education & Training",
+    "location": "UK",
+    "contracting_authority": "Newry, Mourne and Down District Council (NMD) "
   },
   {
     "slug": "newcastle-under-lyme-bus-station-refurbishment-07c4cf",
@@ -16105,6 +16053,19 @@
     "sector": "Software",
     "location": "UK",
     "contracting_authority": "B3 Living"
+  },
+  {
+    "slug": "ukri-6270-mechanical-services-078e01",
+    "href": "/tenders/ukri-6270-mechanical-services-078e01/",
+    "title": "UKRI-6270 Mechanical Services",
+    "reference": "ocds-h6vhtk-078e01",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-29",
+    "value": "\u00a37.0m",
+    "sector": "Maintenance & Repair",
+    "location": "Gloucestershire and Bristol",
+    "contracting_authority": "UK Research & Innovation (UKRI)"
   },
   {
     "slug": "clinical-waste-07db6f",
@@ -20213,6 +20174,19 @@
     "sector": "Construction Works",
     "location": "East Anglia",
     "contracting_authority": "Homes England"
+  },
+  {
+    "slug": "care-support-services-for-adults-with-learning-disabilities-07b878",
+    "href": "/tenders/care-support-services-for-adults-with-learning-disabilities-07b878/",
+    "title": "Care & Support Services for Adults with Learning Disabilities & Autism at Three Supported Living Sites (Harrowdene Road)",
+    "reference": "ocds-h6vhtk-07b878",
+    "status": "live",
+    "date": "2026-12-29",
+    "deadline": "2027-02-24",
+    "value": "\u00a38.4m",
+    "sector": "Health & Social Care",
+    "location": "London",
+    "contracting_authority": "London Borough of Brent"
   },
   {
     "slug": "babik-court-07d399",
@@ -37282,109 +37256,5 @@
     "sector": "Services",
     "location": "North West England",
     "contracting_authority": "NHS England North West / Greater Manchester"
-  },
-  {
-    "slug": "housing-stock-condition-survey-05f92d",
-    "href": "/tenders/housing-stock-condition-survey-05f92d/",
-    "title": "Housing Stock Condition Survey",
-    "reference": "ocds-h6vhtk-05f92d",
-    "status": "live",
-    "date": "2026-07-03",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Scotland",
-    "contracting_authority": "Dundee City Council"
-  },
-  {
-    "slug": "dorset-integrated-urgent-care-service-diucs-067a2b",
-    "href": "/tenders/dorset-integrated-urgent-care-service-diucs-067a2b/",
-    "title": "Dorset Integrated Urgent Care Service (DIUCS)",
-    "reference": "ocds-h6vhtk-067a2b",
-    "status": "live",
-    "date": "2026-07-03",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Dorset and Somerset",
-    "contracting_authority": "NHS Dorset Integrated Care Board"
-  },
-  {
-    "slug": "independent-sector-bed-use-for-cheshire-and-merseyside-adult-06b92a",
-    "href": "/tenders/independent-sector-bed-use-for-cheshire-and-merseyside-adult-06b92a/",
-    "title": "Independent Sector Bed Use for Cheshire and Merseyside adult secure patients",
-    "reference": "ocds-h6vhtk-06b92a",
-    "status": "live",
-    "date": "2026-07-03",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Merseyside",
-    "contracting_authority": "MERSEY CARE NHS FOUNDATION TRUST"
-  },
-  {
-    "slug": "independent-sector-bed-use-for-cheshire-and-merseyside-adult-06b934",
-    "href": "/tenders/independent-sector-bed-use-for-cheshire-and-merseyside-adult-06b934/",
-    "title": "Independent Sector Bed Use for Cheshire and Merseyside adult secure patients",
-    "reference": "ocds-h6vhtk-06b934",
-    "status": "live",
-    "date": "2026-07-03",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Merseyside",
-    "contracting_authority": "MERSEY CARE NHS FOUNDATION TRUST"
-  },
-  {
-    "slug": "activity-based-bed-use-for-cheshire-and-merseyside-adult-sec-06b93b",
-    "href": "/tenders/activity-based-bed-use-for-cheshire-and-merseyside-adult-sec-06b93b/",
-    "title": "Activity-based Bed Use for Cheshire and Merseyside adult secure patients",
-    "reference": "ocds-h6vhtk-06b93b",
-    "status": "live",
-    "date": "2026-07-03",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Merseyside",
-    "contracting_authority": "MERSEY CARE NHS FOUNDATION TRUST"
-  },
-  {
-    "slug": "activity-based-bed-use-for-cheshire-and-merseyside-adult-sec-06b941",
-    "href": "/tenders/activity-based-bed-use-for-cheshire-and-merseyside-adult-sec-06b941/",
-    "title": "Activity-based Bed Use for Cheshire and Merseyside adult secure patients",
-    "reference": "ocds-h6vhtk-06b941",
-    "status": "live",
-    "date": "2026-07-03",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Merseyside",
-    "contracting_authority": "MERSEY CARE NHS FOUNDATION TRUST"
-  },
-  {
-    "slug": "adoption-fostering-medical-advice-service-06b704",
-    "href": "/tenders/adoption-fostering-medical-advice-service-06b704/",
-    "title": "Adoption & Fostering Medical Advice Service",
-    "reference": "ocds-h6vhtk-06b704",
-    "status": "live",
-    "date": "2026-07-03",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "Berkshire and Oxfordshire",
-    "contracting_authority": "Milton Keynes City Council"
-  },
-  {
-    "slug": "barnsley-council-holiday-activities-and-food-programme-haf-032f8f",
-    "href": "/tenders/barnsley-council-holiday-activities-and-food-programme-haf-032f8f/",
-    "title": "Barnsley Council Holiday Activities and Food Programme (HAF)",
-    "reference": "ocds-h6vhtk-032f8f",
-    "status": "live",
-    "date": "2026-07-02",
-    "deadline": "",
-    "value": "",
-    "sector": "Services",
-    "location": "South Yorkshire",
-    "contracting_authority": "Barnsley Metropolitan Borough Council"
   }
 ]
