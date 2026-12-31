@@ -1,200 +1,5 @@
 [
   {
-    "slug": "post-office-branch-long-whatton-07da52",
-    "href": "/tenders/post-office-branch-long-whatton-07da52/",
-    "title": "Post Office Branch - Long Whatton",
-    "reference": "ocds-h6vhtk-07da52",
-    "status": "live",
-    "date": "2026-12-23",
-    "deadline": "2026-12-30",
-    "value": "\u00a38k",
-    "sector": "Other",
-    "location": "Leicestershire and Northamptonshire",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "post-office-branch-brucehill-road-07d3f6",
-    "href": "/tenders/post-office-branch-brucehill-road-07d3f6/",
-    "title": "Post Office Branch - Brucehill Road",
-    "reference": "ocds-h6vhtk-07d3f6",
-    "status": "live",
-    "date": "2026-12-16",
-    "deadline": "2026-12-30",
-    "value": "\u00a38k",
-    "sector": "Other",
-    "location": "Scotland",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "post-office-branch-levernside-road-07d3e7",
-    "href": "/tenders/post-office-branch-levernside-road-07d3e7/",
-    "title": "Post Office Branch - Levernside Road",
-    "reference": "ocds-h6vhtk-07d3e7",
-    "status": "live",
-    "date": "2026-12-16",
-    "deadline": "2026-12-30",
-    "value": "\u00a38k",
-    "sector": "Other",
-    "location": "Scotland",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "post-office-branch-newcastle-emlyn-07cc52",
-    "href": "/tenders/post-office-branch-newcastle-emlyn-07cc52/",
-    "title": "Post Office Branch - Newcastle Emlyn",
-    "reference": "ocds-h6vhtk-07cc52",
-    "status": "live",
-    "date": "2026-12-07",
-    "deadline": "2026-12-30",
-    "value": "\u00a328k",
-    "sector": "Other",
-    "location": "West Wales",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "post-office-branch-rheidol-avenue-07cc45",
-    "href": "/tenders/post-office-branch-rheidol-avenue-07cc45/",
-    "title": "Post Office Branch - Rheidol Avenue",
-    "reference": "ocds-h6vhtk-07cc45",
-    "status": "live",
-    "date": "2026-12-07",
-    "deadline": "2026-12-30",
-    "value": "\u00a314k",
-    "sector": "Other",
-    "location": "West Wales",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "provision-of-insurance-and-related-services-to-horton-housin-07cb5a",
-    "href": "/tenders/provision-of-insurance-and-related-services-to-horton-housin-07cb5a/",
-    "title": "Provision of Insurance and Related Services to Horton Housing Association",
-    "reference": "ocds-h6vhtk-07cb5a",
-    "status": "live",
-    "date": "2026-12-04",
-    "deadline": "2026-12-30",
-    "value": "\u00a3968k",
-    "sector": "Financial Services",
-    "location": "UK",
-    "contracting_authority": "Horton Housing Association"
-  },
-  {
-    "slug": "business-support-service-06c09b",
-    "href": "/tenders/business-support-service-06c09b/",
-    "title": "Business Support Service",
-    "reference": "ocds-h6vhtk-06c09b",
-    "status": "live",
-    "date": "2026-12-04",
-    "deadline": "2026-12-30",
-    "value": "\u00a310.3m",
-    "sector": "Business Services",
-    "location": "Inner London",
-    "contracting_authority": "Department for Business, Innovation, Science & Trade"
-  },
-  {
-    "slug": "cm3720-semd-drivers-077602",
-    "href": "/tenders/cm3720-semd-drivers-077602/",
-    "title": "CM3720 - SEMD Drivers",
-    "reference": "ocds-h6vhtk-077602",
-    "status": "live",
-    "date": "2026-12-01",
-    "deadline": "2026-12-30",
-    "value": "\u00a3600k",
-    "sector": "Recruitment & Staffing",
-    "location": "North East England",
-    "contracting_authority": "YORKSHIRE WATER SERVICES LIMITED"
-  },
-  {
-    "slug": "post-office-branch-llandybie-07c789",
-    "href": "/tenders/post-office-branch-llandybie-07c789/",
-    "title": "Post Office Branch - Llandybie",
-    "reference": "ocds-h6vhtk-07c789",
-    "status": "live",
-    "date": "2026-12-01",
-    "deadline": "2026-12-30",
-    "value": "\u00a312k",
-    "sector": "Other",
-    "location": "Wales",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "post-office-branch-pwllheli-07c777",
-    "href": "/tenders/post-office-branch-pwllheli-07c777/",
-    "title": "Post Office Branch - Pwllheli",
-    "reference": "ocds-h6vhtk-07c777",
-    "status": "live",
-    "date": "2026-12-01",
-    "deadline": "2026-12-30",
-    "value": "\u00a364k",
-    "sector": "Other",
-    "location": "West Wales",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "post-office-branch-royal-hillsborough-07c73d",
-    "href": "/tenders/post-office-branch-royal-hillsborough-07c73d/",
-    "title": "Post Office Branch - Royal Hillsborough",
-    "reference": "ocds-h6vhtk-07c73d",
-    "status": "live",
-    "date": "2026-12-01",
-    "deadline": "2026-12-30",
-    "value": "\u00a330k",
-    "sector": "Other",
-    "location": "Northern Ireland",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "post-office-branch-walsden-07c6ca",
-    "href": "/tenders/post-office-branch-walsden-07c6ca/",
-    "title": "Post Office Branch - Walsden",
-    "reference": "ocds-h6vhtk-07c6ca",
-    "status": "live",
-    "date": "2026-11-30",
-    "deadline": "2026-12-30",
-    "value": "\u00a38k",
-    "sector": "Other",
-    "location": "Greater Manchester",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "provision-of-insurance-and-related-services-to-education-aut-07c0ab",
-    "href": "/tenders/provision-of-insurance-and-related-services-to-education-aut-07c0ab/",
-    "title": "Provision of Insurance and Related Services to Education Authority, & GMIMS",
-    "reference": "ocds-h6vhtk-07c0ab",
-    "status": "live",
-    "date": "2026-11-20",
-    "deadline": "2026-12-30",
-    "value": "\u00a3145k",
-    "sector": "Financial Services",
-    "location": "Northern Ireland",
-    "contracting_authority": "the Education Authority"
-  },
-  {
-    "slug": "25013-flexible-learning-support-framework-round-2-06d7bd",
-    "href": "/tenders/25013-flexible-learning-support-framework-round-2-06d7bd/",
-    "title": "25013 Flexible Learning Support Framework - Round 2",
-    "reference": "ocds-h6vhtk-06d7bd",
-    "status": "live",
-    "date": "2026-07-30",
-    "deadline": "2026-12-30",
-    "value": "",
-    "sector": "Education & Training",
-    "location": "West Midlands",
-    "contracting_authority": "Dudley Metropolitan Borough Council"
-  },
-  {
-    "slug": "post-office-branch-billingham-06c14f",
-    "href": "/tenders/post-office-branch-billingham-06c14f/",
-    "title": "Post Office Branch - Billingham",
-    "reference": "ocds-h6vhtk-06c14f",
-    "status": "live",
-    "date": "2026-07-01",
-    "deadline": "2026-12-30",
-    "value": "\u00a314k",
-    "sector": "Other",
-    "location": "North East England",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
     "slug": "post-office-branch-hollyhedge-road-07d55e",
     "href": "/tenders/post-office-branch-hollyhedge-road-07d55e/",
     "title": "Post Office Branch - Hollyhedge Road",
@@ -206,45 +11,6 @@
     "sector": "Other",
     "location": "Greater Manchester",
     "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "catering-tender-for-four-primary-schools-in-wolverhampton-07cc7d",
-    "href": "/tenders/catering-tender-for-four-primary-schools-in-wolverhampton-07cc7d/",
-    "title": "Catering tender for four primary schools in Wolverhampton",
-    "reference": "ocds-h6vhtk-07cc7d",
-    "status": "live",
-    "date": "2026-12-07",
-    "deadline": "2026-12-31",
-    "value": "\u00a32.9m",
-    "sector": "Hospitality",
-    "location": "West Midlands",
-    "contracting_authority": "Loxdale Primary School"
-  },
-  {
-    "slug": "disposal-of-glass-waste-for-mansfield-district-council-07c728",
-    "href": "/tenders/disposal-of-glass-waste-for-mansfield-district-council-07c728/",
-    "title": "Disposal of Glass Waste for Mansfield District Council",
-    "reference": "ocds-h6vhtk-07c728",
-    "status": "live",
-    "date": "2026-11-30",
-    "deadline": "2026-12-31",
-    "value": "\u00a3600k",
-    "sector": "Environmental Services",
-    "location": "Derbyshire and Nottinghamshire",
-    "contracting_authority": "Mansfield District Council"
-  },
-  {
-    "slug": "supply-of-cleaning-materials-07c6dc",
-    "href": "/tenders/supply-of-cleaning-materials-07c6dc/",
-    "title": "Supply of Cleaning Materials",
-    "reference": "ocds-h6vhtk-07c6dc",
-    "status": "live",
-    "date": "2026-11-30",
-    "deadline": "2026-12-31",
-    "value": "\u00a3140k",
-    "sector": "Furniture",
-    "location": "Derbyshire and Nottinghamshire",
-    "contracting_authority": "Mansfield District Council"
   },
   {
     "slug": "mrc-lmb-automated-ultramicrotome-07c49d",
@@ -260,32 +26,6 @@
     "contracting_authority": "UK Research & Innovation (UKRI)"
   },
   {
-    "slug": "travel-management-company-services-egypt-2027-07c41e",
-    "href": "/tenders/travel-management-company-services-egypt-2027-07c41e/",
-    "title": "Travel Management Company Services \u2013 Egypt 2027",
-    "reference": "ocds-h6vhtk-07c41e",
-    "status": "live",
-    "date": "2026-11-26",
-    "deadline": "2026-12-31",
-    "value": "\u00a3400k",
-    "sector": "Transport Services",
-    "location": "Inner London",
-    "contracting_authority": "British Council"
-  },
-  {
-    "slug": "falls-and-frailty-awareness-sessions-07c346",
-    "href": "/tenders/falls-and-frailty-awareness-sessions-07c346/",
-    "title": "Falls and Frailty Awareness Sessions",
-    "reference": "ocds-h6vhtk-07c346",
-    "status": "live",
-    "date": "2026-11-25",
-    "deadline": "2026-12-31",
-    "value": "\u00a350k",
-    "sector": "Education & Training",
-    "location": "West Midlands",
-    "contracting_authority": "Birmingham City Council"
-  },
-  {
     "slug": "lift-maintenance-at-science-museum-group-07c29d",
     "href": "/tenders/lift-maintenance-at-science-museum-group-07c29d/",
     "title": "Lift Maintenance at Science Museum Group",
@@ -297,32 +37,6 @@
     "sector": "Maintenance & Repair",
     "location": "London",
     "contracting_authority": "Science Museum Group"
-  },
-  {
-    "slug": "provision-of-lincolnshire-primary-care-dental-services-and-o-07c147",
-    "href": "/tenders/provision-of-lincolnshire-primary-care-dental-services-and-o-07c147/",
-    "title": "Provision of Lincolnshire Primary Care Dental Services and Orthodontics Service",
-    "reference": "ocds-h6vhtk-07c147",
-    "status": "live",
-    "date": "2026-11-23",
-    "deadline": "2026-12-31",
-    "value": "\u00a349.0m",
-    "sector": "Health & Social Care",
-    "location": "Lincolnshire",
-    "contracting_authority": "NHS Lincolnshire Integrated Care Board"
-  },
-  {
-    "slug": "outpatient-pharmacy-services-07b8fd",
-    "href": "/tenders/outpatient-pharmacy-services-07b8fd/",
-    "title": "Outpatient Pharmacy Services",
-    "reference": "ocds-h6vhtk-07b8fd",
-    "status": "live",
-    "date": "2026-11-10",
-    "deadline": "2026-12-31",
-    "value": "\u00a330.7m",
-    "sector": "Services",
-    "location": "Hampshire and Isle of Wight",
-    "contracting_authority": "Portsmouth Hospitals University NHS Trust"
   },
   {
     "slug": "ground-maintenance-07962c",
@@ -338,19 +52,6 @@
     "contracting_authority": "Stoke Golding Parish Council"
   },
   {
-    "slug": "hh108-27-hb-adult-social-care-commissioning-flexible-framewo-04cca5",
-    "href": "/tenders/hh108-27-hb-adult-social-care-commissioning-flexible-framewo-04cca5/",
-    "title": "HH108-27-HB Adult Social Care Commissioning Flexible Framework",
-    "reference": "ocds-h6vhtk-04cca5",
-    "status": "live",
-    "date": "2026-10-02",
-    "deadline": "2026-12-31",
-    "value": "\u00a32.4bn",
-    "sector": "Health & Social Care",
-    "location": "Highlands and Islands",
-    "contracting_authority": "NHS Highland"
-  },
-  {
     "slug": "ofsted-registered-supported-accommodation-for-16-17-year-old-06c114",
     "href": "/tenders/ofsted-registered-supported-accommodation-for-16-17-year-old-06c114/",
     "title": "Ofsted Registered Supported Accommodation for 16-17 year olds - Re-opening of Lot 3 Pseudo-Framework of Supported Accommodation Providers",
@@ -362,19 +63,6 @@
     "sector": "Health & Social Care",
     "location": "Tees Valley and Durham",
     "contracting_authority": "Redcar and Cleveland Borough Council"
-  },
-  {
-    "slug": "light-touch-dynamic-purchasing-system-for-the-provision-of-h-038321",
-    "href": "/tenders/light-touch-dynamic-purchasing-system-for-the-provision-of-h-038321/",
-    "title": "Light Touch Dynamic Purchasing System for the Provision of Homecare Services to Rutland County Council",
-    "reference": "ocds-h6vhtk-038321",
-    "status": "live",
-    "date": "2022-11-10",
-    "deadline": "2026-12-31",
-    "value": "\u00a36.9m",
-    "sector": "Services",
-    "location": "Leicestershire and Northamptonshire",
-    "contracting_authority": "Rutland County Council"
   },
   {
     "slug": "learning-and-development-suppliers-flexible-framework-framew-07c7af",
@@ -12948,6 +12636,19 @@
     "contracting_authority": "ENERGY SYSTEMS CATAPULT LIMITED"
   },
   {
+    "slug": "lowndes-park-early-years-play-area-07c951",
+    "href": "/tenders/lowndes-park-early-years-play-area-07c951/",
+    "title": "Lowndes Park Early Years Play Area",
+    "reference": "ocds-h6vhtk-07c951",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-01-22",
+    "value": "\u00a3180k",
+    "sector": "Other",
+    "location": "South East England",
+    "contracting_authority": "Chesham Town Council"
+  },
+  {
     "slug": "orchard-learning-alliance-mechanical-electrical-services-07db10",
     "href": "/tenders/orchard-learning-alliance-mechanical-electrical-services-07db10/",
     "title": "Orchard Learning Alliance Mechanical & Electrical Services",
@@ -13479,19 +13180,6 @@
     "sector": "Electronics",
     "location": "Northern Ireland",
     "contracting_authority": "Agri-Food and Biosciences Institute (AFBI)"
-  },
-  {
-    "slug": "lowndes-park-early-years-play-area-07c951",
-    "href": "/tenders/lowndes-park-early-years-play-area-07c951/",
-    "title": "Lowndes Park Early Years Play Area",
-    "reference": "ocds-h6vhtk-07c951",
-    "status": "live",
-    "date": "2026-12-18",
-    "deadline": "2027-01-22",
-    "value": "\u00a3180k",
-    "sector": "Other",
-    "location": "South East England",
-    "contracting_authority": "Chesham Town Council"
   },
   {
     "slug": "contract-for-the-provision-of-servicing-maintenance-of-air-c-07d25b",
@@ -15288,6 +14976,19 @@
     "contracting_authority": "Telford and Wrekin Council"
   },
   {
+    "slug": "generic-identity-verification-service-gidv-0543a1",
+    "href": "/tenders/generic-identity-verification-service-gidv-0543a1/",
+    "title": "Generic Identity Verification Service (GIDV)",
+    "reference": "ocds-h6vhtk-0543a1",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-26",
+    "value": "\u00a3175.0m",
+    "sector": "IT Consultancy",
+    "location": "UK",
+    "contracting_authority": "Home Office"
+  },
+  {
     "slug": "hsdu-generator-07d593",
     "href": "/tenders/hsdu-generator-07d593/",
     "title": "HSDU Generator",
@@ -16053,6 +15754,32 @@
     "sector": "Software",
     "location": "UK",
     "contracting_authority": "B3 Living"
+  },
+  {
+    "slug": "lower-lemon-street-public-conveniences-external-refurbishmen-07d2a6",
+    "href": "/tenders/lower-lemon-street-public-conveniences-external-refurbishmen-07d2a6/",
+    "title": "Lower Lemon Street Public Conveniences - External Refurbishment Works",
+    "reference": "ocds-h6vhtk-07d2a6",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-01-29",
+    "value": "\u00a355k",
+    "sector": "Construction Works",
+    "location": "North East England",
+    "contracting_authority": "Truro City Council"
+  },
+  {
+    "slug": "supply-of-good-manufacturing-practice-grade-media-for-produc-07dbd4",
+    "href": "/tenders/supply-of-good-manufacturing-practice-grade-media-for-produc-07dbd4/",
+    "title": "Supply of Good Manufacturing Practice Grade Media for Production",
+    "reference": "ocds-h6vhtk-07dbd4",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-01-29",
+    "value": "\u00a3100k",
+    "sector": "Medical Supplies",
+    "location": "Gloucestershire and Bristol",
+    "contracting_authority": "NHS Blood and Transplant"
   },
   {
     "slug": "ukri-6270-mechanical-services-078e01",
@@ -16950,19 +16677,6 @@
     "sector": "Construction Works",
     "location": "UK",
     "contracting_authority": "Corserv Solutions Ltd"
-  },
-  {
-    "slug": "lower-lemon-street-public-conveniences-external-refurbishmen-07d2a6",
-    "href": "/tenders/lower-lemon-street-public-conveniences-external-refurbishmen-07d2a6/",
-    "title": "Lower Lemon Street Public Conveniences - External Refurbishment Works",
-    "reference": "ocds-h6vhtk-07d2a6",
-    "status": "live",
-    "date": "2026-12-17",
-    "deadline": "2027-01-29",
-    "value": "\u00a355k",
-    "sector": "Construction Works",
-    "location": "North East England",
-    "contracting_authority": "Truro City Council"
   },
   {
     "slug": "procurement-of-spares-b-exam-kits-and-filters-brake-pads-lub-07d4b9",
@@ -18343,6 +18057,19 @@
     "contracting_authority": "London Borough of Newham"
   },
   {
+    "slug": "professional-services-framework-07dbe3",
+    "href": "/tenders/professional-services-framework-07dbe3/",
+    "title": "Professional Services Framework",
+    "reference": "ocds-h6vhtk-07dbe3",
+    "status": "live",
+    "date": "2026-12-30",
+    "deadline": "2027-02-02",
+    "value": "\u00a3169.0m",
+    "sector": "Financial Services",
+    "location": "UK",
+    "contracting_authority": "Orbit Group Limited"
+  },
+  {
     "slug": "radiological-habits-study-2027-2031-07da3e",
     "href": "/tenders/radiological-habits-study-2027-2031-07da3e/",
     "title": "Radiological Habits Study (2027 -2031)",
@@ -18497,6 +18224,19 @@
     "sector": "Health & Social Care",
     "location": "Inner London",
     "contracting_authority": "London Borough of Newham"
+  },
+  {
+    "slug": "project-provision-of-funeral-director-services-07dbf6",
+    "href": "/tenders/project-provision-of-funeral-director-services-07dbf6/",
+    "title": "Project - Provision of Funeral Director Services",
+    "reference": "ocds-h6vhtk-07dbf6",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-02-03",
+    "value": "\u00a3600k",
+    "sector": "Other Services",
+    "location": "West Yorkshire",
+    "contracting_authority": "Leeds Teaching Hospitals NHS Trust"
   },
   {
     "slug": "independent-review-mechanism-irm-market-engagement-event-07dac9",
@@ -18666,6 +18406,32 @@
     "sector": "Education & Training",
     "location": "Dorset and Somerset",
     "contracting_authority": "Somerset Council"
+  },
+  {
+    "slug": "cbc-2219-t-sm-symmetry-park-biggleswade-shuttle-bus-07dbf2",
+    "href": "/tenders/cbc-2219-t-sm-symmetry-park-biggleswade-shuttle-bus-07dbf2/",
+    "title": "CBC-2219-T-SM Symmetry Park Biggleswade Shuttle Bus",
+    "reference": "ocds-h6vhtk-07dbf2",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-02-05",
+    "value": "\u00a3224k",
+    "sector": "Transport Services",
+    "location": "Bedfordshire and Hertfordshire",
+    "contracting_authority": "Central Bedfordshire Council"
+  },
+  {
+    "slug": "provision-of-a-written-translation-service-from-english-en-t-07dbe8",
+    "href": "/tenders/provision-of-a-written-translation-service-from-english-en-t-07dbe8/",
+    "title": "PROVISION OF A WRITTEN TRANSLATION SERVICE FROM ENGLISH (EN) TO WELSH (CY) FOR CWM TAF MORGANNWG UNIVERSITY HEALTH BOARD",
+    "reference": "ocds-h6vhtk-07dbe8",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-02-05",
+    "value": "\u00a360k",
+    "sector": "Business Services",
+    "location": "West Wales",
+    "contracting_authority": "Cwm Taf Morgannwg University Health Board"
   },
   {
     "slug": "infusion-pumps-syringe-pumps-ambulatory-pumps-administration-07da50",
@@ -19760,6 +19526,19 @@
     "contracting_authority": "West Sussex County Council"
   },
   {
+    "slug": "operational-due-diligence-consultancy-services-07dbfe",
+    "href": "/tenders/operational-due-diligence-consultancy-services-07dbfe/",
+    "title": "Operational Due Diligence Consultancy Services",
+    "reference": "ocds-h6vhtk-07dbfe",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-02-15",
+    "value": "\u00a3500k",
+    "sector": "Business Services",
+    "location": "London",
+    "contracting_authority": "Nest Corporation"
+  },
+  {
     "slug": "demolition-emergency-make-safe-operations-site-clearance-and-07da07",
     "href": "/tenders/demolition-emergency-make-safe-operations-site-clearance-and-07da07/",
     "title": "Demolition, Emergency Make-Safe Operations, Site Clearance, and Land Remediation Works",
@@ -19953,6 +19732,19 @@
     "sector": "Health & Social Care",
     "location": "Outer London",
     "contracting_authority": "The Royal Borough of Kingston upon Thames"
+  },
+  {
+    "slug": "pavilions-refurbishment-jubilee-playing-fields-07dbf8",
+    "href": "/tenders/pavilions-refurbishment-jubilee-playing-fields-07dbf8/",
+    "title": "Pavilions Refurbishment - Jubilee Playing Fields",
+    "reference": "ocds-h6vhtk-07dbf8",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-02-16",
+    "value": "\u00a3900k",
+    "sector": "Construction Works",
+    "location": "North East England",
+    "contracting_authority": "Alton Town Council"
   },
   {
     "slug": "supply-of-devices-consumables-maintenance-repair-for-point-o-051253",
@@ -20233,7 +20025,7 @@
     "title": "ECS6 Framework",
     "reference": "ocds-h6vhtk-078e53",
     "status": "live",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "deadline": "2027-02-26",
     "value": "\u00a3100.0m",
     "sector": "Environmental Services",
@@ -21305,6 +21097,19 @@
     "sector": "Construction Materials",
     "location": "UK",
     "contracting_authority": "London and Quadrant Housing Trust "
+  },
+  {
+    "slug": "external-audit-services-07dc00",
+    "href": "/tenders/external-audit-services-07dc00/",
+    "title": "External Audit Services",
+    "reference": "ocds-h6vhtk-07dc00",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-05-21",
+    "value": "\u00a375k",
+    "sector": "Business Services",
+    "location": "UK",
+    "contracting_authority": "Nacro"
   },
   {
     "slug": "approved-list-for-supported-accommodation-for-children-and-y-03ce55",
@@ -25519,12 +25324,12 @@
     "contracting_authority": "London Borough of Sutton"
   },
   {
-    "slug": "provision-of-insourced-and-outsourced-clinicalservices-frame-0597a6",
-    "href": "/tenders/provision-of-insourced-and-outsourced-clinicalservices-frame-0597a6/",
-    "title": "Provision of Insourced and Outsourced ClinicalServices Framework (Framework Reopening)",
+    "slug": "provision-of-insourced-and-outsourced-clinical-services-fram-0597a6",
+    "href": "/tenders/provision-of-insourced-and-outsourced-clinical-services-fram-0597a6/",
+    "title": "Provision of Insourced and Outsourced Clinical Services Framework (Framework Reopening)",
     "reference": "ocds-h6vhtk-0597a6",
     "status": "live",
-    "date": "2026-12-01",
+    "date": "2026-12-31",
     "deadline": "2029-05-31",
     "value": "\u00a3100.0m",
     "sector": "Services",
