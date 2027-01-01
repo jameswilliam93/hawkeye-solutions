@@ -1,109 +1,5 @@
 [
   {
-    "slug": "post-office-branch-hollyhedge-road-07d55e",
-    "href": "/tenders/post-office-branch-hollyhedge-road-07d55e/",
-    "title": "Post Office Branch - Hollyhedge Road",
-    "reference": "ocds-h6vhtk-07d55e",
-    "status": "live",
-    "date": "2026-12-17",
-    "deadline": "2026-12-31",
-    "value": "\u00a362k",
-    "sector": "Other",
-    "location": "Greater Manchester",
-    "contracting_authority": "Post Office Limited"
-  },
-  {
-    "slug": "mrc-lmb-automated-ultramicrotome-07c49d",
-    "href": "/tenders/mrc-lmb-automated-ultramicrotome-07c49d/",
-    "title": "MRC LMB Automated Ultramicrotome",
-    "reference": "ocds-h6vhtk-07c49d",
-    "status": "live",
-    "date": "2026-11-26",
-    "deadline": "2026-12-31",
-    "value": "\u00a3113k",
-    "sector": "Laboratory Equipment",
-    "location": "East Anglia",
-    "contracting_authority": "UK Research & Innovation (UKRI)"
-  },
-  {
-    "slug": "lift-maintenance-at-science-museum-group-07c29d",
-    "href": "/tenders/lift-maintenance-at-science-museum-group-07c29d/",
-    "title": "Lift Maintenance at Science Museum Group",
-    "reference": "ocds-h6vhtk-07c29d",
-    "status": "live",
-    "date": "2026-11-24",
-    "deadline": "2026-12-31",
-    "value": "\u00a3325k",
-    "sector": "Maintenance & Repair",
-    "location": "London",
-    "contracting_authority": "Science Museum Group"
-  },
-  {
-    "slug": "ground-maintenance-07962c",
-    "href": "/tenders/ground-maintenance-07962c/",
-    "title": "Ground Maintenance",
-    "reference": "ocds-h6vhtk-07962c",
-    "status": "live",
-    "date": "2026-11-03",
-    "deadline": "2026-12-31",
-    "value": "\u00a390k",
-    "sector": "Services",
-    "location": "North East England",
-    "contracting_authority": "Stoke Golding Parish Council"
-  },
-  {
-    "slug": "ofsted-registered-supported-accommodation-for-16-17-year-old-06c114",
-    "href": "/tenders/ofsted-registered-supported-accommodation-for-16-17-year-old-06c114/",
-    "title": "Ofsted Registered Supported Accommodation for 16-17 year olds - Re-opening of Lot 3 Pseudo-Framework of Supported Accommodation Providers",
-    "reference": "ocds-h6vhtk-06c114",
-    "status": "live",
-    "date": "2026-07-01",
-    "deadline": "2026-12-31",
-    "value": "\u00a337.0m",
-    "sector": "Health & Social Care",
-    "location": "Tees Valley and Durham",
-    "contracting_authority": "Redcar and Cleveland Borough Council"
-  },
-  {
-    "slug": "learning-and-development-suppliers-flexible-framework-framew-07c7af",
-    "href": "/tenders/learning-and-development-suppliers-flexible-framework-framew-07c7af/",
-    "title": "Learning and Development Suppliers Flexible Framework Framework",
-    "reference": "ocds-h6vhtk-07c7af",
-    "status": "live",
-    "date": "2026-12-01",
-    "deadline": "2027-01-01",
-    "value": "\u00a33.2m",
-    "sector": "Education & Training",
-    "location": "Surrey and Sussex",
-    "contracting_authority": "West Sussex County Council"
-  },
-  {
-    "slug": "apprenticeship-suppliers-flexible-framework-07c511",
-    "href": "/tenders/apprenticeship-suppliers-flexible-framework-07c511/",
-    "title": "Apprenticeship Suppliers Flexible Framework",
-    "reference": "ocds-h6vhtk-07c511",
-    "status": "live",
-    "date": "2026-11-26",
-    "deadline": "2027-01-01",
-    "value": "\u00a350.0m",
-    "sector": "Education & Training",
-    "location": "Surrey and Sussex",
-    "contracting_authority": "West Sussex County Council"
-  },
-  {
-    "slug": "csicypchildrens-care-and-support-services-framework-03f81e",
-    "href": "/tenders/csicypchildrens-care-and-support-services-framework-03f81e/",
-    "title": "CSI/CYP/Children\u2019s Care and Support Services Framework",
-    "reference": "ocds-h6vhtk-03f81e",
-    "status": "live",
-    "date": "2023-11-22",
-    "deadline": "2027-01-01",
-    "value": "\u00a328.6m",
-    "sector": "Health & Social Care",
-    "location": "Gloucestershire and Bristol",
-    "contracting_authority": "Bristol City Council"
-  },
-  {
     "slug": "restoration-of-victorian-conservatory-attached-to-hertford-c-07d001",
     "href": "/tenders/restoration-of-victorian-conservatory-attached-to-hertford-c-07d001/",
     "title": "Restoration of Victorian Conservatory Attached to Hertford Castle",
@@ -7384,12 +7280,38 @@
     "contracting_authority": "Rutherglen & Cambuslang Housing Association  C/o Howden UK Insurance Brokers Ltd"
   },
   {
+    "slug": "holyport-college-catering-services-contract-07dc09",
+    "href": "/tenders/holyport-college-catering-services-contract-07dc09/",
+    "title": "Holyport College Catering Services Contract",
+    "reference": "ocds-h6vhtk-07dc09",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-01-15",
+    "value": "\u00a35.4m",
+    "sector": "Hospitality",
+    "location": "Berkshire and Oxfordshire",
+    "contracting_authority": "HOLYPORT COLLEGE"
+  },
+  {
+    "slug": "gmca1832-breathing-apparatus-06962e",
+    "href": "/tenders/gmca1832-breathing-apparatus-06962e/",
+    "title": "GMCA1832 Breathing Apparatus",
+    "reference": "ocds-h6vhtk-06962e",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-01-15",
+    "value": "\u00a33.6m",
+    "sector": "Security Equipment",
+    "location": "Greater Manchester",
+    "contracting_authority": "Greater Manchester Combined Authority"
+  },
+  {
     "slug": "maldon-town-council-grounds-maintenance-and-floral-displays-07d11f",
     "href": "/tenders/maldon-town-council-grounds-maintenance-and-floral-displays-07d11f/",
     "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
     "reference": "ocds-h6vhtk-07d11f",
     "status": "live",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "deadline": "2027-01-15",
     "value": "\u00a3315k",
     "sector": "Other",
@@ -9384,19 +9306,6 @@
     "sector": "Education & Training",
     "location": "Wales",
     "contracting_authority": "Qualifications Wales"
-  },
-  {
-    "slug": "gmca1832-breathing-apparatus-06962e",
-    "href": "/tenders/gmca1832-breathing-apparatus-06962e/",
-    "title": "GMCA1832 Breathing Apparatus",
-    "reference": "ocds-h6vhtk-06962e",
-    "status": "live",
-    "date": "2026-11-27",
-    "deadline": "2027-01-15",
-    "value": "\u00a33.6m",
-    "sector": "Security Equipment",
-    "location": "Greater Manchester",
-    "contracting_authority": "Greater Manchester Combined Authority"
   },
   {
     "slug": "civils-delivery-partnership-077767",
@@ -11713,6 +11622,19 @@
     "contracting_authority": "Social Security Scotland"
   },
   {
+    "slug": "ramsgate-clock-house-fit-out-design-and-interpretation-consu-07ccbe",
+    "href": "/tenders/ramsgate-clock-house-fit-out-design-and-interpretation-consu-07ccbe/",
+    "title": "Ramsgate Clock House Fit out Design and Interpretation Consultant",
+    "reference": "ocds-h6vhtk-07ccbe",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-01-20",
+    "value": "\u00a3149k",
+    "sector": "Vehicles & Transport",
+    "location": "Kent",
+    "contracting_authority": "Thanet District Council"
+  },
+  {
     "slug": "technology-learning-optional-managed-training-services-07c7d4",
     "href": "/tenders/technology-learning-optional-managed-training-services-07c7d4/",
     "title": "Technology Learning & Optional Managed Training Services",
@@ -12140,19 +12062,6 @@
     "sector": "Architecture & Engineering",
     "location": "London",
     "contracting_authority": "British Museum"
-  },
-  {
-    "slug": "ramsgate-clock-house-fit-out-design-and-interpretation-consu-07ccbe",
-    "href": "/tenders/ramsgate-clock-house-fit-out-design-and-interpretation-consu-07ccbe/",
-    "title": "Ramsgate Clock House Fit out Design and Interpretation Consultant",
-    "reference": "ocds-h6vhtk-07ccbe",
-    "status": "live",
-    "date": "2026-12-07",
-    "deadline": "2027-01-20",
-    "value": "\u00a3149k",
-    "sector": "Vehicles & Transport",
-    "location": "Kent",
-    "contracting_authority": "Thanet District Council"
   },
   {
     "slug": "gfc27-supply-distribution-of-grocery-frozen-chilled-catering-051ffb",
@@ -14235,6 +14144,19 @@
     "contracting_authority": "Maiden Erlegh Trust"
   },
   {
+    "slug": "urs-and-envac-waste-recycling-collection-services-07dc12",
+    "href": "/tenders/urs-and-envac-waste-recycling-collection-services-07dc12/",
+    "title": "URS and Envac Waste & Recycling Collection Services",
+    "reference": "ocds-h6vhtk-07dc12",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-01-25",
+    "value": "\u00a3280k",
+    "sector": "Environmental Services",
+    "location": "Outer London",
+    "contracting_authority": "London Borough of Barking and Dagenham"
+  },
+  {
     "slug": "tc032-adult-advocacy-service-07db33",
     "href": "/tenders/tc032-adult-advocacy-service-07db33/",
     "title": "TC032 - Adult Advocacy Service",
@@ -15286,6 +15208,19 @@
     "sector": "Software",
     "location": "Inner London",
     "contracting_authority": "University College London Hospitals NHS FT"
+  },
+  {
+    "slug": "provision-of-training-targeted-to-the-london-borough-of-sutt-07dc0c",
+    "href": "/tenders/provision-of-training-targeted-to-the-london-borough-of-sutt-07dc0c/",
+    "title": "Provision of training targeted to the London Borough of Sutton Adult & Childrens Social Care Workforce - 2027-2029",
+    "reference": "ocds-h6vhtk-07dc0c",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-01-27",
+    "value": "\u00a3300k",
+    "sector": "Education & Training",
+    "location": "Outer London",
+    "contracting_authority": "London Borough of Sutton"
   },
   {
     "slug": "construction-of-new-two-storey-building-at-rosendale-primary-07d852",
@@ -19227,6 +19162,19 @@
     "contracting_authority": "Highland Council"
   },
   {
+    "slug": "science-industry-museum-technicians-gallery-digital-interact-07d0f4",
+    "href": "/tenders/science-industry-museum-technicians-gallery-digital-interact-07d0f4/",
+    "title": "Science & Industry Museum Technicians Gallery Digital Interactives Package B",
+    "reference": "ocds-h6vhtk-07d0f4",
+    "status": "live",
+    "date": "2026-12-31",
+    "deadline": "2027-02-10",
+    "value": "\u00a3150k",
+    "sector": "Recreation & Culture",
+    "location": "Greater Manchester",
+    "contracting_authority": "Science Museum Group"
+  },
+  {
     "slug": "ten551-strategic-ict-partner-07d8f2",
     "href": "/tenders/ten551-strategic-ict-partner-07d8f2/",
     "title": "TEN551 - Strategic ICT Partner",
@@ -19264,19 +19212,6 @@
     "sector": "Construction Works",
     "location": "Kent",
     "contracting_authority": "Tunbridge Wells Borough Council"
-  },
-  {
-    "slug": "science-industry-museum-technicians-gallery-digital-interact-07d0f4",
-    "href": "/tenders/science-industry-museum-technicians-gallery-digital-interact-07d0f4/",
-    "title": "Science & Industry Museum Technicians Gallery Digital Interactives Package B",
-    "reference": "ocds-h6vhtk-07d0f4",
-    "status": "live",
-    "date": "2026-12-11",
-    "deadline": "2027-02-10",
-    "value": "\u00a3150k",
-    "sector": "Recreation & Culture",
-    "location": "Greater Manchester",
-    "contracting_authority": "Science Museum Group"
   },
   {
     "slug": "wh25011-managed-materials-supply-07d087",
